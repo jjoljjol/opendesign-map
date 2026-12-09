@@ -15,6 +15,14 @@
 - 지도: Leaflet 1.9.4 (unpkg CDN), `manifest.json` 있어 PWA 설치 가능.
 - 원본 소스 폴더(`AI_companyOS`)는 아직 확인하지 못했다. **라이브 HTML이 현재 유일한 원본**이다.
 
+## 배포 대상 (확정)
+
+**GitHub Pages** — `https://jjoljjol.github.io/opendesign-map/`
+
+- 2026-12-09 종봉님 결정: "그럼 깃허브로 가자".
+- 이유: 축제레이더 2개와 같은 방식이라 머지하면 자동 배포된다. 배포를 손으로 하지 않아 멈추는 일이 없다.
+- 기존 `opendesign-map.pages.dev` 는 당장 손대지 않는다. 새 주소가 확인된 뒤 안내 문구를 넣는다.
+
 ## Phase 1 — 원본 회수 (담당: 파티글)
 
 1. 라이브 HTML을 받아 `baseline/index.html` 로 **그대로** 커밋한다. 손대지 않는다. (이후 비교 기준)
@@ -34,7 +42,7 @@
 ## Phase 3 — 갱신 파이프라인 (담당: 파티글 + 버피)
 
 - 스팟을 늘리거나 고칠 때 JSON만 고치면 배포까지 가게 한다.
-- 배포는 GitHub Pages 또는 기존 Cloudflare Pages 유지 중 하나를 고른다 (종봉님 결정 필요).
+- 배포: `main` 에 머지되면 GitHub Actions → GitHub Pages. (workflow_dispatch 도 둔다.)
 
 ## Phase 4 — 고도화 (담당: Muse)
 
