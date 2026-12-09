@@ -1,0 +1,47 @@
+# 작업 계획 — OpenDesign Map 정식화
+
+## 목표
+
+지금 동작하는 Cloudflare Pages 사이트를, 갱신이 쉬운 정적 PWA로 다시 세운다.
+데이터를 코드에서 분리한다. 그러면 스팟을 늘리는 일이 파일 하나 고치는 일이 된다.
+
+## 사전 조사 결과 (2026-12-09, 버피)
+
+- 라이브 `https://opendesign-map.pages.dev` 는 **단일 HTML 360,820 바이트**. 바깥 CSS·JS 번들 없음.
+- 그 안에 `const DB = { version, updated_at, airports, spots, total_curated_spots, calendar_breakdown }` 가 그대로 들어 있다.
+- `spots` = **226건**, `total_curated_spots` = 183. `airports` = 3.
+- `updated_at` = `2026-10-06T10:50:18` — 데이터가 두 달 멈춰 있다.
+- 스팟 필드: `id, city, name_kr, name_en, category, category_label, lat, lng, district, instagram, instagram_url, distance_str, tags, highlight_kr, google_maps_query`
+- 지도: Leaflet 1.9.4 (unpkg CDN), `manifest.json` 있어 PWA 설치 가능.
+- 원본 소스 폴더(`AI_companyOS`)는 아직 확인하지 못했다. **라이브 HTML이 현재 유일한 원본**이다.
+
+## Phase 1 — 원본 회수 (담당: 파티글)
+
+1. 라이브 HTML을 받아 `baseline/index.html` 로 **그대로** 커밋한다. 손대지 않는다. (이후 비교 기준)
+2. 그 HTML에서 `DB` 객체를 추출해 `data/spots.json` · `data/airports.json` 으로 분리한다. 값은 하나도 바꾸지 않는다.
+3. `scripts/build.py` — `data/*.json` + `templates/*` → `dist/index.html` 로 합치는 빌더.
+4. 결과물이 baseline과 **화면상 같아야** 한다. 스팟 226건, 지도 핀, 목록, 필터가 모두 동작.
+
+완료 기준: `dist/index.html` 이 baseline과 기능적으로 동일하고, 데이터는 JSON에서만 온다.
+
+## Phase 2 — 구조 개선 (담당: 파티글)
+
+- Leaflet을 CDN 대신 로컬로 넣어 오프라인에서도 뜨게 한다.
+- 서비스 워커 캐시 버전을 둔다 (한국 축제레이더에서 겪은 함정: 고정 캐시 이름이면 기존 방문자가 새 화면을 못 받는다).
+- 데이터 검증 스크립트: 좌표 범위, 중복 id, 빈 이름, 깨진 인스타 링크.
+- 스팟 상세에 출처·업데이트 날짜를 보여 준다.
+
+## Phase 3 — 갱신 파이프라인 (담당: 파티글 + 버피)
+
+- 스팟을 늘리거나 고칠 때 JSON만 고치면 배포까지 가게 한다.
+- 배포는 GitHub Pages 또는 기존 Cloudflare Pages 유지 중 하나를 고른다 (종봉님 결정 필요).
+
+## Phase 4 — 고도화 (담당: Muse)
+
+- 화면 완성도, 카테고리 확장, 주말 문화 캘린더, 오픈콜 폼 실제 동작.
+
+## 머지·배포 규칙
+
+- 작성자는 자기 PR을 머지하지 않는다.
+- 최종 배포는 파티글.
+- `main` 직접 push 금지, force-push 금지.
