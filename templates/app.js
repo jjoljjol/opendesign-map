@@ -77,8 +77,8 @@
     function setFavButton(btn, fav) {
       btn.classList.toggle('fav-on', fav);
       btn.setAttribute('aria-pressed', String(fav));
-      if (btn.classList.contains('fav-btn-modal')) btn.textContent = fav ? '⭐ 즐겨찾기됨' : '☆ 즐겨찾기';
-      else btn.textContent = fav ? '⭐' : '☆';
+      if (btn.classList.contains('fav-btn-modal')) btn.textContent = fav ? '★ 즐겨찾기됨' : '☆ 즐겨찾기';
+      else btn.textContent = fav ? '★' : '☆';
     }
     function updateFavoritesPill() {
       const pill = document.getElementById('pill-favorites');
@@ -328,11 +328,10 @@
         switchCity('chuncheon');
         return;
       }
-
       renderAll();
     }
 
-    // Handle Search — 도시 획단 + ?q= URL 유지
+    // Handle Search — 도시 횡단 + ?q= URL 유지
     function handleSearch() {
       const input = document.getElementById('search-input');
       searchQueryRaw = input.value;
@@ -472,7 +471,7 @@
         const seoulBadgeHtml = spot.area ? `<span class="seoul-badge">${spot.area}</span>` : '';
         const statusBadgeHtml = spot.status ? `<span class="status-badge ${STATUS_CLASS[spot.status]}">${STATUS_LABEL[spot.status]}</span>` : '';
         const favBtnHtml = favoritesAvailable
-          ? `<button class="fav-btn ${isFavorite(spot.id) ? 'fav-on' : ''}" data-fav-id="${spot.id}" aria-pressed="${isFavorite(spot.id)}" aria-label="즐겨찾기" onclick="toggleFavorite(event, '${spot.id}')">${isFavorite(spot.id) ? '⭐' : '☆'}</button>`
+          ? `<button class="fav-btn ${isFavorite(spot.id) ? 'fav-on' : ''}" data-fav-id="${spot.id}" aria-pressed="${isFavorite(spot.id)}" aria-label="즐겨찾기" onclick="toggleFavorite(event, '${spot.id}')">${isFavorite(spot.id) ? '★' : '☆'}</button>`
           : '';
 
         card.innerHTML = `
@@ -654,4 +653,3 @@
         closeModal();
       }
     });
-
