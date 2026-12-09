@@ -106,16 +106,16 @@ def test_relative_manifest_and_start_url(html, dist):
 
 def test_service_worker_is_built_and_registered(html, dist):
     sw = (dist / "sw.js").read_text(encoding="utf-8")
-    assert re.search(r"const CACHE_NAME = 'opendesign-map-v\d+';", sw), sw[:200]
-    # Phase 4: templates 를 고쳤으므로 캐시를 v2 로 올린다 (안 올리면 기존 방문자가 옛 화면을 본다).
-    assert "const CACHE_NAME = 'opendesign-map-v2';" in sw
+    assert re.search(r"const CACHE_NAME = 'opendesign-map-v\\d+';", sw), sw[:200]
+    # 두들 타일 수정으로 templates 를 고쳤으므로 캐시를 v3 로 올린다 (안 올리면 기존 방문자가 옛 화면을 본다).
+    assert "const CACHE_NAME = 'opendesign-map-v3';" in sw
     assert "navigator.serviceWorker.register('sw.js')" in html
 
 
 def test_app_shell_assets_exist_in_dist(dist):
     """sw.js 가 미리 캐시하는 파일이 dist 에 실제로 있어야 한다 (없으면 설치가 실패한다)."""
     sw = (dist / "sw.js").read_text(encoding="utf-8")
-    shell = re.search(r"const APP_SHELL = \[(.*?)\];", sw, re.S).group(1)
+    shell = re.search(r"const APP_SHELL = \\[(.*?)\\];", sw, re.S).group(1)
     paths = re.findall(r"'([^']+)'", shell)
     assert paths, "APP_SHELL 이 비어 있다"
 
