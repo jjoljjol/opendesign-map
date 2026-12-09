@@ -107,8 +107,8 @@ def test_relative_manifest_and_start_url(html, dist):
 def test_service_worker_is_built_and_registered(html, dist):
     sw = (dist / "sw.js").read_text(encoding="utf-8")
     assert re.search(r"const CACHE_NAME = 'opendesign-map-v\d+';", sw), sw[:200]
-    # Phase 4: templates 를 고쳤으므로 캐시를 v2 로 올린다 (안 올리면 기존 방문자가 옛 화면을 본다).
-    assert "const CACHE_NAME = 'opendesign-map-v2';" in sw
+    # 두들 타일 수정으로 templates 를 고쳤으므로 캐시를 v3 로 올린다 (안 올리면 기존 방문자가 옛 화면을 본다).
+    assert "const CACHE_NAME = 'opendesign-map-v3';" in sw
     assert "navigator.serviceWorker.register('sw.js')" in html
 
 

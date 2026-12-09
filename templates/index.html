@@ -7,7 +7,8 @@
   <meta name="description" content="치앙마이·방콕·춘천의 인디 디자인 샵·공방과 소규모 전시·행사를 한 장에 모은 지도. 검색·즐겨찾기·공유 지원. (@jjol_jjoli)">
   
   <!-- Security, Referrer & Cache-Busting (Zero Watermark Guarantee) -->
-  <meta name="referrer" content="no-referrer">
+  <!-- OSM 타일 서버는 Referer 없는 요청을 403 으로 막는다. 출처만 보내도록 한다. -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">

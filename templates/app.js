@@ -20,8 +20,9 @@
         options: { maxZoom: 16, attribution: 'Tiles &copy; Esri' }
       },
       doodle_sketch: {
-        url: 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',
-        options: { maxZoom: 20, subdomains: 'abcd', attribution: '&copy; OpenStreetMap contributors &copy; CARTO' }
+        // CARTO 베이스맵이 API 키를 요구하게 되어, 키가 필요 없는 OSM 표준 타일을 쓴다.
+        url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+        options: { maxZoom: 19, attribution: '&copy; OpenStreetMap contributors' }
       },
       ink_brush: {
         url: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}',

@@ -4,7 +4,7 @@
  * vendor/leaflet 자산을 바꾸면 **반드시 N 을 올린다** (README "서비스 워커 캐시" 참고).
  * 올리지 않으면 이미 방문한 사용자는 옛 화면을 계속 본다.
  */
-const CACHE_NAME = 'opendesign-map-v2';
+const CACHE_NAME = 'opendesign-map-v3';
 
 // 앱 셸 — 오프라인에서도 화면이 뜨는 최소 집합 (지도 타일·폰트는 네트워크 필요)
 const APP_SHELL = [
