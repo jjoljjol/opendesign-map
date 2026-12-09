@@ -35,7 +35,7 @@ SPOT_FIELDS = [
     "google_maps_query",
 ]
 
-# 선택 필드 (Phase 2 에서 organizer 추가)
+# 선택 필드 (Phase 2 에서 organizer 추가 · Phase 4 에서 status/area/category_detail 추가)
 OPTIONAL_SPOT_FIELDS = {
     "highlight_en",
     "published_at",
@@ -49,6 +49,9 @@ OPTIONAL_SPOT_FIELDS = {
     "schedule_note",
     "is_cultural_event",
     "organizer",
+    "status",
+    "area",
+    "category_detail",
 }
 
 # 지도 탭 3개가 곧 city 허용값이다.
@@ -82,8 +85,8 @@ def meta() -> dict:
 def test_counts(spots, airports, meta):
     assert len(spots) == 226
     assert len(airports) == 3
-    assert meta["version"] == "1.1.0"
-    # updated_at 은 마지막 "큐레이션" 시각이다. Phase 2 는 결함만 고쳤으므로 그대로 둔다.
+    assert meta["version"] == "1.2.0"
+    # updated_at 은 마지막 "큐레이션" 시각이다. Phase 4 도 결함·라벨 정리만 했으므로 그대로 둔다.
     assert meta["updated_at"] == "2026-10-06T10:50:18.955464"
 
 
@@ -238,3 +241,109 @@ def test_bangkok_anchor_is_the_airport_not_downtown(airports):
     suvarnabhumi = bangkok["hubs"][0]
     assert suvarnabhumi["name_en"] == "Suvarnabhumi International Airport"
     assert (bangkok["lat"], bangkok["lng"]) == (suvarnabhumi["lat"], suvarnabhumi["lng"])
+
+
+# ---- Phase 4: 카테고리 정리·서울 표기·schedule_note·status ----
+
+@pytest.fixture(scope="module")
+def categories() -> list[dict]:
+    return json.loads((DATA / "categories.json").read_text(encoding="utf-8"))
+
+
+# verification_status → status (화면 표시용) 매핑
+STATUS_MAP = {
+    "LIVE_ACTIVE": "live",
+    "UPCOMING_PREVIEW": "upcoming",
+    "UNVERIFIED": "unverified",
+    "EXPIRED": "expired",
+}
+
+
+def test_categories_file(categories, spots):
+    """data/categories.json — 21종 category 키를 10개 이하 그룹으로 묶는다."""
+    assert 1 <= len(categories) <= 10
+    labels = [g["label"] for g in categories]
+    assert len(set(labels)) == len(labels), "그룹 라벨이 겹친다"
+    groups = [g["group"] for g in categories]
+    assert len(set(groups)) == len(groups), "그룹 키가 겹친다"
+    for g in categories:
+        assert g["label"].strip(), g
+        assert g["keys"], g["group"]  # 빈 그룹 없음
+        assert "📅" not in g["label"], g["group"]  # 📅 접두는 category_label 에서 제거
+
+    # 모든 category 키가 어떤 그룹에든 속한다 (pill 미커버 0건).
+    covered = {key for g in categories for key in g["keys"]}
+    assert covered == {spot["category"] for spot in spots}, sorted(
+        {spot["category"] for spot in spots} - covered
+    )
+
+
+def test_category_labels_normalized(spots, categories):
+    """category_label 105종 → 10종 그룹 라벨. 한 스팟짜리 라벨이 없다."""
+    labels = {spot["category_label"] for spot in spots}
+    assert len(labels) <= 10
+    assert labels == {g["label"] for g in categories}
+    for label in labels:
+        assert "📅" not in label, label
+    counts = collections.Counter(spot["category_label"] for spot in spots)
+    assert min(counts.values()) >= 4, dict(counts)  # 가장 작은 그룹도 4건
+    assert sum(counts.values()) == 226
+
+
+def test_pill_coverage(spots, categories):
+    """226건 전부 어떤 그룹 pill 로든 도달한다 (미커버 0건)."""
+    group_of = {key: g["group"] for g in categories for key in g["keys"]}
+    counts = collections.Counter(group_of[spot["category"]] for spot in spots)
+    assert sum(counts.values()) == 226
+    assert set(counts) == {g["group"] for g in categories}
+
+
+def test_schedule_note_has_no_internal_memos(spots):
+    """schedule_note 의 내부 메모 문구(영어 작업 메모)를 제거했다."""
+    for spot in spots:
+        note = spot.get("schedule_note") or ""
+        assert "the source row" not in note, (spot["id"], note)
+        assert "Korean:" not in note, (spot["id"], note)
+
+
+def test_event_status_field(spots, meta):
+    """문화행사 43건에 화면 표시용 status 필드를 둔다 (verification_status 승격)."""
+    events = [spot for spot in spots if spot.get("is_cultural_event")]
+    assert len(events) == 43
+    for spot in events:
+        assert spot.get("status") == STATUS_MAP[spot["verification_status"]], spot["id"]
+    # 비행사 스팟에는 status 가 없다.
+    for spot in spots:
+        if not spot.get("is_cultural_event"):
+            assert "status" not in spot, spot["id"]
+    counts = collections.Counter(spot["status"] for spot in events)
+    assert dict(counts) == {"live": 12, "upcoming": 8, "unverified": 22, "expired": 1}
+    assert counts["live"] == meta["calendar_breakdown"]["LIVE_ACTIVE"]
+    assert counts["upcoming"] == meta["calendar_breakdown"]["UPCOMING_PREVIEW"]
+    assert counts["unverified"] == meta["calendar_breakdown"]["UNVERIFIED"]
+    assert counts["expired"] == meta["calendar_breakdown"]["EXPIRED"]
+
+
+def test_seoul_area_badge(spots):
+    """서울 탭 분리 안 함(3탭 고정) — 서울 2건은 area: "서울" + 배지로만 표기한다."""
+    seoul = [spot for spot in spots if spot.get("area") == "서울"]
+    assert {spot["id"] for spot in seoul} == {"kr-cc-27", "kr-cc-28"}
+    for spot in seoul:
+        assert spot["city"] == "chuncheon", spot["id"]  # 한국 탭에 묶인 채로 둔다
+    assert not any(spot["city"] == "seoul" for spot in spots)
+    assert not any(spot.get("area") for spot in spots if spot["id"] not in {"kr-cc-27", "kr-cc-28"})
+
+
+def test_category_detail_is_detail(spots, categories):
+    """category_detail 은 그룹 라벨에 없는 세부 설명만 둔다 (이모지 제거된 형태)."""
+    group_ko = {
+        g["group"]: re.sub(r"^[^\w가-힣]+", "", g["label"]).strip() for g in categories
+    }
+    group_of = {key: g["group"] for g in categories for key in g["keys"]}
+    for spot in spots:
+        detail = spot.get("category_detail")
+        if detail is None:
+            continue
+        assert isinstance(detail, str) and detail.strip(), spot["id"]
+        assert detail != group_ko[group_of[spot["category"]]], spot["id"]
+        assert not detail.startswith(("🏺", "🧵", "🪵", "🏛️", "🎪", "🌿", "☕", "🎒", "🇰🇷", "🖼️", "📅")), spot["id"]

@@ -1,0 +1,83 @@
+[
+  {
+    "group": "ceramic",
+    "label": "🏺 도예·세라믹",
+    "keys": [
+      "ceramic",
+      "ceramic_studio"
+    ]
+  },
+  {
+    "group": "textile",
+    "label": "🧵 텍스타일·염색",
+    "keys": [
+      "textile"
+    ]
+  },
+  {
+    "group": "woodwork",
+    "label": "🪵 목공·우드",
+    "keys": [
+      "woodwork"
+    ]
+  },
+  {
+    "group": "artspace",
+    "label": "🏛️ 미술관·복합문화",
+    "keys": [
+      "artspace",
+      "art_gallery",
+      "gallery",
+      "design_center",
+      "design_complex",
+      "visual"
+    ]
+  },
+  {
+    "group": "indie_market",
+    "label": "🎪 인디 마켓·소품",
+    "keys": [
+      "talat_makers",
+      "craft_atelier",
+      "craft"
+    ]
+  },
+  {
+    "group": "living",
+    "label": "🌿 리빙·업사이클",
+    "keys": [
+      "living",
+      "product",
+      "lifestyle_craft"
+    ]
+  },
+  {
+    "group": "cafe",
+    "label": "☕ 카페·아티잔",
+    "keys": [
+      "coffee"
+    ]
+  },
+  {
+    "group": "fashion",
+    "label": "🎒 패션·주얼리",
+    "keys": [
+      "fashion",
+      "indie_boutique"
+    ]
+  },
+  {
+    "group": "chuncheon_bridge",
+    "label": "🇰🇷 춘천 브릿지",
+    "keys": [
+      "chuncheon_bridge"
+    ]
+  },
+  {
+    "group": "cultural_event",
+    "label": "🖼️ 전시·행사",
+    "keys": [
+      "cultural_event"
+    ]
+  }
+]

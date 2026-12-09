@@ -4,7 +4,8 @@
     python3 scripts/build.py                 # → dist/
     python3 scripts/build.py --out /tmp/x    # 다른 출력 폴더
 
-출력은 baseline/index.html 과 바이트 단위로 같아야 한다 (Phase 1 완료 기준).
+출력은 Phase 1 기준(baseline 과 바이트 동일)을 만족한 뒤 Phase 2·4 에서
+스키마가 확장됐다. DB 키 순서는 아래 DB_KEY_ORDER 가 고정한다.
 데이터는 오직 data/*.json 에서만 온다.
 """
 
@@ -21,12 +22,13 @@ DB_JSON_TOKEN = "{{DB_JSON}}"
 STYLES_TOKEN = "{{STYLES}}"
 APP_JS_TOKEN = "{{APP_JS}}"
 
-# DB 객체의 키 순서 — 라이브 HTML 원본과 같아야 바이트 동일성이 유지된다.
+# DB 객체의 키 순서 — tests/test_build.py 가 이 순서대로 고정한다.
 DB_KEY_ORDER = (
     "version",
     "updated_at",
     "airports",
     "spots",
+    "categories",
     "total_curated_spots",
     "calendar_breakdown",
 )
@@ -46,6 +48,7 @@ def build_db(data_dir: Path) -> dict:
         "updated_at": meta["updated_at"],
         "airports": load_json(data_dir / "airports.json"),
         "spots": load_json(data_dir / "spots.json"),
+        "categories": load_json(data_dir / "categories.json"),
         "total_curated_spots": meta["total_curated_spots"],
         "calendar_breakdown": meta["calendar_breakdown"],
     }
@@ -123,7 +126,8 @@ def main(argv: list[str] | None = None) -> int:
     db = build_db(root / "data")
     print(
         f"built {out_dir / 'index.html'} — {len(html.encode('utf-8'))} bytes, "
-        f"spots {len(db['spots'])}, airports {len(db['airports'])}, "
+        f"spots {len(db['spots'])}, categories {len(db['categories'])}, "
+        f"airports {len(db['airports'])}, "
         f"static {len(static_files)}"
     )
     return 0

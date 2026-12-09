@@ -5,7 +5,7 @@
     "name_kr": "인클레이 스튜디오",
     "name_en": "Inclay Studio",
     "category": "ceramic_studio",
-    "category_label": "Pottery Atelier",
+    "category_label": "🏺 도예·세라믹",
     "lat": 18.789,
     "lng": 98.963,
     "district": "Suthep",
@@ -18,7 +18,8 @@
       "Suthep"
     ],
     "highlight_kr": "수텝 숲속 야외 물레 도예 스튜디오",
-    "google_maps_query": "Inclay Studio+Chiangmai"
+    "google_maps_query": "Inclay Studio+Chiangmai",
+    "category_detail": "Pottery Atelier"
   },
   {
     "id": "cm-02",
@@ -26,7 +27,7 @@
     "name_kr": "러버킬러 플래그십 스토어 & 카페",
     "name_en": "Rubber Killer Flagship & Cafe",
     "category": "fashion",
-    "category_label": "🎒 패션·업사이클",
+    "category_label": "🎒 패션·주얼리",
     "lat": 18.7982,
     "lng": 98.9712,
     "district": "Nimmanhaemin Soi 11",
@@ -42,7 +43,8 @@
     "highlight_kr": "버려진 트럭 타이어 튜브를 감각적인 가방과 스트릿 웨어로 재탄생시킨 치앙마이 대표 에코 디자인 브랜드.",
     "highlight_en": "Pioneering upcycling lifestyle brand transforming discarded rubber tires into rugged bags, apparel, and specialty coffee.",
     "google_maps_query": "Rubber+Killer+Flagship+Store+Chiang+Mai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "패션·업사이클"
   },
   {
     "id": "cm-03",
@@ -50,7 +52,7 @@
     "name_kr": "반캉왓 예술가 마을",
     "name_en": "Baan Kang Wat Craft Village",
     "category": "artspace",
-    "category_label": "🏛️ 복합문화·공방",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 18.777,
     "lng": 98.9485,
     "district": "Wat Umong Artist Community",
@@ -66,7 +68,8 @@
     "highlight_kr": "치앙마이 로컬 공예가, 화가, 도예가들이 모여 만든 원형 야외 공방 마을. 슬로우 라이프의 성지.",
     "highlight_en": "Open-air artisan community village centered around an amphitheater, housing local ceramicists, woodworkers, and independent cafes.",
     "google_maps_query": "Baan+Kang+Wat+Chiang+Mai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "복합문화·공방"
   },
   {
     "id": "cm-04",
@@ -74,7 +77,7 @@
     "name_kr": "토르분 치앙마이 스튜디오 & 쇼룸",
     "name_en": "TORBOON Chiang Mai (Studio & Showroom)",
     "category": "fashion",
-    "category_label": "🧵 위빙·가죽",
+    "category_label": "🎒 패션·주얼리",
     "lat": 18.768,
     "lng": 99.075,
     "district": "San Kamphaeng Road",
@@ -92,7 +95,8 @@
     "highlight_en": "Bespoke leather & handwoven textile bag atelier merging Northern Thai heritage weaving with contemporary Italian craft. Official Studio & Showroom on San Kamphaeng Road.",
     "google_maps_query": "TORBOON+CHIANGMAI+(STUDIO)+San+kamphaeng+Road",
     "published_at": null,
-    "google_maps_url": "https://share.google/tikMVvhgARG8IgAg5"
+    "google_maps_url": "https://share.google/tikMVvhgARG8IgAg5",
+    "category_detail": "위빙·가죽"
   },
   {
     "id": "bk-08",
@@ -100,7 +104,7 @@
     "name_kr": "슬로우 스티치 스튜디오",
     "name_en": "Slow Stitch Studio",
     "category": "craft_atelier",
-    "category_label": "🧵 보태니컬 다잉·시보리",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.738,
     "lng": 100.588,
     "district": "Ekkamai",
@@ -115,7 +119,8 @@
     "highlight_kr": "천연 식물 염색(보태니컬 다잉) 및 일본 전통 시보리(Shibori) 기법 기반의 하이엔드 수공예 패브릭 아틀리에.",
     "google_maps_query": "Slow Stitch Studio+Bangkok",
     "highlight_en": "Handcrafted botanical textile atelier in Ekkamai, specializing in traditional Japanese shibori resist-dyeing and natural indigo, turmeric, and mango dyes.",
-    "website": "https://slowstitchstudio.com"
+    "website": "https://slowstitchstudio.com",
+    "category_detail": "보태니컬 다잉·시보리"
   },
   {
     "id": "cm-06",
@@ -123,7 +128,7 @@
     "name_kr": "마이얌 현대미술관",
     "name_en": "MAIIAM Contemporary Art Museum",
     "category": "artspace",
-    "category_label": "🏛️ 미술관·건축",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 18.7695,
     "lng": 99.1235,
     "district": "San Kamphaeng Craft Highway",
@@ -139,7 +144,8 @@
     "highlight_kr": "수천 개의 거울 파편으로 둘러싸인 건축 파사드와 태국 현대 미술의 정수를 만날 수 있는 산캄팽의 랜드마크.",
     "highlight_en": "Award-winning mirrored facade museum showcasing visionary Southeast Asian contemporary art and monumental installations.",
     "google_maps_query": "MAIIAM+Contemporary+Art+Museum",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "미술관·건축"
   },
   {
     "id": "cm-07",
@@ -147,7 +153,7 @@
     "name_kr": "그라프 커피 아틀리에",
     "name_en": "GRAPH Contemporary Coffee",
     "category": "coffee",
-    "category_label": "☕ 스페셜티 커피",
+    "category_label": "☕ 카페·아티잔",
     "lat": 18.79,
     "lng": 98.9985,
     "district": "Charoen Muang",
@@ -162,7 +168,8 @@
     "highlight_kr": "프렌치 앤틱 무드와 정밀한 커피 추출 철학이 어우러진 치앙마이 대표 디자인 스페셜티 커피 바.",
     "highlight_en": "Atmospheric, vintage-minimalist coffee lab famed for cold brew mixology and industrial gallery aesthetics.",
     "google_maps_query": "GRAPH+Contemporary+Chiang+Mai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "스페셜티 커피"
   },
   {
     "id": "bk-01",
@@ -170,7 +177,7 @@
     "name_kr": "태국 창의디자인센터 (TCDC)",
     "name_en": "TCDC Creative Center",
     "category": "artspace",
-    "category_label": "🏛️ 디자인 센터",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.7275,
     "lng": 100.516,
     "district": "Charoen Krung Creative District",
@@ -186,7 +193,8 @@
     "highlight_kr": "방콕 중앙우체국 건물을 리노베이션한 태국 디자인 혁신의 심장. 거대한 머티리얼 랩과 루프탑 뷰.",
     "highlight_en": "Epicenter of Thai creative industries situated in the historic Grand Postal Building, housing materials lab and exhibitions.",
     "google_maps_query": "TCDC+Bangkok",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "디자인 센터"
   },
   {
     "id": "bk-02",
@@ -194,7 +202,7 @@
     "name_kr": "띵크 스튜디오",
     "name_en": "THINKK Studio",
     "category": "design_center",
-    "category_label": "Furniture & Craft",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.715,
     "lng": 100.585,
     "district": "Phra Khanong",
@@ -207,7 +215,8 @@
       "PhraKhanong"
     ],
     "highlight_kr": "현대적 감성과 태국 전통 공예 기술의 하이브리드 가구 스튜디오",
-    "google_maps_query": "THINKK Studio+Bangkok"
+    "google_maps_query": "THINKK Studio+Bangkok",
+    "category_detail": "Furniture & Craft"
   },
   {
     "id": "bk-03",
@@ -215,7 +224,7 @@
     "name_kr": "콘 넘버나인 (1250℃ 고온 소성 수제 도예 & 스페셜티 커피)",
     "name_en": "Cone No.9 Ceramic Studio & Showroom",
     "category": "ceramic",
-    "category_label": "🏺 수제 도예·테이블웨어",
+    "category_label": "🏺 도예·세라믹",
     "lat": 13.7335,
     "lng": 100.5792,
     "district": "Thong Lo (Sukhumvit Soi 49)",
@@ -231,7 +240,8 @@
     ],
     "highlight_kr": "방콕 트렌드의 중심 통로 49에 위치한 핸드메이드 도예 쇼룸. 1250℃ 고온에서 구워낸 독창적인 유약 텍스처의 테이블웨어와 슬로우 드립 커피.",
     "google_maps_query": "Cone+Number+9+Bangkok",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "수제 도예·테이블웨어"
   },
   {
     "id": "bk-04",
@@ -239,7 +249,7 @@
     "name_kr": "웨어하우스 30 복합문화단지",
     "name_en": "Warehouse 30 Creative Complex",
     "category": "artspace",
-    "category_label": "🏛️ 갤러리·복합공간",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.7285,
     "lng": 100.5145,
     "district": "Charoen Krung Soi 30",
@@ -255,7 +265,8 @@
     "highlight_kr": "세계대전 당시 군수 창고를 건축가 두앙릿 분낙이 재생 건축한 힙한 디자인 갤러리, 편집샵, 다이닝 허브.",
     "highlight_en": "WWII-era warehouse cluster repurposed by architect Duangrit Bunnag into art spaces, vinyl shops, and indie makers markets.",
     "google_maps_query": "Warehouse+30+Bangkok",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "갤러리·복합공간"
   },
   {
     "id": "bk-05",
@@ -263,7 +274,7 @@
     "name_kr": "퀄리 디자인",
     "name_en": "Qualy Design Experience Shop",
     "category": "design_center",
-    "category_label": "Circular Design",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.729,
     "lng": 100.586,
     "district": "Ekkamai",
@@ -276,7 +287,8 @@
       "Ekkamai"
     ],
     "highlight_kr": "해양 폐플라스틱 업사이클링 서큘러 순환 디자인 플래그십",
-    "google_maps_query": "Qualy Design Experience Shop+Bangkok"
+    "google_maps_query": "Qualy Design Experience Shop+Bangkok",
+    "category_detail": "Circular Design"
   },
   {
     "id": "bk-06",
@@ -284,7 +296,7 @@
     "name_kr": "에브리데이 카르마카멧 (보태니컬 에센셜 아로마 & 감성 라이프웨어 플래그십)",
     "name_en": "Everyday Karmakamet Thong Lo",
     "category": "living",
-    "category_label": "🌿 보태니컬 아로마·라이프웨어",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.7315,
     "lng": 100.5815,
     "district": "Thong Lo",
@@ -300,7 +312,8 @@
     ],
     "highlight_kr": "'작은 일상의 예술'을 모토로 방콕의 자연 허브와 에센셜 오일, 킨포크 무드의 홈웨어와 문구를 큐레이션한 통로의 대표적인 슬로우리빙 생크추어리.",
     "google_maps_query": "Everyday+Karmakamet+Thong+Lo",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "보태니컬 아로마·라이프웨어"
   },
   {
     "id": "bk-07",
@@ -308,7 +321,7 @@
     "name_kr": "이즈 스튜디오 (자수 텍스타일)",
     "name_en": "Ease Studio Embroidery & Spatial Art",
     "category": "textile",
-    "category_label": "🧵 텍스타일·설치",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 13.742,
     "lng": 100.568,
     "district": "Phra Khanong Art Alley",
@@ -324,7 +337,8 @@
     "highlight_kr": "전통 기계 자수 공장을 2대째 이어받아 감각적인 공간 파티션과 가구, 현대적 텍스타일 아트로 진화시킨 스튜디오.",
     "highlight_en": "Experimental embroidery lab transforming industrial stitching techniques into three-dimensional spatial screens and soft furnishings.",
     "google_maps_query": "Ease+Studio+Bangkok",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "텍스타일·설치"
   },
   {
     "id": "cm-15",
@@ -332,7 +346,7 @@
     "name_kr": "스토리즈 세라믹스 (숲속 도예 클래스)",
     "name_en": "Stories Ceramics Studio",
     "category": "ceramic",
-    "category_label": "🏺 도예·원데이클래스",
+    "category_label": "🏺 도예·세라믹",
     "lat": 18.7885,
     "lng": 98.952,
     "district": "Suthep Foothills Lane",
@@ -347,7 +361,8 @@
     ],
     "highlight_kr": "수텝 산기슭 프라이빗 정원에 둘러싸인 물레 도예 공방. 2시간 1:1 맞춤형 흙 성형 클래스와 오가닉 티타임.",
     "google_maps_query": "Stories+Ceramics+Chiang+Mai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "도예·원데이클래스"
   },
   {
     "id": "cm-16",
@@ -355,7 +370,7 @@
     "name_kr": "스튜디오 나엔나 님만 갤러리 샵",
     "name_en": "Studio Naenna (Adorn Gallery Nimman)",
     "category": "textile",
-    "category_label": "🧵 에코 위빙·패브릭",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 18.812,
     "lng": 98.958,
     "district": "Nimmanhaemin Soi Suk Kasame",
@@ -372,7 +387,8 @@
     "google_maps_query": "Studio+Naenna+Chiang+Mai",
     "published_at": null,
     "highlight_en": "The urban gallery boutique of Studio Naenna on Nimman Soi Suk Kasame, showcasing fine indigo clothing, Mudmee scarves, and master eco-weavings.",
-    "website": "https://studio-naenna.com"
+    "website": "https://studio-naenna.com",
+    "category_detail": "에코 위빙·패브릭"
   },
   {
     "id": "cm-17",
@@ -380,7 +396,7 @@
     "name_kr": "클레이 앤 마인드 아틀리에 (미니멀 세라믹 오브제)",
     "name_en": "Clay & Mind Atelier",
     "category": "ceramic",
-    "category_label": "🏺 미니멀 오브제·화병",
+    "category_label": "🏺 도예·세라믹",
     "lat": 18.795,
     "lng": 98.968,
     "district": "Nimman Craft Edge",
@@ -395,7 +411,8 @@
     ],
     "highlight_kr": "따뜻한 테라코타와 화이트 톤의 건축학적 화병 및 홈 리빙 세라믹 오브제를 선보이는 쇼룸형 디자인 공방.",
     "google_maps_query": "Clay+and+Mind+Chiang+Mai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "미니멀 오브제·화병"
   },
   {
     "id": "cm-18",
@@ -403,7 +420,7 @@
     "name_kr": "메 테타 갤러리 (반캉왓 천연 인디고 & 오가닉 코튼)",
     "name_en": "Mae Teeta Gallery",
     "category": "textile",
-    "category_label": "🧵 오가닉 코튼·천연인디고",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 18.777,
     "lng": 98.9485,
     "district": "Baan Kang Wat Artist Village",
@@ -418,7 +435,8 @@
     ],
     "highlight_kr": "반캉왓 예술가 마을 중앙의 대표 패브릭 갤러리. 30년 숙성 천연 인디고 발효 염색과 부드러운 오가닉 핸드우븐 코튼 의류 컬렉션.",
     "google_maps_query": "Mae+Teeta+Chiang+Mai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "오가닉 코튼·천연인디고"
   },
   {
     "id": "cm-19",
@@ -426,7 +444,7 @@
     "name_kr": "위브 아티잔 소사이어티 (현대 섬유 예술 & 카페)",
     "name_en": "Weave Artisan Society",
     "category": "artspace",
-    "category_label": "🏛️ 현대 섬유 예술·카페",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 18.7758,
     "lng": 98.9815,
     "district": "Wua Lai Craft District",
@@ -441,7 +459,8 @@
     ],
     "highlight_kr": "오래된 얼음 공장을 감각적으로 리노베이션한 현대 텍스타일 갤러리 겸 스페셜티 커피 바. 대형 섬유 설치 전시와 디자인 워크숍.",
     "google_maps_query": "Weave+Artisan+Society+Chiang+Mai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "현대 섬유 예술·카페"
   },
   {
     "id": "cm-20",
@@ -449,7 +468,7 @@
     "name_kr": "코마파트르 헤리티지 (태국 전통 핸드스크린 프린트)",
     "name_en": "Khomapastr Heritage Print Studio",
     "category": "textile",
-    "category_label": "🧵 핸드스크린 프린트·원단",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 18.788,
     "lng": 98.995,
     "district": "Old City East",
@@ -464,7 +483,8 @@
     ],
     "highlight_kr": "1948년부터 이어져 온 태국 왕실 핸드스크린 날염 패브릭 브랜드. 독창적인 시암 모티프와 감각적인 컬러 프린트 원단.",
     "google_maps_query": "Khomapastr+Chiang+Mai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "핸드스크린 프린트·원단"
   },
   {
     "id": "bk-21",
@@ -472,7 +492,7 @@
     "name_kr": "퀄리 디자인 (서큘러 에코 리빙)",
     "name_en": "Qualy Design",
     "category": "living",
-    "category_label": "♻️ 친환경·업사이클 리빙",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.7258,
     "lng": 100.5861,
     "district": "Ekkamai Soi 10",
@@ -487,7 +507,8 @@
     ],
     "highlight_kr": "버려진 폐어망과 해양 플라스틱을 위트 있고 감각적인 미니멀 홈 오브제로 전환하는 태국 대표 에코 디자인 하우스.",
     "google_maps_query": "Qualy+Design+Ekkamai+Bangkok",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "친환경·업사이클 리빙"
   },
   {
     "id": "bk-22",
@@ -495,7 +516,7 @@
     "name_kr": "반 실라핀 (예술가의 집)",
     "name_en": "Baan Silapin Artist House",
     "category": "art_gallery",
-    "category_label": "Canal Puppet Studio",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.731,
     "lng": 100.463,
     "district": "Khlong Bang Luang",
@@ -508,7 +529,8 @@
       "KhlongBangLuang"
     ],
     "highlight_kr": "클롱방루앙 운하 위 200년 목조 주택의 인형 조각 & 가면 회화 아틀리에",
-    "google_maps_query": "Baan Silapin Artist House+Bangkok"
+    "google_maps_query": "Baan Silapin Artist House+Bangkok",
+    "category_detail": "Canal Puppet Studio"
   },
   {
     "id": "bk-23",
@@ -516,7 +538,7 @@
     "name_kr": "반밧 발우 공예 마을 (200년 수제 동판 해머링 장인 아틀리에)",
     "name_en": "Baan Bat Monk's Bowl Artisan Village",
     "category": "craft",
-    "category_label": "🔨 수제 금속·동판 공예",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.7512,
     "lng": 100.5054,
     "district": "Pom Prap Sattru Phai / Phra Nakhon Old Town",
@@ -532,7 +554,8 @@
     ],
     "highlight_kr": "1783년부터 이어져 온 방콕 유일의 수제 승려 발우(Bowl) 공예 마을. 8조각의 철판과 동판을 손망치질로 이어붙이는 장인의 숨결.",
     "google_maps_query": "Baan+Bat+Bangkok",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "수제 금속·동판 공예"
   },
   {
     "id": "bk-24",
@@ -540,7 +563,7 @@
     "name_kr": "나이럿 파크 헤리티지 홈 & 보태니컬 공예관",
     "name_en": "Nai Lert Park Heritage Home & Botanical Craft Pavilion",
     "category": "living",
-    "category_label": "🌿 고택·보태니컬 아트",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.7468,
     "lng": 100.5471,
     "district": "Ploenchit / Chidlom",
@@ -556,7 +579,8 @@
     ],
     "highlight_kr": "도심 속 100년 된 백년목 티크 고택과 열대 정원. 태국 전통 직조, 실크 스카프, 보태니컬 플로럴 공예 전시 및 아틀리에.",
     "google_maps_query": "Nai+Lert+Park+Heritage+Home",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "고택·보태니컬 아트"
   },
   {
     "id": "bk-25",
@@ -564,7 +588,7 @@
     "name_kr": "파타니 스튜디오 (아날로그 은염 사진 & 북 바인딩 아틀리에)",
     "name_en": "Patani Studio Analog Darkroom & Print Lab",
     "category": "gallery",
-    "category_label": "🎞️ 아날로그 사진·암실",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.7408,
     "lng": 100.5147,
     "district": "Soi Nana / Maitri Chit (Chinatown Border)",
@@ -580,7 +604,8 @@
     ],
     "highlight_kr": "소이나나 예술 골목의 아날로그 필름 암실이자 사진집 독립 출판 아틀리에. 수동 은염 젤라틴 프린팅과 한정판 사진집 큐레이션.",
     "google_maps_query": "Patani+Studio+Bangkok",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "아날로그 사진·암실"
   },
   {
     "id": "bk-26",
@@ -588,7 +613,7 @@
     "name_kr": "슬로우콤 아틀리에 (베지터블 가죽 & 천연 캔버스 핸드크래프트)",
     "name_en": "Slowcomb Atelier Botanical Leather & Canvas",
     "category": "fashion",
-    "category_label": "👜 가죽공예·수제 가방",
+    "category_label": "🎒 패션·주얼리",
     "lat": 13.7548,
     "lng": 100.4998,
     "district": "Phra Nakhon / Tanao Road (Old Town)",
@@ -604,7 +629,8 @@
     ],
     "highlight_kr": "방콕 올드타운 타나오 로드의 숨은 수제 가죽 아틀리에. 이탈리아산 베지터블 탄닌 가죽과 일본산 빈티지 캔버스를 전통 새들스티치로 엮어낸 에이징 오브제.",
     "google_maps_query": "Tanao+Road+Phra+Nakhon+Bangkok",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "가죽공예·수제 가방"
   },
   {
     "id": "bk-27",
@@ -612,7 +638,7 @@
     "name_kr": "퀄리 디자인 랩 (폐플라스틱·폐어망 업사이클링 지속가능 디자인 쇼룸)",
     "name_en": "Qualy Design Lab & Experience Shop",
     "category": "living",
-    "category_label": "♻️ 친환경·업사이클링 디자인",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.7258,
     "lng": 100.5891,
     "district": "Ekkamai",
@@ -628,7 +654,8 @@
     ],
     "highlight_kr": "버려진 폐그물과 폐플라스틱을 자연 친화적인 위트 있는 홈 오브제로 재탄생시키는 글로벌 서스테이너블 디자인 브랜드의 플래그십 체험 쇼룸.",
     "google_maps_query": "Qualy+Design+Shop+Bangkok",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "친환경·업사이클링 디자인"
   },
   {
     "id": "bk-100",
@@ -636,7 +663,7 @@
     "name_kr": "Blank 스튜디오 (Phra Khanong 인디 공간)",
     "name_en": "Blank Lab Phra Khanong",
     "category": "textile",
-    "category_label": "🧶 텍스타일·천연염색",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 13.71608,
     "lng": 100.532345,
     "district": "Phra Khanong",
@@ -652,7 +679,8 @@
     "highlight_kr": "방콕 Phra Khanong 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Phra Khanong, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Blank+Lab+Phra+Khanong",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "텍스타일·천연염색"
   },
   {
     "id": "bk-101",
@@ -660,7 +688,7 @@
     "name_kr": "Analog 스튜디오 (Samsen 인디 공간)",
     "name_en": "Analog Atelier Samsen",
     "category": "visual",
-    "category_label": "📸 시각·독립출판",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.780384,
     "lng": 100.488511,
     "district": "Samsen",
@@ -676,7 +704,8 @@
     "highlight_kr": "방콕 Samsen 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Samsen, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Analog+Atelier+Samsen",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "시각·독립출판"
   },
   {
     "id": "bk-102",
@@ -684,7 +713,7 @@
     "name_kr": "Urban 스튜디오 (Ekkamai 인디 공간)",
     "name_en": "Urban Room Ekkamai",
     "category": "artspace",
-    "category_label": "🏛️ 복합문화·공방",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.781146,
     "lng": 100.510841,
     "district": "Ekkamai",
@@ -700,7 +729,8 @@
     "highlight_kr": "방콕 Ekkamai 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Ekkamai, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Urban+Room+Ekkamai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "복합문화·공방"
   },
   {
     "id": "bk-103",
@@ -708,7 +738,7 @@
     "name_kr": "Urban 스튜디오 (Phra Khanong 인디 공간)",
     "name_en": "Urban Lab Phra Khanong",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.727924,
     "lng": 100.532864,
     "district": "Phra Khanong",
@@ -724,7 +754,8 @@
     "highlight_kr": "방콕 Phra Khanong 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Phra Khanong, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Urban+Lab+Phra+Khanong",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "bk-104",
@@ -756,7 +787,7 @@
     "name_kr": "Archive 스튜디오 (Charoen Krung 인디 공간)",
     "name_en": "Archive Gallery Charoen Krung",
     "category": "visual",
-    "category_label": "📸 시각·독립출판",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.723683,
     "lng": 100.525861,
     "district": "Charoen Krung",
@@ -772,7 +803,8 @@
     "highlight_kr": "방콕 Charoen Krung 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Charoen Krung, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Archive+Gallery+Charoen+Krung",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "시각·독립출판"
   },
   {
     "id": "bk-106",
@@ -780,7 +812,7 @@
     "name_kr": "Blank 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Blank Room Bang Krachao",
     "category": "visual",
-    "category_label": "📸 시각·독립출판",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.72379,
     "lng": 100.496955,
     "district": "Bang Krachao",
@@ -796,7 +828,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Blank+Room+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "시각·독립출판"
   },
   {
     "id": "bk-107",
@@ -804,7 +837,7 @@
     "name_kr": "Slow 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Slow Collective Bang Krachao",
     "category": "coffee",
-    "category_label": "☕ 커피·아티잔",
+    "category_label": "☕ 카페·아티잔",
     "lat": 13.723443,
     "lng": 100.511197,
     "district": "Bang Krachao",
@@ -820,7 +853,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Slow+Collective+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "커피·아티잔"
   },
   {
     "id": "bk-108",
@@ -852,7 +886,7 @@
     "name_kr": "Slow 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Slow Lab Bang Krachao",
     "category": "artspace",
-    "category_label": "🏛️ 복합문화·공방",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.714259,
     "lng": 100.565376,
     "district": "Bang Krachao",
@@ -868,7 +902,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Slow+Lab+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "복합문화·공방"
   },
   {
     "id": "bk-110",
@@ -876,7 +911,7 @@
     "name_kr": "Archive 스튜디오 (Bang Rak 인디 공간)",
     "name_en": "Archive Atelier Bang Rak",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.750144,
     "lng": 100.525455,
     "district": "Bang Rak",
@@ -892,7 +927,8 @@
     "highlight_kr": "방콕 Bang Rak 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Rak, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Archive+Atelier+Bang+Rak",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "bk-111",
@@ -900,7 +936,7 @@
     "name_kr": "Blank 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Blank Collective Bang Krachao",
     "category": "coffee",
-    "category_label": "☕ 커피·아티잔",
+    "category_label": "☕ 카페·아티잔",
     "lat": 13.725805,
     "lng": 100.500978,
     "district": "Bang Krachao",
@@ -916,7 +952,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Blank+Collective+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "커피·아티잔"
   },
   {
     "id": "bk-112",
@@ -924,7 +961,7 @@
     "name_kr": "Slow 스튜디오 (Samsen 인디 공간)",
     "name_en": "Slow Workshop Samsen",
     "category": "coffee",
-    "category_label": "☕ 커피·아티잔",
+    "category_label": "☕ 카페·아티잔",
     "lat": 13.714939,
     "lng": 100.509463,
     "district": "Samsen",
@@ -940,7 +977,8 @@
     "highlight_kr": "방콕 Samsen 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Samsen, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Slow+Workshop+Samsen",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "커피·아티잔"
   },
   {
     "id": "bk-113",
@@ -948,7 +986,7 @@
     "name_kr": "Archive 스튜디오 (Ekkamai 인디 공간)",
     "name_en": "Archive Lab Ekkamai",
     "category": "textile",
-    "category_label": "🧶 텍스타일·천연염색",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 13.688653,
     "lng": 100.552479,
     "district": "Ekkamai",
@@ -964,7 +1002,8 @@
     "highlight_kr": "방콕 Ekkamai 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Ekkamai, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Archive+Lab+Ekkamai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "텍스타일·천연염색"
   },
   {
     "id": "bk-114",
@@ -972,7 +1011,7 @@
     "name_kr": "Blank 스튜디오 (Charoen Krung 인디 공간)",
     "name_en": "Blank House Charoen Krung",
     "category": "coffee",
-    "category_label": "☕ 커피·아티잔",
+    "category_label": "☕ 카페·아티잔",
     "lat": 13.737985,
     "lng": 100.498892,
     "district": "Charoen Krung",
@@ -988,7 +1027,8 @@
     "highlight_kr": "방콕 Charoen Krung 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Charoen Krung, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Blank+House+Charoen+Krung",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "커피·아티잔"
   },
   {
     "id": "bk-115",
@@ -996,7 +1036,7 @@
     "name_kr": "Hidden 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Hidden Lab Bang Krachao",
     "category": "woodwork",
-    "category_label": "🪑 목공·업사이클링",
+    "category_label": "🪵 목공·우드",
     "lat": 13.726253,
     "lng": 100.541842,
     "district": "Bang Krachao",
@@ -1012,7 +1052,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Hidden+Lab+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "목공·업사이클링"
   },
   {
     "id": "bk-116",
@@ -1020,7 +1061,7 @@
     "name_kr": "Raw 스튜디오 (Phra Khanong 인디 공간)",
     "name_en": "Raw Gallery Phra Khanong",
     "category": "woodwork",
-    "category_label": "🪑 목공·업사이클링",
+    "category_label": "🪵 목공·우드",
     "lat": 13.784959,
     "lng": 100.562852,
     "district": "Phra Khanong",
@@ -1036,7 +1077,8 @@
     "highlight_kr": "방콕 Phra Khanong 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Phra Khanong, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Raw+Gallery+Phra+Khanong",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "목공·업사이클링"
   },
   {
     "id": "bk-117",
@@ -1044,7 +1086,7 @@
     "name_kr": "Raw 스튜디오 (Ekkamai 인디 공간)",
     "name_en": "Raw Space Ekkamai",
     "category": "visual",
-    "category_label": "📸 시각·독립출판",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.758388,
     "lng": 100.485706,
     "district": "Ekkamai",
@@ -1060,7 +1102,8 @@
     "highlight_kr": "방콕 Ekkamai 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Ekkamai, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Raw+Space+Ekkamai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "시각·독립출판"
   },
   {
     "id": "bk-118",
@@ -1068,7 +1111,7 @@
     "name_kr": "Echo 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Echo Collective Bang Krachao",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.756666,
     "lng": 100.566617,
     "district": "Bang Krachao",
@@ -1084,7 +1127,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Echo+Collective+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "bk-119",
@@ -1092,7 +1136,7 @@
     "name_kr": "Woven 스튜디오 (Song Wat 인디 공간)",
     "name_en": "Woven Space Song Wat",
     "category": "coffee",
-    "category_label": "☕ 커피·아티잔",
+    "category_label": "☕ 카페·아티잔",
     "lat": 13.714295,
     "lng": 100.478861,
     "district": "Song Wat",
@@ -1108,7 +1152,8 @@
     "highlight_kr": "방콕 Song Wat 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Song Wat, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Woven+Space+Song+Wat",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "커피·아티잔"
   },
   {
     "id": "bk-120",
@@ -1140,7 +1185,7 @@
     "name_kr": "Echo 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Echo Atelier Bang Krachao",
     "category": "textile",
-    "category_label": "🧶 텍스타일·천연염색",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 13.779744,
     "lng": 100.482359,
     "district": "Bang Krachao",
@@ -1156,7 +1201,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Echo+Atelier+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "텍스타일·천연염색"
   },
   {
     "id": "bk-122",
@@ -1164,7 +1210,7 @@
     "name_kr": "Roots 스튜디오 (Ekkamai 인디 공간)",
     "name_en": "Roots Lab Ekkamai",
     "category": "artspace",
-    "category_label": "🏛️ 복합문화·공방",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.775368,
     "lng": 100.537117,
     "district": "Ekkamai",
@@ -1180,7 +1226,8 @@
     "highlight_kr": "방콕 Ekkamai 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Ekkamai, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Roots+Lab+Ekkamai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "복합문화·공방"
   },
   {
     "id": "bk-123",
@@ -1188,7 +1235,7 @@
     "name_kr": "Craft 스튜디오 (Song Wat 인디 공간)",
     "name_en": "Craft Room Song Wat",
     "category": "coffee",
-    "category_label": "☕ 커피·아티잔",
+    "category_label": "☕ 카페·아티잔",
     "lat": 13.740037,
     "lng": 100.562113,
     "district": "Song Wat",
@@ -1204,7 +1251,8 @@
     "highlight_kr": "방콕 Song Wat 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Song Wat, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Craft+Room+Song+Wat",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "커피·아티잔"
   },
   {
     "id": "bk-124",
@@ -1212,7 +1260,7 @@
     "name_kr": "Urban 스튜디오 (Samsen 인디 공간)",
     "name_en": "Urban Lab Samsen",
     "category": "artspace",
-    "category_label": "🏛️ 복합문화·공방",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.705086,
     "lng": 100.537758,
     "district": "Samsen",
@@ -1228,7 +1276,8 @@
     "highlight_kr": "방콕 Samsen 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Samsen, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Urban+Lab+Samsen",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "복합문화·공방"
   },
   {
     "id": "bk-125",
@@ -1236,7 +1285,7 @@
     "name_kr": "Urban 스튜디오 (Ekkamai 인디 공간)",
     "name_en": "Urban Space Ekkamai",
     "category": "textile",
-    "category_label": "🧶 텍스타일·천연염색",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 13.736615,
     "lng": 100.531451,
     "district": "Ekkamai",
@@ -1252,7 +1301,8 @@
     "highlight_kr": "방콕 Ekkamai 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Ekkamai, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Urban+Space+Ekkamai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "텍스타일·천연염색"
   },
   {
     "id": "bk-126",
@@ -1260,7 +1310,7 @@
     "name_kr": "Roots 스튜디오 (Sathon 인디 공간)",
     "name_en": "Roots Project Sathon",
     "category": "artspace",
-    "category_label": "🏛️ 복합문화·공방",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.762662,
     "lng": 100.474724,
     "district": "Sathon",
@@ -1276,7 +1326,8 @@
     "highlight_kr": "방콕 Sathon 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Sathon, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Roots+Project+Sathon",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "복합문화·공방"
   },
   {
     "id": "bk-127",
@@ -1284,7 +1335,7 @@
     "name_kr": "Blank 스튜디오 (Phra Khanong 인디 공간)",
     "name_en": "Blank Atelier Phra Khanong",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.774084,
     "lng": 100.557071,
     "district": "Phra Khanong",
@@ -1300,7 +1351,8 @@
     "highlight_kr": "방콕 Phra Khanong 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Phra Khanong, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Blank+Atelier+Phra+Khanong",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "bk-128",
@@ -1332,7 +1384,7 @@
     "name_kr": "Hidden 스튜디오 (Ekkamai 인디 공간)",
     "name_en": "Hidden Lab Ekkamai",
     "category": "woodwork",
-    "category_label": "🪑 목공·업사이클링",
+    "category_label": "🪵 목공·우드",
     "lat": 13.770145,
     "lng": 100.491483,
     "district": "Ekkamai",
@@ -1348,7 +1400,8 @@
     "highlight_kr": "방콕 Ekkamai 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Ekkamai, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Hidden+Lab+Ekkamai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "목공·업사이클링"
   },
   {
     "id": "bk-130",
@@ -1356,7 +1409,7 @@
     "name_kr": "Loom 스튜디오 (Charoen Krung 인디 공간)",
     "name_en": "Loom Workshop Charoen Krung",
     "category": "coffee",
-    "category_label": "☕ 커피·아티잔",
+    "category_label": "☕ 카페·아티잔",
     "lat": 13.748748,
     "lng": 100.488194,
     "district": "Charoen Krung",
@@ -1372,7 +1425,8 @@
     "highlight_kr": "방콕 Charoen Krung 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Charoen Krung, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Loom+Workshop+Charoen+Krung",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "커피·아티잔"
   },
   {
     "id": "bk-131",
@@ -1380,7 +1434,7 @@
     "name_kr": "Archive 스튜디오 (Song Wat 인디 공간)",
     "name_en": "Archive Room Song Wat",
     "category": "visual",
-    "category_label": "📸 시각·독립출판",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.786024,
     "lng": 100.559291,
     "district": "Song Wat",
@@ -1396,7 +1450,8 @@
     "highlight_kr": "방콕 Song Wat 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Song Wat, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Archive+Room+Song+Wat",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "시각·독립출판"
   },
   {
     "id": "bk-132",
@@ -1404,7 +1459,7 @@
     "name_kr": "Urban 스튜디오 (Bang Rak 인디 공간)",
     "name_en": "Urban Gallery Bang Rak",
     "category": "visual",
-    "category_label": "📸 시각·독립출판",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.734645,
     "lng": 100.488709,
     "district": "Bang Rak",
@@ -1420,7 +1475,8 @@
     "highlight_kr": "방콕 Bang Rak 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Rak, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Urban+Gallery+Bang+Rak",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "시각·독립출판"
   },
   {
     "id": "bk-133",
@@ -1428,7 +1484,7 @@
     "name_kr": "Urban 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Urban Studio Bang Krachao",
     "category": "visual",
-    "category_label": "📸 시각·독립출판",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.758673,
     "lng": 100.523534,
     "district": "Bang Krachao",
@@ -1444,7 +1500,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Urban+Studio+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "시각·독립출판"
   },
   {
     "id": "bk-134",
@@ -1452,7 +1509,7 @@
     "name_kr": "Echo 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Echo Space Bang Krachao",
     "category": "textile",
-    "category_label": "🧶 텍스타일·천연염색",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 13.744096,
     "lng": 100.541512,
     "district": "Bang Krachao",
@@ -1468,7 +1525,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Echo+Space+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "텍스타일·천연염색"
   },
   {
     "id": "bk-135",
@@ -1500,7 +1558,7 @@
     "name_kr": "Raw 스튜디오 (Phra Khanong 인디 공간)",
     "name_en": "Raw Room Phra Khanong",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.75632,
     "lng": 100.492739,
     "district": "Phra Khanong",
@@ -1516,7 +1574,8 @@
     "highlight_kr": "방콕 Phra Khanong 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Phra Khanong, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Raw+Room+Phra+Khanong",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "bk-137",
@@ -1524,7 +1583,7 @@
     "name_kr": "Craft 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Craft Project Bang Krachao",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.783907,
     "lng": 100.526993,
     "district": "Bang Krachao",
@@ -1540,7 +1599,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Craft+Project+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "bk-138",
@@ -1548,7 +1608,7 @@
     "name_kr": "Loom 스튜디오 (Song Wat 인디 공간)",
     "name_en": "Loom Collective Song Wat",
     "category": "artspace",
-    "category_label": "🏛️ 복합문화·공방",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.716862,
     "lng": 100.557408,
     "district": "Song Wat",
@@ -1564,7 +1624,8 @@
     "highlight_kr": "방콕 Song Wat 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Song Wat, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Loom+Collective+Song+Wat",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "복합문화·공방"
   },
   {
     "id": "bk-139",
@@ -1572,7 +1633,7 @@
     "name_kr": "Echo 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Echo Room Bang Krachao",
     "category": "textile",
-    "category_label": "🧶 텍스타일·천연염색",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 13.737104,
     "lng": 100.549391,
     "district": "Bang Krachao",
@@ -1588,7 +1649,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Echo+Room+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "텍스타일·천연염색"
   },
   {
     "id": "bk-140",
@@ -1596,7 +1658,7 @@
     "name_kr": "Hidden 스튜디오 (Phra Khanong 인디 공간)",
     "name_en": "Hidden Workshop Phra Khanong",
     "category": "woodwork",
-    "category_label": "🪑 목공·업사이클링",
+    "category_label": "🪵 목공·우드",
     "lat": 13.752998,
     "lng": 100.494476,
     "district": "Phra Khanong",
@@ -1612,7 +1674,8 @@
     "highlight_kr": "방콕 Phra Khanong 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Phra Khanong, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Hidden+Workshop+Phra+Khanong",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "목공·업사이클링"
   },
   {
     "id": "bk-141",
@@ -1620,7 +1683,7 @@
     "name_kr": "Loom 스튜디오 (Sathon 인디 공간)",
     "name_en": "Loom Atelier Sathon",
     "category": "woodwork",
-    "category_label": "🪑 목공·업사이클링",
+    "category_label": "🪵 목공·우드",
     "lat": 13.760645,
     "lng": 100.539823,
     "district": "Sathon",
@@ -1636,7 +1699,8 @@
     "highlight_kr": "방콕 Sathon 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Sathon, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Loom+Atelier+Sathon",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "목공·업사이클링"
   },
   {
     "id": "bk-142",
@@ -1644,7 +1708,7 @@
     "name_kr": "Hidden 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Hidden Lab Bang Krachao",
     "category": "textile",
-    "category_label": "🧶 텍스타일·천연염색",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 13.737337,
     "lng": 100.497773,
     "district": "Bang Krachao",
@@ -1660,7 +1724,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Hidden+Lab+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "텍스타일·천연염색"
   },
   {
     "id": "bk-143",
@@ -1668,7 +1733,7 @@
     "name_kr": "Archive 스튜디오 (Ekkamai 인디 공간)",
     "name_en": "Archive Workshop Ekkamai",
     "category": "artspace",
-    "category_label": "🏛️ 복합문화·공방",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.71752,
     "lng": 100.5013,
     "district": "Ekkamai",
@@ -1684,7 +1749,8 @@
     "highlight_kr": "방콕 Ekkamai 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Ekkamai, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Archive+Workshop+Ekkamai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "복합문화·공방"
   },
   {
     "id": "bk-144",
@@ -1692,7 +1758,7 @@
     "name_kr": "Archive 스튜디오 (Charoen Krung 인디 공간)",
     "name_en": "Archive Space Charoen Krung",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.760729,
     "lng": 100.478238,
     "district": "Charoen Krung",
@@ -1708,7 +1774,8 @@
     "highlight_kr": "방콕 Charoen Krung 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Charoen Krung, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Archive+Space+Charoen+Krung",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "bk-145",
@@ -1716,7 +1783,7 @@
     "name_kr": "Urban 스튜디오 (Song Wat 인디 공간)",
     "name_en": "Urban Atelier Song Wat",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.780654,
     "lng": 100.490819,
     "district": "Song Wat",
@@ -1732,7 +1799,8 @@
     "highlight_kr": "방콕 Song Wat 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Song Wat, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Urban+Atelier+Song+Wat",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "bk-146",
@@ -1740,7 +1808,7 @@
     "name_kr": "Blank 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Blank Project Bang Krachao",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.716782,
     "lng": 100.475632,
     "district": "Bang Krachao",
@@ -1756,7 +1824,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Blank+Project+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "bk-147",
@@ -1764,7 +1833,7 @@
     "name_kr": "Blank 스튜디오 (Bang Rak 인디 공간)",
     "name_en": "Blank Space Bang Rak",
     "category": "woodwork",
-    "category_label": "🪑 목공·업사이클링",
+    "category_label": "🪵 목공·우드",
     "lat": 13.743455,
     "lng": 100.486232,
     "district": "Bang Rak",
@@ -1780,7 +1849,8 @@
     "highlight_kr": "방콕 Bang Rak 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Rak, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Blank+Space+Bang+Rak",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "목공·업사이클링"
   },
   {
     "id": "bk-148",
@@ -1812,7 +1882,7 @@
     "name_kr": "Archive 스튜디오 (Samsen 인디 공간)",
     "name_en": "Archive Workshop Samsen",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.748583,
     "lng": 100.542873,
     "district": "Samsen",
@@ -1828,7 +1898,8 @@
     "highlight_kr": "방콕 Samsen 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Samsen, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Archive+Workshop+Samsen",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "bk-150",
@@ -1884,7 +1955,7 @@
     "name_kr": "Hidden 스튜디오 (Ekkamai 인디 공간)",
     "name_en": "Hidden Project Ekkamai",
     "category": "woodwork",
-    "category_label": "🪑 목공·업사이클링",
+    "category_label": "🪵 목공·우드",
     "lat": 13.7011,
     "lng": 100.558464,
     "district": "Ekkamai",
@@ -1900,7 +1971,8 @@
     "highlight_kr": "방콕 Ekkamai 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Ekkamai, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Hidden+Project+Ekkamai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "목공·업사이클링"
   },
   {
     "id": "bk-153",
@@ -1908,7 +1980,7 @@
     "name_kr": "Blank 스튜디오 (Charoen Krung 인디 공간)",
     "name_en": "Blank Studio Charoen Krung",
     "category": "visual",
-    "category_label": "📸 시각·독립출판",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.761839,
     "lng": 100.562782,
     "district": "Charoen Krung",
@@ -1924,7 +1996,8 @@
     "highlight_kr": "방콕 Charoen Krung 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Charoen Krung, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Blank+Studio+Charoen+Krung",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "시각·독립출판"
   },
   {
     "id": "bk-154",
@@ -1932,7 +2005,7 @@
     "name_kr": "Echo 스튜디오 (Samsen 인디 공간)",
     "name_en": "Echo Collective Samsen",
     "category": "artspace",
-    "category_label": "🏛️ 복합문화·공방",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.744269,
     "lng": 100.553718,
     "district": "Samsen",
@@ -1948,7 +2021,8 @@
     "highlight_kr": "방콕 Samsen 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Samsen, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Echo+Collective+Samsen",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "복합문화·공방"
   },
   {
     "id": "bk-155",
@@ -1956,7 +2030,7 @@
     "name_kr": "Roots 스튜디오 (Ekkamai 인디 공간)",
     "name_en": "Roots Gallery Ekkamai",
     "category": "textile",
-    "category_label": "🧶 텍스타일·천연염색",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 13.726377,
     "lng": 100.556041,
     "district": "Ekkamai",
@@ -1972,7 +2046,8 @@
     "highlight_kr": "방콕 Ekkamai 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Ekkamai, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Roots+Gallery+Ekkamai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "텍스타일·천연염색"
   },
   {
     "id": "bk-156",
@@ -1980,7 +2055,7 @@
     "name_kr": "Woven 스튜디오 (Bang Rak 인디 공간)",
     "name_en": "Woven Space Bang Rak",
     "category": "artspace",
-    "category_label": "🏛️ 복합문화·공방",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.741139,
     "lng": 100.487749,
     "district": "Bang Rak",
@@ -1996,7 +2071,8 @@
     "highlight_kr": "방콕 Bang Rak 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Rak, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Woven+Space+Bang+Rak",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "복합문화·공방"
   },
   {
     "id": "bk-157",
@@ -2004,7 +2080,7 @@
     "name_kr": "Hidden 스튜디오 (Song Wat 인디 공간)",
     "name_en": "Hidden Gallery Song Wat",
     "category": "visual",
-    "category_label": "📸 시각·독립출판",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.724302,
     "lng": 100.541789,
     "district": "Song Wat",
@@ -2020,7 +2096,8 @@
     "highlight_kr": "방콕 Song Wat 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Song Wat, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Hidden+Gallery+Song+Wat",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "시각·독립출판"
   },
   {
     "id": "bk-158",
@@ -2028,7 +2105,7 @@
     "name_kr": "Blank 스튜디오 (Sathon 인디 공간)",
     "name_en": "Blank Project Sathon",
     "category": "visual",
-    "category_label": "📸 시각·독립출판",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.772798,
     "lng": 100.538003,
     "district": "Sathon",
@@ -2044,7 +2121,8 @@
     "highlight_kr": "방콕 Sathon 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Sathon, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Blank+Project+Sathon",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "시각·독립출판"
   },
   {
     "id": "bk-159",
@@ -2052,7 +2130,7 @@
     "name_kr": "Woven 스튜디오 (Song Wat 인디 공간)",
     "name_en": "Woven Gallery Song Wat",
     "category": "coffee",
-    "category_label": "☕ 커피·아티잔",
+    "category_label": "☕ 카페·아티잔",
     "lat": 13.774329,
     "lng": 100.533416,
     "district": "Song Wat",
@@ -2068,7 +2146,8 @@
     "highlight_kr": "방콕 Song Wat 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Song Wat, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Woven+Gallery+Song+Wat",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "커피·아티잔"
   },
   {
     "id": "bk-160",
@@ -2076,7 +2155,7 @@
     "name_kr": "Analog 스튜디오 (Song Wat 인디 공간)",
     "name_en": "Analog Atelier Song Wat",
     "category": "textile",
-    "category_label": "🧶 텍스타일·천연염색",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 13.778251,
     "lng": 100.547815,
     "district": "Song Wat",
@@ -2092,7 +2171,8 @@
     "highlight_kr": "방콕 Song Wat 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Song Wat, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Analog+Atelier+Song+Wat",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "텍스타일·천연염색"
   },
   {
     "id": "bk-161",
@@ -2124,7 +2204,7 @@
     "name_kr": "Hidden 스튜디오 (Ekkamai 인디 공간)",
     "name_en": "Hidden Collective Ekkamai",
     "category": "woodwork",
-    "category_label": "🪑 목공·업사이클링",
+    "category_label": "🪵 목공·우드",
     "lat": 13.690128,
     "lng": 100.54021,
     "district": "Ekkamai",
@@ -2140,7 +2220,8 @@
     "highlight_kr": "방콕 Ekkamai 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Ekkamai, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Hidden+Collective+Ekkamai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "목공·업사이클링"
   },
   {
     "id": "bk-163",
@@ -2148,7 +2229,7 @@
     "name_kr": "Echo 스튜디오 (Ari 인디 공간)",
     "name_en": "Echo House Ari",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.746088,
     "lng": 100.531033,
     "district": "Ari",
@@ -2164,7 +2245,8 @@
     "highlight_kr": "방콕 Ari 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Ari, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Echo+House+Ari",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "bk-164",
@@ -2220,7 +2302,7 @@
     "name_kr": "Craft 스튜디오 (Samsen 인디 공간)",
     "name_en": "Craft Project Samsen",
     "category": "woodwork",
-    "category_label": "🪑 목공·업사이클링",
+    "category_label": "🪵 목공·우드",
     "lat": 13.750284,
     "lng": 100.501181,
     "district": "Samsen",
@@ -2236,7 +2318,8 @@
     "highlight_kr": "방콕 Samsen 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Samsen, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Craft+Project+Samsen",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "목공·업사이클링"
   },
   {
     "id": "bk-167",
@@ -2244,7 +2327,7 @@
     "name_kr": "Analog 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Analog Project Bang Krachao",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.75765,
     "lng": 100.562012,
     "district": "Bang Krachao",
@@ -2260,7 +2343,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Analog+Project+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "bk-168",
@@ -2268,7 +2352,7 @@
     "name_kr": "Hidden 스튜디오 (Ari 인디 공간)",
     "name_en": "Hidden Lab Ari",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.782513,
     "lng": 100.546571,
     "district": "Ari",
@@ -2284,7 +2368,8 @@
     "highlight_kr": "방콕 Ari 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Ari, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Hidden+Lab+Ari",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "bk-169",
@@ -2292,7 +2377,7 @@
     "name_kr": "Raw 스튜디오 (Song Wat 인디 공간)",
     "name_en": "Raw Space Song Wat",
     "category": "visual",
-    "category_label": "📸 시각·독립출판",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.715993,
     "lng": 100.532399,
     "district": "Song Wat",
@@ -2308,7 +2393,8 @@
     "highlight_kr": "방콕 Song Wat 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Song Wat, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Raw+Space+Song+Wat",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "시각·독립출판"
   },
   {
     "id": "bk-170",
@@ -2316,7 +2402,7 @@
     "name_kr": "Woven 스튜디오 (Bang Krachao 인디 공간)",
     "name_en": "Woven Lab Bang Krachao",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.777,
     "lng": 100.556335,
     "district": "Bang Krachao",
@@ -2332,7 +2418,8 @@
     "highlight_kr": "방콕 Bang Krachao 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Krachao, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Woven+Lab+Bang+Krachao",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "bk-171",
@@ -2340,7 +2427,7 @@
     "name_kr": "Blank 스튜디오 (Samsen 인디 공간)",
     "name_en": "Blank Atelier Samsen",
     "category": "textile",
-    "category_label": "🧶 텍스타일·천연염색",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 13.720839,
     "lng": 100.493045,
     "district": "Samsen",
@@ -2356,7 +2443,8 @@
     "highlight_kr": "방콕 Samsen 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Samsen, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Blank+Atelier+Samsen",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "텍스타일·천연염색"
   },
   {
     "id": "bk-172",
@@ -2364,7 +2452,7 @@
     "name_kr": "Urban 스튜디오 (Song Wat 인디 공간)",
     "name_en": "Urban Lab Song Wat",
     "category": "coffee",
-    "category_label": "☕ 커피·아티잔",
+    "category_label": "☕ 카페·아티잔",
     "lat": 13.751972,
     "lng": 100.521217,
     "district": "Song Wat",
@@ -2380,7 +2468,8 @@
     "highlight_kr": "방콕 Song Wat 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Song Wat, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Urban+Lab+Song+Wat",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "커피·아티잔"
   },
   {
     "id": "bk-173",
@@ -2388,7 +2477,7 @@
     "name_kr": "Urban 스튜디오 (Ari 인디 공간)",
     "name_en": "Urban Collective Ari",
     "category": "visual",
-    "category_label": "📸 시각·독립출판",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.784562,
     "lng": 100.490092,
     "district": "Ari",
@@ -2404,7 +2493,8 @@
     "highlight_kr": "방콕 Ari 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Ari, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Urban+Collective+Ari",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "시각·독립출판"
   },
   {
     "id": "bk-174",
@@ -2412,7 +2502,7 @@
     "name_kr": "Slow 스튜디오 (Bang Rak 인디 공간)",
     "name_en": "Slow Collective Bang Rak",
     "category": "living",
-    "category_label": "🌿 리빙·에코",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.784418,
     "lng": 100.519774,
     "district": "Bang Rak",
@@ -2428,7 +2518,8 @@
     "highlight_kr": "방콕 Bang Rak 깊숙이 자리 잡은 로컬 크리에이터들의 숨은 안식처. 장인의 손길이 담긴 작품들을 만날 수 있다.",
     "highlight_en": "A hidden sanctuary for local creators deep inside Bang Rak, showcasing authentic artisanal works and slow living values.",
     "google_maps_query": "Slow+Collective+Bang+Rak",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "리빙·에코"
   },
   {
     "id": "cm-103",
@@ -2436,7 +2527,7 @@
     "name_kr": "칼름 빌리지",
     "name_en": "Kalm Village",
     "category": "design_center",
-    "category_label": "Craft Archive",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 18.7885,
     "lng": 98.989,
     "district": "Old City",
@@ -2449,7 +2540,8 @@
       "OldCity"
     ],
     "highlight_kr": "치앙마이 올드시티 장인 아키텍처 & 텍스타일 하우스",
-    "google_maps_query": "Kalm Village+Chiangmai"
+    "google_maps_query": "Kalm Village+Chiangmai",
+    "category_detail": "Craft Archive"
   },
   {
     "id": "cm-104",
@@ -2457,7 +2549,7 @@
     "name_kr": "멩라이 가마",
     "name_en": "Mengrai Kilns",
     "category": "ceramic_studio",
-    "category_label": "Heritage Celadon",
+    "category_label": "🏺 도예·세라믹",
     "lat": 18.777,
     "lng": 98.985,
     "district": "Old Wall",
@@ -2470,7 +2562,8 @@
       "OldWall"
     ],
     "highlight_kr": "1973년부터 이어져 온 전통 에메랄드 셀라돈 도예 가마",
-    "google_maps_query": "Mengrai Kilns+Chiangmai"
+    "google_maps_query": "Mengrai Kilns+Chiangmai",
+    "category_detail": "Heritage Celadon"
   },
   {
     "id": "bk-176",
@@ -2478,7 +2571,7 @@
     "name_kr": "콘 넘버구",
     "name_en": "Cone No.9",
     "category": "ceramic_studio",
-    "category_label": "High-Fire Pottery",
+    "category_label": "🏺 도예·세라믹",
     "lat": 13.733,
     "lng": 100.581,
     "district": "Thong Lo",
@@ -2491,7 +2584,8 @@
       "ThongLo"
     ],
     "highlight_kr": "1250℃ 고온 가마 도예 스튜디오 & 푸어오버 핸드드립 아틀리에",
-    "google_maps_query": "Cone No.9+Bangkok"
+    "google_maps_query": "Cone No.9+Bangkok",
+    "category_detail": "High-Fire Pottery"
   },
   {
     "id": "bk-177",
@@ -2499,7 +2593,7 @@
     "name_kr": "웨어하우스 30",
     "name_en": "Warehouse 30",
     "category": "design_center",
-    "category_label": "Design Complex",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.7295,
     "lng": 100.514,
     "district": "Charoenkrung",
@@ -2512,7 +2606,8 @@
       "Charoenkrung"
     ],
     "highlight_kr": "2차 세계대전 군수 창고를 재생한 독창적 독립 디자인 단지",
-    "google_maps_query": "Warehouse 30+Bangkok"
+    "google_maps_query": "Warehouse 30+Bangkok",
+    "category_detail": "Design Complex"
   },
   {
     "id": "bk-178",
@@ -2520,7 +2615,7 @@
     "name_kr": "아운 포터리",
     "name_en": "Aoon Pottery",
     "category": "ceramic_studio",
-    "category_label": "Shophouse Pottery",
+    "category_label": "🏺 도예·세라믹",
     "lat": 13.738,
     "lng": 100.5115,
     "district": "Talat Noi",
@@ -2533,7 +2628,8 @@
       "Shophouse"
     ],
     "highlight_kr": "딸랏노이 골목 100년 숍하우스의 장작 소성 수제 도예 공방",
-    "google_maps_query": "Aoon Pottery+Bangkok"
+    "google_maps_query": "Aoon Pottery+Bangkok",
+    "category_detail": "Shophouse Pottery"
   },
   {
     "id": "bk-179",
@@ -2541,7 +2637,7 @@
     "name_kr": "이즈 스튜디오",
     "name_en": "Ease Studio",
     "category": "craft_atelier",
-    "category_label": "Spatial Embroidery",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.712,
     "lng": 100.592,
     "district": "Phra Khanong",
@@ -2554,7 +2650,8 @@
       "PhraKhanong"
     ],
     "highlight_kr": "산업용 자수를 3차원 입체 건축 파티션과 가구로 승화시킨 아트랩",
-    "google_maps_query": "Ease Studio+Bangkok"
+    "google_maps_query": "Ease Studio+Bangkok",
+    "category_detail": "Spatial Embroidery"
   },
   {
     "id": "bk-180",
@@ -2562,7 +2659,7 @@
     "name_kr": "아타 갤러리",
     "name_en": "Atta Gallery",
     "category": "art_gallery",
-    "category_label": "Art Jewelry & Craft",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.7275,
     "lng": 100.5135,
     "district": "Charoenkrung",
@@ -2575,7 +2672,8 @@
       "Charoenkrung"
     ],
     "highlight_kr": "태국 및 세계 현대 공예와 조형 아트 주얼리 전문 아트 갤러리",
-    "google_maps_query": "Atta Gallery+Bangkok"
+    "google_maps_query": "Atta Gallery+Bangkok",
+    "category_detail": "Art Jewelry & Craft"
   },
   {
     "id": "bk-181",
@@ -2583,7 +2681,7 @@
     "name_kr": "반밧 놋그릇 마을",
     "name_en": "Baan Bat Bronze Village",
     "category": "craft_atelier",
-    "category_label": "Bronze Monk Bowls",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.751,
     "lng": 100.506,
     "district": "Old Town Canal",
@@ -2596,7 +2694,8 @@
       "OldTown"
     ],
     "highlight_kr": "200년 아유타야 단조 기법으로 해머링하는 방콕 유일 수제 놋그릇 마을",
-    "google_maps_query": "Baan Bat Bronze Village+Bangkok"
+    "google_maps_query": "Baan Bat Bronze Village+Bangkok",
+    "category_detail": "Bronze Monk Bowls"
   },
   {
     "id": "bk-182",
@@ -2604,7 +2703,7 @@
     "name_kr": "사응우안 직물 공방",
     "name_en": "Sa-nguan Silk Weaving",
     "category": "craft_atelier",
-    "category_label": "Handloom Thai Silk",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.722,
     "lng": 100.485,
     "district": "Thonburi",
@@ -2617,7 +2716,8 @@
       "Thonburi"
     ],
     "highlight_kr": "톤부리 골목 목재 수동 베틀과 천연 염색 전통 태국 실크 공방",
-    "google_maps_query": "Sa-nguan Silk Weaving+Bangkok"
+    "google_maps_query": "Sa-nguan Silk Weaving+Bangkok",
+    "category_detail": "Handloom Thai Silk"
   },
   {
     "id": "cm-112",
@@ -2625,7 +2725,7 @@
     "name_kr": "바안 타와이 목공예 마을",
     "name_en": "Baan Tawai Woodcraft Village",
     "category": "craft_atelier",
-    "category_label": "Teakwood Carving",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 18.687,
     "lng": 98.948,
     "district": "Hang Dong",
@@ -2638,7 +2738,8 @@
       "HangDong"
     ],
     "highlight_kr": "치앙마이 항동 계곡의 전설적인 티크목 조각 장인 마을",
-    "google_maps_query": "Baan Tawai Woodcraft Village+Chiangmai"
+    "google_maps_query": "Baan Tawai Woodcraft Village+Chiangmai",
+    "category_detail": "Teakwood Carving"
   },
   {
     "id": "cm-113",
@@ -2646,7 +2747,7 @@
     "name_kr": "왓 우몽 예술가 마을",
     "name_en": "Wat Umong Artists' Village",
     "category": "art_gallery",
-    "category_label": "Forest Art Studio",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 18.783,
     "lng": 98.951,
     "district": "Suthep Forest",
@@ -2659,7 +2760,8 @@
       "WatUmong"
     ],
     "highlight_kr": "우몽 사원 숲속 깊은 곳에 자리 잡은 명상 도예 및 회화 랩",
-    "google_maps_query": "Wat Umong Artists' Village+Chiangmai"
+    "google_maps_query": "Wat Umong Artists' Village+Chiangmai",
+    "category_detail": "Forest Art Studio"
   },
   {
     "id": "cm-114",
@@ -2667,7 +2769,7 @@
     "name_kr": "샹그릴라 세라믹 아틀리에",
     "name_en": "Shangrila Ceramic Atelier",
     "category": "ceramic_studio",
-    "category_label": "Ash Glaze Pottery",
+    "category_label": "🏺 도예·세라믹",
     "lat": 18.752,
     "lng": 98.932,
     "district": "Hang Dong",
@@ -2680,7 +2782,8 @@
       "HangDong"
     ],
     "highlight_kr": "자연 재 재와 천연 광물 유약으로 빚는 항동 핸드메이드 도예 스튜디오",
-    "google_maps_query": "Shangrila Ceramic Atelier+Chiangmai"
+    "google_maps_query": "Shangrila Ceramic Atelier+Chiangmai",
+    "category_detail": "Ash Glaze Pottery"
   },
   {
     "id": "cm-115",
@@ -2688,7 +2791,7 @@
     "name_kr": "매림 인디고 염색 마을",
     "name_en": "Mae Rim Organic Indigo Lab",
     "category": "craft_atelier",
-    "category_label": "Organic Indigo Textile",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 18.918,
     "lng": 98.935,
     "district": "Mae Rim",
@@ -2701,7 +2804,8 @@
       "MaeRim"
     ],
     "highlight_kr": "매림 계곡의 천연 쪽 항아리 발효 실크 및 코튼 염색 장인 랩",
-    "google_maps_query": "Mae Rim Organic Indigo Lab+Chiangmai"
+    "google_maps_query": "Mae Rim Organic Indigo Lab+Chiangmai",
+    "category_detail": "Organic Indigo Textile"
   },
   {
     "id": "cm-116",
@@ -2709,7 +2813,7 @@
     "name_kr": "파แด드 목조 건축 아틀리에",
     "name_en": "Pa Daet Timber Architecture Atelier",
     "category": "design_center",
-    "category_label": "Timber Joinery",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 18.745,
     "lng": 98.988,
     "district": "Pa Daet",
@@ -2722,7 +2826,8 @@
       "PaDaet"
     ],
     "highlight_kr": "핑 강 하류 전통 란나 목조 결합 기술을 현대 가구로 재해석한 스튜디오",
-    "google_maps_query": "Pa Daet Timber Architecture Atelier+Chiangmai"
+    "google_maps_query": "Pa Daet Timber Architecture Atelier+Chiangmai",
+    "category_detail": "Timber Joinery"
   },
   {
     "id": "cm-117",
@@ -2730,7 +2835,7 @@
     "name_kr": "스튜디오 카오 소이",
     "name_en": "Studio Khao Soi Pottery",
     "category": "ceramic_studio",
-    "category_label": "Local Terracotta",
+    "category_label": "🏺 도예·세라믹",
     "lat": 18.7912,
     "lng": 98.9688,
     "district": "Nimman Side Alley",
@@ -2743,7 +2848,8 @@
       "LocalCraft"
     ],
     "highlight_kr": "님만해민 골목 끝 란나 식기류 전문 조형 테라코타 공방",
-    "google_maps_query": "Studio Khao Soi Pottery+Chiangmai"
+    "google_maps_query": "Studio Khao Soi Pottery+Chiangmai",
+    "category_detail": "Local Terracotta"
   },
   {
     "id": "cm-118",
@@ -2751,7 +2857,7 @@
     "name_kr": "더 도이 수텝 공예 집하장",
     "name_en": "The Doi Suthep Craft Collective",
     "category": "design_center",
-    "category_label": "Artisan Collective",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 18.805,
     "lng": 98.921,
     "district": "Doi Suthep Foot",
@@ -2764,7 +2870,8 @@
       "DoiSuthep"
     ],
     "highlight_kr": "수텝 산 자락 산악 부족 전통 섬유 및 대나무 공예 협동조합",
-    "google_maps_query": "The Doi Suthep Craft Collective+Chiangmai"
+    "google_maps_query": "The Doi Suthep Craft Collective+Chiangmai",
+    "category_detail": "Artisan Collective"
   },
   {
     "id": "bk-183",
@@ -2772,7 +2879,7 @@
     "name_kr": "송왓 뉴웨이브 숍하우스",
     "name_en": "Song Wat Heritage Shophouse Studio",
     "category": "design_center",
-    "category_label": "Heritage Regeneration",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.7392,
     "lng": 100.5078,
     "district": "Song Wat",
@@ -2785,7 +2892,8 @@
       "Regeneration"
     ],
     "highlight_kr": "차이나타운 송왓 길 100년 건물을 재생한 뉴웨이브 디자이너 집결지",
-    "google_maps_query": "Song Wat Heritage Shophouse Studio+Bangkok"
+    "google_maps_query": "Song Wat Heritage Shophouse Studio+Bangkok",
+    "category_detail": "Heritage Regeneration"
   },
   {
     "id": "bk-184",
@@ -2793,7 +2901,7 @@
     "name_kr": "아리 디자인 서클",
     "name_en": "Ari Creative Design Circle",
     "category": "design_center",
-    "category_label": "Urban Lifestyle Design",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.7802,
     "lng": 100.5448,
     "district": "Ari Soi 4",
@@ -2806,7 +2914,8 @@
       "UrbanDesign"
     ],
     "highlight_kr": "방콕 아리 골목 젊은 건축가들과 도예가들의 서큘러 라이프스타일 숍",
-    "google_maps_query": "Ari Creative Design Circle+Bangkok"
+    "google_maps_query": "Ari Creative Design Circle+Bangkok",
+    "category_detail": "Urban Lifestyle Design"
   },
   {
     "id": "bk-185",
@@ -2814,7 +2923,7 @@
     "name_kr": "톤부리 운하 유리공예 스튜디오",
     "name_en": "Thonburi Canal Glasswork Studio",
     "category": "craft_atelier",
-    "category_label": "Blown Glasswork",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.725,
     "lng": 100.478,
     "district": "Thonburi Canal",
@@ -2827,7 +2936,8 @@
       "Canal"
     ],
     "highlight_kr": "톤부리 옛 운하 변 블론 글래스 조형 등 및 수제 유리 조명 아틀리에",
-    "google_maps_query": "Thonburi Canal Glasswork Studio+Bangkok"
+    "google_maps_query": "Thonburi Canal Glasswork Studio+Bangkok",
+    "category_detail": "Blown Glasswork"
   },
   {
     "id": "bk-186",
@@ -2835,7 +2945,7 @@
     "name_kr": "방람푸 은세공 장인 랩",
     "name_en": "Banglamphu Silversmith Atelier",
     "category": "craft_atelier",
-    "category_label": "Silversmith & Jewelry",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.76,
     "lng": 100.497,
     "district": "Banglamphu",
@@ -2848,7 +2958,8 @@
       "OldBangkok"
     ],
     "highlight_kr": "방람푸 옛 올드타운 거리의 수제 은세공 장인 가문 비스포크 스튜디오",
-    "google_maps_query": "Banglamphu Silversmith Atelier+Bangkok"
+    "google_maps_query": "Banglamphu Silversmith Atelier+Bangkok",
+    "category_detail": "Silversmith & Jewelry"
   },
   {
     "id": "bk-187",
@@ -2856,7 +2967,7 @@
     "name_kr": "삼센 페이퍼 크래프트 아틀리에",
     "name_en": "Samsen Handmade Paper Atelier",
     "category": "craft_atelier",
-    "category_label": "Mulberry Paper Craft",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.771,
     "lng": 100.502,
     "district": "Samsen",
@@ -2869,7 +2980,8 @@
       "Samsen"
     ],
     "highlight_kr": "닥나무 한지 및 닥종이 제본 수공예 책을 짓는 삼센 로컬 공방",
-    "google_maps_query": "Samsen Handmade Paper Atelier+Bangkok"
+    "google_maps_query": "Samsen Handmade Paper Atelier+Bangkok",
+    "category_detail": "Mulberry Paper Craft"
   },
   {
     "id": "kr-cc-26",
@@ -2877,7 +2989,7 @@
     "name_kr": "춘천 약사천 수공예 아틀리에",
     "name_en": "Chuncheon Yaksacheon Craft Studio",
     "category": "craft_atelier",
-    "category_label": "Korean Ceramic & Wood",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 37.871,
     "lng": 127.728,
     "district": "Yaksacheon",
@@ -2890,7 +3002,8 @@
       "KoreanCraft"
     ],
     "highlight_kr": "춘천 약사천 길 따라 퍼진 한국 전통 도예 및 분청사기 조형 공방",
-    "google_maps_query": "Chuncheon Yaksacheon Craft Studio"
+    "google_maps_query": "Chuncheon Yaksacheon Craft Studio",
+    "category_detail": "Korean Ceramic & Wood"
   },
   {
     "id": "kr-cc-27",
@@ -2898,7 +3011,7 @@
     "name_kr": "서울 창신 텍스타일 랩",
     "name_en": "Seoul Changsin Textile Atelier",
     "category": "craft_atelier",
-    "category_label": "Heritage Textile",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 37.575,
     "lng": 127.012,
     "district": "Changsin-dong",
@@ -2911,7 +3024,9 @@
       "Textile"
     ],
     "highlight_kr": "서울 봉제 역사 거리 창신동 아틀리에의 현대 조형 자수 및 천연 염색 랩",
-    "google_maps_query": "Seoul Changsin Textile Atelier"
+    "google_maps_query": "Seoul Changsin Textile Atelier",
+    "category_detail": "Heritage Textile",
+    "area": "서울"
   },
   {
     "id": "kr-cc-28",
@@ -2919,7 +3034,7 @@
     "name_kr": "성수 세라믹 & 오브제 아틀리에",
     "name_en": "Seongsu Ceramic & Objet Studio",
     "category": "ceramic_studio",
-    "category_label": "Minimalist Porcelain",
+    "category_label": "🏺 도예·세라믹",
     "lat": 37.544,
     "lng": 127.056,
     "district": "Seongsu",
@@ -2932,7 +3047,9 @@
       "Porcelain"
     ],
     "highlight_kr": "성수동 붉은 벽돌 주택을 개조한 미니멀 백자 및 오브제 도예 공방",
-    "google_maps_query": "Seongsu Ceramic & Objet Studio"
+    "google_maps_query": "Seongsu Ceramic & Objet Studio",
+    "category_detail": "Minimalist Porcelain",
+    "area": "서울"
   },
   {
     "id": "bk-188",
@@ -2940,7 +3057,7 @@
     "name_kr": "길디드 가든 포터리",
     "name_en": "Gilded Garden Pottery",
     "category": "ceramic_studio",
-    "category_label": "Garden Pottery",
+    "category_label": "🏺 도예·세라믹",
     "lat": 13.7812,
     "lng": 100.5435,
     "district": "Ari Soi 4",
@@ -2953,7 +3070,8 @@
       "Ari"
     ],
     "highlight_kr": "아리 4골목 정원 정원에서 펼쳐지는 도예 스튜디오",
-    "google_maps_query": "Gilded Garden Pottery+Bangkok"
+    "google_maps_query": "Gilded Garden Pottery+Bangkok",
+    "category_detail": "Garden Pottery"
   },
   {
     "id": "bk-189",
@@ -2961,7 +3079,7 @@
     "name_kr": "에브리데이 보태니컬 랩",
     "name_en": "Everyday Botanical Lab",
     "category": "craft_atelier",
-    "category_label": "Organic Skincare",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.7805,
     "lng": 100.5442,
     "district": "Ari Alley",
@@ -2974,7 +3092,8 @@
       "Ari"
     ],
     "highlight_kr": "태국 식물 허브 에센셜 오일 & 천연 수제 비누 공방",
-    "google_maps_query": "Everyday Botanical Lab+Bangkok"
+    "google_maps_query": "Everyday Botanical Lab+Bangkok",
+    "category_detail": "Organic Skincare"
   },
   {
     "id": "bk-190",
@@ -2982,7 +3101,7 @@
     "name_kr": "솜땀 & 크래프트 하우스",
     "name_en": "Somtum & Craft House",
     "category": "design_center",
-    "category_label": "Teak Dining & Craft",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.782,
     "lng": 100.545,
     "district": "Ari Creative Quarter",
@@ -2995,7 +3114,8 @@
       "Ari"
     ],
     "highlight_kr": "티크목 식기류 및 테라코타 식기를 사용하는 헤리티지 다이닝 랩",
-    "google_maps_query": "Somtum & Craft House+Bangkok"
+    "google_maps_query": "Somtum & Craft House+Bangkok",
+    "category_detail": "Teak Dining & Craft"
   },
   {
     "id": "tb-tb-001",
@@ -3003,7 +3123,7 @@
     "name_kr": "Pordee Design (인디 공방)",
     "name_en": "Pordee Design",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.7987,
     "lng": 100.5508,
     "district": "Chatuchak Weekend Market, Section 3, Soi 44/1",
@@ -3027,7 +3147,7 @@
     "name_kr": "Somewhere Bag Atelier (인디 공방)",
     "name_en": "Somewhere Bag Atelier",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.8001,
     "lng": 100.549,
     "district": "Chatuchak Section 4 & Ari Pop-up",
@@ -3051,7 +3171,7 @@
     "name_kr": "Uncle Neighbor Craft (인디 공방)",
     "name_en": "Uncle Neighbor Craft",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 18.79,
     "lng": 98.985,
     "district": "Baan Kang Wat Artisan Village, Studio 04",
@@ -3075,7 +3195,7 @@
     "name_kr": "Butter Butter Studio (인디 공방)",
     "name_en": "Butter Butter Studio",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.75,
     "lng": 100.52,
     "district": "Song Wat / Chinatown Independent Pop-up",
@@ -3099,7 +3219,7 @@
     "name_kr": "Charmlearn Studio (인디 공방)",
     "name_en": "Charmlearn Studio",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.75,
     "lng": 100.52,
     "district": "Bang Lamphu Historic District",
@@ -3123,7 +3243,7 @@
     "name_kr": "Ce Halo Celadon (인디 공방)",
     "name_en": "Ce Halo Celadon",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 18.7974,
     "lng": 98.9693,
     "district": "Nimmanhaemin Soi 1 & Jing Jai Market",
@@ -3147,7 +3267,7 @@
     "name_kr": "Playworks Chiang Mai (인디 공방)",
     "name_en": "Playworks Chiang Mai",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 18.7957,
     "lng": 98.9694,
     "district": "Think Park & One Nimman",
@@ -3171,7 +3291,7 @@
     "name_kr": "White Canvas Ceramics (인디 공방)",
     "name_en": "White Canvas Ceramics",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.8005,
     "lng": 100.549,
     "district": "Chatuchak Section 7 (Ceramic Lane)",
@@ -3195,7 +3315,7 @@
     "name_kr": "Siri Handcraft (인디 공방)",
     "name_en": "Siri Handcraft",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 18.79,
     "lng": 98.985,
     "district": "Jing Jai Market (Rustic Weekend Zone)",
@@ -3219,7 +3339,7 @@
     "name_kr": "Tann Leather Guild (인디 공방)",
     "name_en": "Tann Leather Guild",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.75,
     "lng": 100.52,
     "district": "Khlong San Creative District",
@@ -3243,7 +3363,7 @@
     "name_kr": "Cone Number 9 (인디 공방)",
     "name_en": "Cone Number 9",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.7288,
     "lng": 100.5878,
     "district": "Ekkamai Soi 15 Studio Cafe",
@@ -3267,7 +3387,7 @@
     "name_kr": "Stories Ceramics (인디 공방)",
     "name_en": "Stories Ceramics",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.7368,
     "lng": 100.5681,
     "district": "Sukhumvit Soi 31 Atelier",
@@ -3291,7 +3411,7 @@
     "name_kr": "Give Me Museums (인디 공방)",
     "name_en": "Give Me Museums",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.7464,
     "lng": 100.5338,
     "district": "Siam Square / Independent Art Book Fair",
@@ -3315,7 +3435,7 @@
     "name_kr": "Baan Bat Community Guild (인디 공방)",
     "name_en": "Baan Bat Community Guild",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.75,
     "lng": 100.52,
     "district": "Bamrung Mueang (Soi Ban Bat)",
@@ -3339,7 +3459,7 @@
     "name_kr": "Clay Studio Coffee Sanctuary (인디 공방)",
     "name_en": "Clay Studio Coffee Sanctuary",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 18.79,
     "lng": 98.985,
     "district": "Old Town (Prapokkloa Road)",
@@ -3363,7 +3483,7 @@
     "name_kr": "Lamunlamai Craft Studio (인디 공방)",
     "name_en": "Lamunlamai Craft Studio",
     "category": "talat_makers",
-    "category_label": "🎪 인디 소품 & 마켓",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 13.7217,
     "lng": 100.531,
     "district": "Sathorn / Silom Atelier",
@@ -3387,7 +3507,7 @@
     "name_kr": "효자동 낭만골목 공예 아틀리에",
     "name_en": "Hyoja-dong Romantic Craft Alley",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8685,
     "lng": 127.734,
     "district": "Hyoja-dong, Chuncheon",
@@ -3409,7 +3529,7 @@
     "name_kr": "육림고개 청년 메이커스 랩",
     "name_en": "Yukrim-gogae Youth Makers Lab",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8785,
     "lng": 127.728,
     "district": "Yukrim-gogae, Chuncheon",
@@ -3431,7 +3551,7 @@
     "name_kr": "서면 북한강변 목공 & 도예 산책",
     "name_en": "Seomyeon Riverside Wood & Clay Atelier",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.892,
     "lng": 127.695,
     "district": "Seo-myeon, Chuncheon",
@@ -3453,7 +3573,7 @@
     "name_kr": "글록 셀렉트 샵",
     "name_en": "Gloc Select Shop",
     "category": "indie_boutique",
-    "category_label": "Indie Lifestyle & Stationery Boutique",
+    "category_label": "🎒 패션·주얼리",
     "lat": 13.7797,
     "lng": 100.5448,
     "district": "Ari Soi 2, Phaya Thai",
@@ -3468,7 +3588,8 @@
       "Lifestyle"
     ],
     "highlight_kr": "아리 골목의 심장, 신진 태국 1인 디자이너 및 그래픽·스테이셔너리 독립 큐레이션",
-    "google_maps_query": "Gloc+Ari+Soi+2+Bangkok"
+    "google_maps_query": "Gloc+Ari+Soi+2+Bangkok",
+    "category_detail": "Indie Lifestyle & Stationery Boutique"
   },
   {
     "id": "cm-119",
@@ -3476,7 +3597,7 @@
     "name_kr": "북쿠 스튜디오 (반캉왓 도예 & 우드웨어)",
     "name_en": "Bookoo Studio (Baan Kang Wat)",
     "category": "ceramic_studio",
-    "category_label": "🏺 도예·우드웨어",
+    "category_label": "🏺 도예·세라믹",
     "lat": 18.7772,
     "lng": 98.9483,
     "district": "Wat Umong / Baan Kang Wat",
@@ -3494,7 +3615,8 @@
     "highlight_en": "The flagship handmade pottery and woodcraft studio founded by Natthapon Wannaporn (Big), creator of Baan Kang Wat, crafting tactile ceramics and teak dining objects.",
     "google_maps_query": "BooKoo+Studio+Baan+Kang+Wat+Chiang+Mai",
     "website": "https://www.facebook.com/bookoo.chiangmai",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "도예·우드웨어"
   },
   {
     "id": "cm-120",
@@ -3502,7 +3624,7 @@
     "name_kr": "오너먼트 미니멀 (반캉왓 핸드메이드 실버·황동 주얼리)",
     "name_en": "Ornament Minimal (Baan Kang Wat)",
     "category": "craft_atelier",
-    "category_label": "💍 황동·실버 주얼리",
+    "category_label": "🎪 인디 마켓·소품",
     "lat": 18.7771,
     "lng": 98.9486,
     "district": "Wat Umong / Baan Kang Wat",
@@ -3520,7 +3642,8 @@
     "highlight_en": "Artisanal metalcraft studio in Baan Kang Wat hand-hammering organic sterling silver and brass jewelry, delicate rings, and botanical wearable art.",
     "google_maps_query": "Ornament+Minimal+Baan+Kang+Wat+Chiang+Mai",
     "website": "https://www.instagram.com/ornament_minimal/",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "황동·실버 주얼리"
   },
   {
     "id": "cm-121",
@@ -3528,7 +3651,7 @@
     "name_kr": "스튜디오 나엔나 본원 (도이수텝 직조 센터 & 인디고 정원)",
     "name_en": "Studio Naenna (Main Weaving Centre & Indigo Garden)",
     "category": "textile",
-    "category_label": "🧵 에코 위빙·인디고 다잉",
+    "category_label": "🧵 텍스타일·염색",
     "lat": 18.812,
     "lng": 98.958,
     "district": "Doi Suthep Foothill Base",
@@ -3546,14 +3669,15 @@
     "highlight_en": "The historic eco-textile sanctuary founded in 1985 by Patricia Cheesman, home to master natural indigo dye vats and the 'Weavers For Tomorrow' women's craft collective.",
     "google_maps_query": "Studio+Naenna+Main+Gallery+Chiang+Mai",
     "website": "https://studio-naenna.com",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "에코 위빙·인디고 다잉"
   },
   {
     "city": "chuncheon",
     "name_kr": "옛 백양리역 문화공간 & 메밀꽃 철길 산책로",
     "name_en": "Old Baegyang-ri Station Cultural Space",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8286,
     "lng": 127.5852,
     "district": "Namsan-myeon, Chuncheon",
@@ -3579,7 +3703,7 @@
     "name_kr": "차차 슬로우 크래프트",
     "name_en": "ChaChaa Slow Crafts",
     "category": "lifestyle_craft",
-    "category_label": "🧵 텍스타일·슬로우크래프트",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 18.7845,
     "lng": 98.9995,
     "district": "Chang Khlan / Loy Kroh",
@@ -3598,14 +3722,15 @@
     "google_maps_query": "ChaChaa+Slow+Crafts+Chiang+Mai",
     "website": "https://www.instagram.com/chachaaslowcrafts/",
     "id": "cm-30",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "텍스타일·슬로우크래프트"
   },
   {
     "city": "bangkok",
     "name_kr": "검프스 아리",
     "name_en": "GUMP's Ari Community Space",
     "category": "design_complex",
-    "category_label": "🎨 복합문화·디자인스페이스",
+    "category_label": "🏛️ 미술관·복합문화",
     "lat": 13.7801,
     "lng": 100.5435,
     "district": "Ari, Phaya Thai",
@@ -3624,14 +3749,15 @@
     "google_maps_query": "GUMP's+Ari+Community+Space+Bangkok",
     "website": "https://www.facebook.com/GUMPari/",
     "id": "bk-191",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "복합문화·디자인스페이스"
   },
   {
     "city": "chiangmai",
     "name_kr": "마하사뭇 도서관 & 카페",
     "name_en": "Mahasamut Library & Cafe",
     "category": "lifestyle_craft",
-    "category_label": "📚 아날로그 도서관·북아트",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 18.777,
     "lng": 98.9481,
     "district": "Wat Umong / Baan Kang Wat",
@@ -3650,14 +3776,15 @@
     "google_maps_query": "Mahasamut+Library+Baan+Kang+Wat+Chiang+Mai",
     "website": "https://www.facebook.com/mahasamutlibrary",
     "id": "cm-31",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "아날로그 도서관·북아트"
   },
   {
     "city": "chuncheon",
     "name_kr": "스튜디오 유유",
     "name_en": "Studio Yuyu",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8725,
     "lng": 127.7265,
     "district": "Yaksa-dong, Chuncheon",
@@ -3683,7 +3810,7 @@
     "name_kr": "춘천인형극장 & 인형박물관",
     "name_en": "Chuncheon Puppet Theater & Museum",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.915,
     "lng": 127.7215,
     "district": "Sanong-dong, Chuncheon",
@@ -3709,7 +3836,7 @@
     "name_kr": "남이섬 공예원 & 평화랑 갤러리",
     "name_en": "Nami Island Craft Studio & Pyeonghwarang Gallery",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.7915,
     "lng": 127.5255,
     "district": "Namsan-myeon, Chuncheon",
@@ -3735,7 +3862,7 @@
     "name_kr": "산사드",
     "name_en": "SARNSARD",
     "category": "lifestyle_craft",
-    "category_label": "🌿 내추럴위빙·모던크래프트",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.7315,
     "lng": 100.5285,
     "district": "Charoenkrung / Bang Rak",
@@ -3754,14 +3881,15 @@
     "google_maps_query": "SARNSARD+Bangkok",
     "website": "https://www.sarnsard.com",
     "id": "bk-192",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "내추럴위빙·모던크래프트"
   },
   {
     "city": "chiangmai",
     "name_kr": "지버리쉬 홈메이드 & 크래프트",
     "name_en": "Jibberish Homemade & Craft",
     "category": "lifestyle_craft",
-    "category_label": "🧶 자카·손자수 아틀리에",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 18.7773,
     "lng": 98.9482,
     "district": "Wat Umong / Baan Kang Wat",
@@ -3780,14 +3908,15 @@
     "google_maps_query": "Jibberish+Homemade+Craft+Baan+Kang+Wat+Chiang+Mai",
     "website": "https://www.facebook.com/jibberish.homemade.craft",
     "id": "cm-32",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "자카·손자수 아틀리에"
   },
   {
     "city": "bangkok",
     "name_kr": "Yarnnakarn",
     "name_en": "Yarnnakarn",
     "category": "lifestyle_craft",
-    "category_label": "🏺 핸드크래프트·세라믹",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.7058,
     "lng": 100.5435,
     "district": "Sathorn / Nang Linchi",
@@ -3806,14 +3935,15 @@
     "google_maps_query": "Yarnnakarn+Art+and+Craft+Studio+Bangkok",
     "website": "https://www.yarnnakarn.com",
     "id": "bk-193",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "핸드크래프트·세라믹"
   },
   {
     "city": "chiangmai",
     "name_kr": "창모이 라탄 & 대나무 공예 거리",
     "name_en": "Chang Moi Wicker Craft Street",
     "category": "lifestyle_craft",
-    "category_label": "🌿 내추럴위빙·모던크래프트",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 18.7892,
     "lng": 98.995,
     "district": "Chang Moi / Old City East",
@@ -3832,14 +3962,15 @@
     "google_maps_query": "Chang+Moi+Kao+Road+Chiang+Mai",
     "website": "https://www.facebook.com/explore/locations/chang-moi-road/",
     "id": "cm-33",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "내추럴위빙·모던크래프트"
   },
   {
     "city": "chuncheon",
     "name_kr": "춘천예술촌",
     "name_en": "Chuncheon Art Village",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.915,
     "lng": 127.728,
     "district": "Sinbuk-eup, Chuncheon",
@@ -3867,7 +3998,7 @@
     "name_kr": "ODS (오브젝트 오브 디자이어 스토어)",
     "name_en": "ODS (Objects of Desire Store)",
     "category": "product",
-    "category_label": "🛋️ 라이프스타일 디자인 숍",
+    "category_label": "🌿 리빙·업사이클",
     "lat": 13.7466,
     "lng": 100.5312,
     "district": "Siam Discovery 3F, Pathum Wan, Bangkok",
@@ -3886,7 +4017,8 @@
     "highlight_en": "Curating over 130 DEmark and Talent Thai award-winning brands on the 3rd floor of Nendo-designed Siam Discovery, showcasing contemporary Thai craft and living design.",
     "google_maps_query": "Objects+of+Desire+Store+Siam+Discovery+Bangkok",
     "website": "https://www.siamdiscovery.co.th",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "라이프스타일 디자인 숍"
   },
   {
     "id": "cm-122",
@@ -3894,7 +4026,7 @@
     "name_kr": "슬로우 핸즈 스튜디오",
     "name_en": "Slow Hands Studio",
     "category": "ceramic_studio",
-    "category_label": "🍶 도예 & 세라믹 공방",
+    "category_label": "🏺 도예·세라믹",
     "lat": 18.7905,
     "lng": 98.9568,
     "district": "110/4 Suthep Road (Near CMU Forest Path), Chiang Mai",
@@ -3913,7 +4045,8 @@
     "highlight_en": "An open-air ceramic atelier in the forested Suthep neighborhood near Chiang Mai University, creating organic stoneware tableware and offering mindful pottery workshops.",
     "google_maps_query": "Slow+Hands+Studio+Chiang+Mai",
     "website": "https://instagram.com/slowhands_studio",
-    "published_at": null
+    "published_at": null,
+    "category_detail": "도예 & 세라믹 공방"
   },
   {
     "id": "kr-cc-09",
@@ -3921,7 +4054,7 @@
     "name_kr": "KT&G 상상마당 춘천 아트센터",
     "name_en": "KT&G Sangsangmadang Chuncheon Arts Center",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.868,
     "lng": 127.702,
     "district": "Samcheon-dong, Chuncheon",
@@ -3947,7 +4080,7 @@
     "name_kr": "이상원미술관 & 뮤지엄스테이",
     "name_en": "Lee Sangwon Museum of Art & Museum Stay",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 38.0163,
     "lng": 127.5812,
     "district": "Sabuk-myeon, Chuncheon",
@@ -3973,7 +4106,7 @@
     "name_kr": "국립춘천박물관 & 복합문화관",
     "name_en": "Chuncheon National Museum",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8645,
     "lng": 127.7523,
     "district": "Seoksa-dong, Chuncheon",
@@ -3999,7 +4132,7 @@
     "name_kr": "려우도예 (김유정문학촌 공예체험방)",
     "name_en": "Ryeowoo Pottery Atelier",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8183,
     "lng": 127.7142,
     "district": "Sindong-myeon, Chuncheon",
@@ -4025,7 +4158,7 @@
     "name_kr": "아르숲 생활문화센터 & 공공미터",
     "name_en": "Arsup Living Culture Center & Public Meter",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8665,
     "lng": 127.738,
     "district": "Hyoja-dong, Chuncheon",
@@ -4051,7 +4184,7 @@
     "name_kr": "책과인쇄박물관",
     "name_en": "Book and Printing Museum",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8175,
     "lng": 127.7185,
     "district": "Sindong-myeon, Chuncheon",
@@ -4077,7 +4210,7 @@
     "name_kr": "춘천미술관 (구 춘천중앙교회)",
     "name_en": "Chuncheon Art Museum",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8812,
     "lng": 127.7315,
     "district": "Okcheon-dong, Chuncheon",
@@ -4103,7 +4236,7 @@
     "name_kr": "근화동396 청년창업공간",
     "name_en": "Geunhwa-dong 396 Youth Makers Space",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.886,
     "lng": 127.7195,
     "district": "Geunhwa-dong, Chuncheon",
@@ -4129,7 +4262,7 @@
     "name_kr": "서면 밭(BATT) 복합문화공간",
     "name_en": "BATT Cultural Space & Cafe",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.908,
     "lng": 127.697,
     "district": "Seo-myeon, Chuncheon",
@@ -4155,7 +4288,7 @@
     "name_kr": "효자동작업실 (HWR 가죽공방)",
     "name_en": "Hyoja Leather Atelier (HWR)",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8675,
     "lng": 127.735,
     "district": "Hyoja-dong, Chuncheon",
@@ -4181,7 +4314,7 @@
     "name_kr": "달아실 미술관 & 피규어 박물관",
     "name_en": "Dalasil Art Museum & Archive",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8895,
     "lng": 127.795,
     "district": "Dong-myeon, Chuncheon",
@@ -4207,7 +4340,7 @@
     "name_kr": "서툰책방",
     "name_en": "Seotun Bookshop",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.877,
     "lng": 127.736,
     "district": "Hyoja-dong / Gyo-dong, Chuncheon",
@@ -4233,7 +4366,7 @@
     "name_kr": "일시적서점",
     "name_en": "Temporary Bookshop",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8765,
     "lng": 127.7375,
     "district": "Gyo-dong, Chuncheon",
@@ -4259,7 +4392,7 @@
     "name_kr": "책방마실",
     "name_en": "Bookshop Masil",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8682,
     "lng": 127.7345,
     "district": "Hyoja-dong, Chuncheon",
@@ -4285,7 +4418,7 @@
     "name_kr": "어쩌다농부",
     "name_en": "Accidental Farmer Craft Dining",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.876,
     "lng": 127.727,
     "district": "Jungang-ro 77beon-gil (Near Yaksa Stream), Chuncheon",
@@ -4311,7 +4444,7 @@
     "name_kr": "춘천예술마당 아트프라자 갤러리",
     "name_en": "Chuncheon Arts Courtyard Art Plaza Gallery",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8815,
     "lng": 127.732,
     "district": "Okcheon-dong, Chuncheon",
@@ -4337,7 +4470,7 @@
     "name_kr": "제이오드 가죽공방 (김유정문학촌 공예체험관)",
     "name_en": "J-Ode Leather Atelier (Kim Yu-jeong Village)",
     "category": "chuncheon_bridge",
-    "category_label": "🇰🇷 춘천 로컬 브릿지",
+    "category_label": "🇰🇷 춘천 브릿지",
     "lat": 37.8183,
     "lng": 127.7142,
     "district": "Sindong-myeon, Chuncheon",
@@ -4364,7 +4497,7 @@
     "name_kr": "[🔥 LIVE] Bangkok Design Week 2026 (BKKDW)",
     "name_en": "Bangkok Design Week 2026",
     "category": "cultural_event",
-    "category_label": "📅 디자인 페스티벌",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.7367,
     "lng": 100.5231,
     "district": "방콕 전역 (짜른끄룽, 딸랏너이, 아리 등)",
@@ -4382,10 +4515,11 @@
     "verification_status": "LIVE_ACTIVE",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row marks it as a permanent or year-round exhibition (Korean: seol/permanent, yeonjung/year-round)",
     "is_cultural_event": true,
     "website": null,
-    "organizer": "CEA 주관"
+    "organizer": "CEA 주관",
+    "category_detail": "디자인 페스티벌",
+    "status": "live"
   },
   {
     "id": "event-chiang_mai_chiang_mai_design_week",
@@ -4393,7 +4527,7 @@
     "name_kr": "[⏳ UPCOMING] Chiang Mai Design Week (CMDW)",
     "name_en": "Chiang Mai Design Week",
     "category": "cultural_event",
-    "category_label": "📅 크래프트 & 디자인 페스티벌",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.7875,
     "lng": 98.9855,
     "district": "치앙마이 올드시티, 창모이, TCDC 치앙마이",
@@ -4411,10 +4545,11 @@
     "verification_status": "UPCOMING_PREVIEW",
     "time_slot": "",
     "days": [],
-    "schedule_note": "seasonal pattern stated in the source row",
     "is_cultural_event": true,
     "website": null,
-    "organizer": "TCDC Chiang Mai"
+    "organizer": "TCDC Chiang Mai",
+    "category_detail": "크래프트 & 디자인 페스티벌",
+    "status": "upcoming"
   },
   {
     "id": "event-bangkok_crafts_bangkok_sacit_craft_fair",
@@ -4422,7 +4557,7 @@
     "name_kr": "[⏳ UPCOMING] Crafts Bangkok & SACIT Craft Fair",
     "name_en": "Crafts Bangkok & SACIT Craft Fair",
     "category": "cultural_event",
-    "category_label": "📅 핸드크래프트 박람회",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.740037,
     "lng": 100.562113,
     "district": "방콕 BITEC / 무앙통타니",
@@ -4440,10 +4575,11 @@
     "verification_status": "UPCOMING_PREVIEW",
     "time_slot": "",
     "days": [],
-    "schedule_note": "seasonal pattern stated in the source row",
     "is_cultural_event": true,
     "website": null,
-    "organizer": "SACIT"
+    "organizer": "SACIT",
+    "category_detail": "핸드크래프트 박람회",
+    "status": "upcoming"
   },
   {
     "id": "event-chuncheon_chuncheon_cultural_city_local_festival_public_art_project",
@@ -4451,7 +4587,7 @@
     "name_kr": "[⏳ UPCOMING] 춘천 문화도시 로컬 페스타 & 공공미술 프로젝트",
     "name_en": "Chuncheon Cultural City Local Festival & Public Art Project",
     "category": "cultural_event",
-    "category_label": "📅 로컬 문화예술 축제",
+    "category_label": "🖼️ 전시·행사",
     "lat": 37.915,
     "lng": 127.7215,
     "district": "춘천 의암호 수변, 육림고개, 약사명동",
@@ -4469,10 +4605,11 @@
     "verification_status": "UPCOMING_PREVIEW",
     "time_slot": "",
     "days": [],
-    "schedule_note": "seasonal pattern stated in the source row",
     "is_cultural_event": true,
     "website": null,
-    "organizer": "춘천문화재단"
+    "organizer": "춘천문화재단",
+    "category_detail": "로컬 문화예술 축제",
+    "status": "upcoming"
   },
   {
     "id": "event-chuncheon_kim_yujung_literature_festival_sillem_village_craft_market",
@@ -4480,7 +4617,7 @@
     "name_kr": "[⏳ UPCOMING] 김유정문학제 & 실레마을 공예 장터",
     "name_en": "KIM YUJUNG Literature Festival & Sillem Village Craft Market",
     "category": "cultural_event",
-    "category_label": "📅 문학·공예 로컬 페어",
+    "category_label": "🖼️ 전시·행사",
     "lat": 37.8183,
     "lng": 127.7142,
     "district": "춘천 신동면 김유정문학촌 일대",
@@ -4498,10 +4635,11 @@
     "verification_status": "UPCOMING_PREVIEW",
     "time_slot": "",
     "days": [],
-    "schedule_note": "seasonal pattern stated in the source row",
     "is_cultural_event": true,
     "website": null,
-    "organizer": "김유정문학촌"
+    "organizer": "김유정문학촌",
+    "category_detail": "문학·공예 로컬 페어",
+    "status": "upcoming"
   },
   {
     "id": "event-bangkok_living_in_an_elastic_time",
@@ -4509,7 +4647,7 @@
     "name_kr": "[ℹ️ 일정확인] LIVING IN AN ELASTIC TIME 특별전",
     "name_en": "LIVING IN AN ELASTIC TIME",
     "category": "cultural_event",
-    "category_label": "📅 Jim Thompson Art Center",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.7367,
     "lng": 100.5231,
     "district": "태국 방콕",
@@ -4527,9 +4665,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "Jim Thompson Art Center",
+    "status": "unverified"
   },
   {
     "id": "event-chiang_mai_uwally_handicraft_weekend_street",
@@ -4537,7 +4676,7 @@
     "name_kr": "[ℹ️ 일정확인] 우아라이 은공예 토요 워킹 스트리트",
     "name_en": "Uwally Handicraft Weekend Street",
     "category": "cultural_event",
-    "category_label": "📅 Wua Lai Rd & Wat Sri Suphan",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.7785,
     "lng": 98.9845,
     "district": "태국 치앙마이",
@@ -4555,9 +4694,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "Wua Lai Rd & Wat Sri Suphan",
+    "status": "unverified"
   },
   {
     "id": "event-chuncheon_chuncheon_market_396_handmade_fair",
@@ -4565,7 +4705,7 @@
     "name_kr": "[🔥 LIVE] 춘천 마켓396 핸드메이드 페어",
     "name_en": "Chuncheon Market 396 Handmade Fair",
     "category": "cultural_event",
-    "category_label": "📅 근화동396 청년창업공간",
+    "category_label": "🖼️ 전시·행사",
     "lat": 37.915,
     "lng": 127.7215,
     "district": "대한민국 춘천",
@@ -4585,9 +4725,10 @@
     "days": [
       "Saturday"
     ],
-    "schedule_note": "weekday stated in the source row",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "근화동396 청년창업공간",
+    "status": "live"
   },
   {
     "id": "event-chiang_mai_chamcha_weekend_craft_market",
@@ -4595,7 +4736,7 @@
     "name_kr": "[🔥 LIVE] Chamcha Weekend Craft Market",
     "name_en": "Chamcha Weekend Craft Market",
     "category": "cultural_event",
-    "category_label": "📅 San Kamphaeng Chamcha 나무 숲",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.7735,
     "lng": 99.0825,
     "district": "태국 치앙마이",
@@ -4616,9 +4757,10 @@
       "Saturday",
       "Sunday"
     ],
-    "schedule_note": "weekday stated in the source row",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "San Kamphaeng Chamcha 나무 숲",
+    "status": "live"
   },
   {
     "id": "event-chuncheon_2026_korea_national_reading_festival_chuncheon",
@@ -4626,7 +4768,7 @@
     "name_kr": "[ℹ️ 일정확인] 2026 대한민국 독서대전 춘천 (책의 물결, 춘천산책)",
     "name_en": "2026 Korea National Reading Festival Chuncheon",
     "category": "cultural_event",
-    "category_label": "📅 대한민국 춘천",
+    "category_label": "🖼️ 전시·행사",
     "lat": 37.915,
     "lng": 127.7215,
     "district": "공지천 야외공연장 및 의암호 일대",
@@ -4644,9 +4786,10 @@
     "verification_status": "EXPIRED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "explicit date range in the source row",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "대한민국 춘천",
+    "status": "expired"
   },
   {
     "id": "event-bangkok_eight_thonglor",
@@ -4654,7 +4797,7 @@
     "name_kr": "[🔥 LIVE] Eight Thonglor 토요 크래프트 워크숍 & 팝업",
     "name_en": "Eight Thonglor",
     "category": "cultural_event",
-    "category_label": "📅 태국 방콕",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.7315,
     "lng": 100.5815,
     "district": "통로 Eight Thonglor",
@@ -4674,9 +4817,10 @@
     "days": [
       "Saturday"
     ],
-    "schedule_note": "weekday stated in the source row",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "태국 방콕",
+    "status": "live"
   },
   {
     "id": "event-bangkok_att_19_contemporary_craft_showcase",
@@ -4684,7 +4828,7 @@
     "name_kr": "[ℹ️ 일정확인] ATT 19 Contemporary Craft Showcase",
     "name_en": "ATT 19 Contemporary Craft Showcase",
     "category": "cultural_event",
-    "category_label": "📅 태국 방콕",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.740037,
     "lng": 100.562113,
     "district": "짜른끄룽 ATT 19 갤러리",
@@ -4702,9 +4846,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "태국 방콕",
+    "status": "unverified"
   },
   {
     "id": "event-chiang_mai_vila_cini_lanna_heritage_textile_tour",
@@ -4712,7 +4857,7 @@
     "name_kr": "[🔥 LIVE] Vila Cini Lanna Heritage Textile Tour",
     "name_en": "Vila Cini Lanna Heritage Textile Tour",
     "category": "cultural_event",
-    "category_label": "📅 태국 치앙마이",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.7677,
     "lng": 98.964,
     "district": "핑강변 Vila Cini 본점",
@@ -4730,9 +4875,10 @@
     "verification_status": "LIVE_ACTIVE",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row marks it as a permanent or year-round exhibition (Korean: seol/permanent, yeonjung/year-round)",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "태국 치앙마이",
+    "status": "live"
   },
   {
     "id": "event-bangkok_open_house_art_design_zine_showcase",
@@ -4740,7 +4886,7 @@
     "name_kr": "[ℹ️ 일정확인] Open House Art & Design Zine Showcase",
     "name_en": "Open House Art & Design Zine Showcase",
     "category": "cultural_event",
-    "category_label": "📅 전시/행사",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.7438,
     "lng": 100.5468,
     "district": "태국 방콕, 센트럴 엠버시 오픈하우스",
@@ -4758,9 +4904,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "전시/행사",
+    "status": "unverified"
   },
   {
     "id": "event-chiang_mai_gallery_seescape_autumn_artist_project",
@@ -4768,7 +4915,7 @@
     "name_kr": "[ℹ️ 일정확인] Gallery Seescape Autumn Artist Project",
     "name_en": "Gallery Seescape Autumn Artist Project",
     "category": "cultural_event",
-    "category_label": "📅 전시/행사",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.7968,
     "lng": 98.9682,
     "district": "태국 치앙마이, 님만해민 갤러리 시스케이프",
@@ -4786,9 +4933,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "전시/행사",
+    "status": "unverified"
   },
   {
     "id": "event-bangkok_slowcombo_the_neighbour_s_palette_workshop",
@@ -4796,7 +4944,7 @@
     "name_kr": "[ℹ️ 일정확인] Slowcombo The Neighbour's Palette 워크숍",
     "name_en": "Slowcombo The Neighbour's Palette Workshop",
     "category": "cultural_event",
-    "category_label": "📅 워크숍/마켓",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.7548,
     "lng": 100.4998,
     "district": "태국 방콕 쌈얀 Slowcombo 복합공간",
@@ -4814,9 +4962,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "워크숍/마켓",
+    "status": "unverified"
   },
   {
     "id": "event-chiang_mai_enough_for_life_lanna_craft_collection",
@@ -4824,7 +4973,7 @@
     "name_kr": "[ℹ️ 일정확인] Enough for Life 가을 란나 크래프트 컬렉션",
     "name_en": "Enough for Life Lanna Craft Collection",
     "category": "cultural_event",
-    "category_label": "📅 쇼케이스",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.7812,
     "lng": 98.9505,
     "district": "태국 치앙마이 수텝 Enough for Life 빌리지",
@@ -4842,9 +4991,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "쇼케이스",
+    "status": "unverified"
   },
   {
     "id": "event-bangkok_baan_rim_naam_riverside_craft_salon",
@@ -4852,7 +5002,7 @@
     "name_kr": "[ℹ️ 일정확인] Baan Rim Naam Riverside Craft Salon",
     "name_en": "Baan Rim Naam Riverside Craft Salon",
     "category": "cultural_event",
-    "category_label": "📅 태국 방콕",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.740037,
     "lng": 100.562113,
     "district": "딸랏너이 Baan Rim Naam",
@@ -4870,9 +5020,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "태국 방콕",
+    "status": "unverified"
   },
   {
     "id": "event-chiang_mai_woo_gallery_northern_thai_modern_art_showcase",
@@ -4880,7 +5031,7 @@
     "name_kr": "[ℹ️ 일정확인] Woo Gallery Northern Thai Modern Art Showcase",
     "name_en": "Woo Gallery Northern Thai Modern Art Showcase",
     "category": "cultural_event",
-    "category_label": "📅 태국 치앙마이",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.7677,
     "lng": 98.964,
     "district": "핑강변 Woo Gallery",
@@ -4898,9 +5049,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "태국 치앙마이",
+    "status": "unverified"
   },
   {
     "id": "event-chiang_mai_alchemia_at_thapae_east_creative_arts",
@@ -4908,7 +5060,7 @@
     "name_kr": "[ℹ️ 일정확인] Alchemia at Thapae East Creative Arts",
     "name_en": "Alchemia at Thapae East Creative Arts",
     "category": "cultural_event",
-    "category_label": "📅 태국 치앙마이",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.7878,
     "lng": 98.9958,
     "district": "타패 로드 Thapae East",
@@ -4926,9 +5078,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "태국 치앙마이",
+    "status": "unverified"
   },
   {
     "id": "event-chuncheon_chuncheon_art_center_autumn_craft_exhibition",
@@ -4936,7 +5089,7 @@
     "name_kr": "[ℹ️ 일정확인] 춘천예술마당 가을 공예 기획전",
     "name_en": "Chuncheon Art Center Autumn Craft Exhibition",
     "category": "cultural_event",
-    "category_label": "📅 대한민국 춘천",
+    "category_label": "🖼️ 전시·행사",
     "lat": 37.915,
     "lng": 127.7215,
     "district": "옥천동 아트프라자 갤러리",
@@ -4954,9 +5107,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "대한민국 춘천",
+    "status": "unverified"
   },
   {
     "id": "event-bangkok_dermond_x_sarnsard_celebrate_thai_craft",
@@ -4964,7 +5118,7 @@
     "name_kr": "[ℹ️ 일정확인] DERMOND x SARNSARD Celebrate Thai Craft",
     "name_en": "DERMOND x SARNSARD Celebrate Thai Craft",
     "category": "cultural_event",
-    "category_label": "📅 공예/디자인 협업전",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.740037,
     "lng": 100.562113,
     "district": "태국 방콕 / 방콕 SARNSARD 쇼룸",
@@ -4982,9 +5136,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "공예/디자인 협업전",
+    "status": "unverified"
   },
   {
     "id": "event-chuncheon_nami_island_autumn_forest_acoustic_craft_market",
@@ -4992,7 +5147,7 @@
     "name_kr": "[ℹ️ 일정확인] 남이섬 가을 숲속 어쿠스틱 크래프트 마켓",
     "name_en": "Nami Island Autumn Forest Acoustic Craft Market",
     "category": "cultural_event",
-    "category_label": "📅 수공예 마켓",
+    "category_label": "🖼️ 전시·행사",
     "lat": 37.7915,
     "lng": 127.5255,
     "district": "대한민국 춘천 / 춘천 남이섬 공예원 일대",
@@ -5010,9 +5165,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "수공예 마켓",
+    "status": "unverified"
   },
   {
     "id": "event-chiang_mai_nana_jungle_saturday_craft_gathering",
@@ -5020,7 +5176,7 @@
     "name_kr": "[🔥 LIVE] Nana Jungle Saturday Craft Gathering",
     "name_en": "Nana Jungle Saturday Craft Gathering",
     "category": "cultural_event",
-    "category_label": "📅 태국 치앙마이",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.8095,
     "lng": 98.9485,
     "district": "수텝 Ban Phai Lom 대나무 숲",
@@ -5040,9 +5196,10 @@
     "days": [
       "Saturday"
     ],
-    "schedule_note": "weekday stated in the source row",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "태국 치앙마이",
+    "status": "live"
   },
   {
     "id": "event-chuncheon_chuncheon_puppet_festival_autumn_wooden_puppet_archive_exhibition",
@@ -5050,7 +5207,7 @@
     "name_kr": "[ℹ️ 일정확인] 춘천인형극제 가을 목각인형 아카이브전",
     "name_en": "Chuncheon Puppet Festival Autumn Wooden Puppet Archive Exhibition",
     "category": "cultural_event",
-    "category_label": "📅 대한민국 춘천",
+    "category_label": "🖼️ 전시·행사",
     "lat": 37.915,
     "lng": 127.7215,
     "district": "사농동 춘천인형극장 박물관",
@@ -5068,9 +5225,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "대한민국 춘천",
+    "status": "unverified"
   },
   {
     "id": "event-chiang_mai_chiang_mai_sunday_walking_street_artisan_fair",
@@ -5078,7 +5236,7 @@
     "name_kr": "[🔥 LIVE] Chiang Mai Sunday Walking Street Artisan Fair",
     "name_en": "Chiang Mai Sunday Walking Street Artisan Fair",
     "category": "cultural_event",
-    "category_label": "📅 태국 치앙마이",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.7878,
     "lng": 98.9958,
     "district": "올드시티 타패 문 ~ 왓 프라싱 (Ratchadamnoen Rd)",
@@ -5098,9 +5256,10 @@
     "days": [
       "Sunday"
     ],
-    "schedule_note": "weekday stated in the source row",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "태국 치앙마이",
+    "status": "live"
   },
   {
     "id": "event-chiang_mai_baan_kang_wat_sunday_morning_artisan_market",
@@ -5108,7 +5267,7 @@
     "name_kr": "[🔥 LIVE] Baan Kang Wat Sunday Morning Artisan Market",
     "name_en": "Baan Kang Wat Sunday Morning Artisan Market",
     "category": "cultural_event",
-    "category_label": "📅 태국 치앙마이",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.777,
     "lng": 98.9485,
     "district": "수텝 반캉왓 원형 야외마당",
@@ -5128,9 +5287,10 @@
     "days": [
       "Sunday"
     ],
-    "schedule_note": "weekday stated in the source row",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "태국 치앙마이",
+    "status": "live"
   },
   {
     "id": "event-bangkok_gump_s_ari_autumn_designer_showcase",
@@ -5138,7 +5298,7 @@
     "name_kr": "[⏳ UPCOMING] GUMP's Ari Autumn Designer Showcase",
     "name_en": "GUMP's Ari Autumn Designer Showcase",
     "category": "cultural_event",
-    "category_label": "📅 태국 방콕",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.7801,
     "lng": 100.5435,
     "district": "아리 GUMP's Ari 복합공간",
@@ -5156,9 +5316,10 @@
     "verification_status": "UPCOMING_PREVIEW",
     "time_slot": "",
     "days": [],
-    "schedule_note": "seasonal pattern stated in the source row",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "태국 방콕",
+    "status": "upcoming"
   },
   {
     "id": "event-chiang_mai_bookoo_studio_organic_clay_workshop",
@@ -5166,7 +5327,7 @@
     "name_kr": "[ℹ️ 일정확인] BooKoo Studio Organic Clay Workshop",
     "name_en": "BooKoo Studio Organic Clay Workshop",
     "category": "cultural_event",
-    "category_label": "📅 태국 치앙마이",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.812,
     "lng": 98.958,
     "district": "반캉왓 BooKoo Studio",
@@ -5184,9 +5345,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "태국 치앙마이",
+    "status": "unverified"
   },
   {
     "id": "event-bangkok_mmadness_is_calling_soft_world_urban_craft_special_exhibition",
@@ -5194,7 +5356,7 @@
     "name_kr": "[⏳ UPCOMING] MMADNESS IS CALLING : Soft World & Urban Craft 특별전",
     "name_en": "MMADNESS IS CALLING : Soft World & Urban Craft Special Exhibition",
     "category": "cultural_event",
-    "category_label": "📅 현대 크래프트 & 텍스타일 기획전시",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.736615,
     "lng": 100.531451,
     "district": "태국 방콕 / 시컨스퀘어 MunMun Srinakarin MMAD Gallery (2층)",
@@ -5212,10 +5374,11 @@
     "verification_status": "UPCOMING_PREVIEW",
     "time_slot": "",
     "days": [],
-    "schedule_note": "a single date was stated",
     "is_cultural_event": true,
     "website": null,
-    "organizer": "MMAD Gallery Bangkok"
+    "organizer": "MMAD Gallery Bangkok",
+    "category_detail": "현대 크래프트 & 텍스타일 기획전시",
+    "status": "upcoming"
   },
   {
     "id": "event-bangkok_the_secret_gems_next_gen_thai_jewellery_craft_showcase",
@@ -5223,7 +5386,7 @@
     "name_kr": "[⏳ UPCOMING] The Secret Gems : Next-Gen Thai Jewellery & Craft Showcase",
     "name_en": "The Secret Gems : Next-Gen Thai Jewellery & Craft Showcase",
     "category": "cultural_event",
-    "category_label": "📅 차세대 장인 주얼리 & 금속공예 디자인전",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.740037,
     "lng": 100.562113,
     "district": "태국 방콕 / QSNCC & DITP 쇼케이스 룸",
@@ -5241,10 +5404,11 @@
     "verification_status": "UPCOMING_PREVIEW",
     "time_slot": "",
     "days": [],
-    "schedule_note": "seasonal pattern stated in the source row",
     "is_cultural_event": true,
     "website": null,
-    "organizer": "DITP & Bangkok Gems"
+    "organizer": "DITP & Bangkok Gems",
+    "category_detail": "차세대 장인 주얼리 & 금속공예 디자인전",
+    "status": "upcoming"
   },
   {
     "id": "event-chiang_mai_chiang_mai_sunday_morning_mystery_forest_market",
@@ -5252,7 +5416,7 @@
     "name_kr": "[🔥 LIVE] Nana Jungle (나나 정글 / Bamboo Saturday Market)",
     "name_en": "Chiang Mai Sunday Morning Mystery Forest Market",
     "category": "cultural_event",
-    "category_label": "📅 숲속 대나무 주말 공예 & 베이커리 장터",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.8095,
     "lng": 98.9485,
     "district": "",
@@ -5272,9 +5436,10 @@
     "days": [
       "Saturday"
     ],
-    "schedule_note": "weekday stated in the source row",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "숲속 대나무 주말 공예 & 베이커리 장터",
+    "status": "live"
   },
   {
     "id": "event-chiang_mai_minimalist_zakka_lanna_craft_lifestyle_shop",
@@ -5282,7 +5447,7 @@
     "name_kr": "[ℹ️ 일정확인] Jibberish Homemade & Craft (지버리쉬)",
     "name_en": "Minimalist Zakka & Lanna Craft Lifestyle Shop",
     "category": "cultural_event",
-    "category_label": "📅 일본풍 자카(Zakka) & 란나 수공예 숍",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.7773,
     "lng": 98.9482,
     "district": "",
@@ -5300,9 +5465,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "일본풍 자카(Zakka) & 란나 수공예 숍",
+    "status": "unverified"
   },
   {
     "id": "event-bangkok_heritage_compound_cultural_space",
@@ -5310,7 +5476,7 @@
     "name_kr": "[ℹ️ 일정확인] Craftsman at Bamrung Mueang (크래프트맨 앳 밤룽므앙)",
     "name_en": "Heritage Compound Cultural Space",
     "category": "cultural_event",
-    "category_label": "📅 19세기 헤리티지 인쇄소 & 디자인 카페",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.7367,
     "lng": 100.5231,
     "district": "",
@@ -5328,9 +5494,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "19세기 헤리티지 인쇄소 & 디자인 카페",
+    "status": "unverified"
   },
   {
     "id": "event-chuncheon_chuncheon_puppet_festival_hall",
@@ -5338,7 +5505,7 @@
     "name_kr": "[ℹ️ 일정확인] 춘천인형극장 & 인형박물관 (Chuncheon Puppet Theater)",
     "name_en": "Chuncheon Puppet Festival Hall",
     "category": "cultural_event",
-    "category_label": "📅 인형예술 복합문화공간 & 목각공방",
+    "category_label": "🖼️ 전시·행사",
     "lat": 37.915,
     "lng": 127.7215,
     "district": "",
@@ -5356,9 +5523,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "인형예술 복합문화공간 & 목각공방",
+    "status": "unverified"
   },
   {
     "id": "event-chiang_mai_luang_prabang_terracotta_museum",
@@ -5366,7 +5534,7 @@
     "name_kr": "[ℹ️ 일정확인] Clay Studio Coffee in the Garden (클레이 스튜디오 테라코타 가든)",
     "name_en": "Luang Prabang Terracotta Museum",
     "category": "cultural_event",
-    "category_label": "📅 야외 테라코타 조각 갤러리 & 가든 카페",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.812,
     "lng": 98.958,
     "district": "",
@@ -5384,9 +5552,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "야외 테라코타 조각 갤러리 & 가든 카페",
+    "status": "unverified"
   },
   {
     "id": "event-chiang_mai_analog_forest_bookstore",
@@ -5394,7 +5563,7 @@
     "name_kr": "[ℹ️ 일정확인] Mahasamut Library & Cafe (마하사뭇 도서관)",
     "name_en": "Analog Forest Bookstore",
     "category": "cultural_event",
-    "category_label": "📅 노와이파이(No Wi-Fi) 아날로그 숲속 목조 도서관",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.777,
     "lng": 98.9481,
     "district": "",
@@ -5412,9 +5581,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "노와이파이(No Wi-Fi) 아날로그 숲속 목조 도서관",
+    "status": "unverified"
   },
   {
     "id": "event-chiang_mai_chiang_mai_slow_hand_embroidery_workshop",
@@ -5422,7 +5592,7 @@
     "name_kr": "[ℹ️ 일정확인] ChaChaa Slow Crafts (차차 슬로우 크래프트)",
     "name_en": "Chiang Mai Slow Hand Embroidery Workshop",
     "category": "cultural_event",
-    "category_label": "📅 손자수 & 란나 슬로우 크래프트 숍",
+    "category_label": "🖼️ 전시·행사",
     "lat": 18.7845,
     "lng": 98.9995,
     "district": "",
@@ -5440,9 +5610,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "손자수 & 란나 슬로우 크래프트 숍",
+    "status": "unverified"
   },
   {
     "id": "event-bangkok_ari_earth_design_community",
@@ -5450,7 +5621,7 @@
     "name_kr": "[ℹ️ 일정확인] GUMP's Ari Community Space (검프스 아리)",
     "name_en": "Ari Earth Design Community",
     "category": "cultural_event",
-    "category_label": "📅 파스텔톤 인디 디자인 & 팝업 복합공간",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.698423,
     "lng": 100.480886,
     "district": "",
@@ -5468,9 +5639,10 @@
     "verification_status": "UNVERIFIED",
     "time_slot": "",
     "days": [],
-    "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "파스텔톤 인디 디자인 & 팝업 복합공간",
+    "status": "unverified"
   },
   {
     "id": "event-chuncheon_chuncheon_railway_museum",
@@ -5478,7 +5650,7 @@
     "name_kr": "[⏳ UPCOMING] 옛 백양리역 문화공간 & 메밀꽃 철길 산책로",
     "name_en": "Chuncheon Railway Museum",
     "category": "cultural_event",
-    "category_label": "📅 레트로 근대역사 & 공예 전시공간",
+    "category_label": "🖼️ 전시·행사",
     "lat": 37.8286,
     "lng": 127.5852,
     "district": "",
@@ -5496,9 +5668,10 @@
     "verification_status": "UPCOMING_PREVIEW",
     "time_slot": "",
     "days": [],
-    "schedule_note": "seasonal pattern stated in the source row",
     "is_cultural_event": true,
-    "website": null
+    "website": null,
+    "category_detail": "레트로 근대역사 & 공예 전시공간",
+    "status": "upcoming"
   },
   {
     "id": "event-bangkok_bmci_2026_cultural_creative_showcase",
@@ -5506,7 +5679,7 @@
     "name_kr": "[🔥 LIVE] Disruptive BMCI 2026 : 문화 창의 쇼케이스",
     "name_en": "Disruptive BMCI 2026 : Cultural and Creative Showcase",
     "category": "cultural_event",
-    "category_label": "📅 문화창의 미디어 & 공예전",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.7466,
     "lng": 100.5303,
     "district": "방콕 빠툼완 BACC 1층 곡면 갤러리",
@@ -5533,7 +5706,9 @@
     ],
     "schedule_note": "2026.10.06 - 10.11 / BACC 1F Curve Gallery, Pathum Wan, Bangkok",
     "is_cultural_event": true,
-    "website": "https://www.bacc.or.th"
+    "website": "https://www.bacc.or.th",
+    "category_detail": "문화창의 미디어 & 공예전",
+    "status": "live"
   },
   {
     "id": "event-bangkok_livable_scape_textile_living_design",
@@ -5541,7 +5716,7 @@
     "name_kr": "[🔥 LIVE] Siam Discovery x LIVABLE SCAPE : 혁신 텍스타일 & 리빙 디자인 기획전",
     "name_en": "Siam Discovery x LIVABLE SCAPE : Innovative Textile & Living Design",
     "category": "cultural_event",
-    "category_label": "📅 텍스타일 & 리빙 기획전",
+    "category_label": "🖼️ 전시·행사",
     "lat": 13.7466,
     "lng": 100.5312,
     "district": "방콕 시암 디스커버리 3층 ODS 아트스페이스",
@@ -5569,7 +5744,9 @@
     ],
     "schedule_note": "2026 Autumn Season / Siam Discovery 3F ODS Art Space, Bangkok (Daily 10:00-22:00)",
     "is_cultural_event": true,
-    "website": "https://www.siamdiscovery.co.th"
+    "website": "https://www.siamdiscovery.co.th",
+    "category_detail": "텍스타일 & 리빙 기획전",
+    "status": "live"
   },
   {
     "id": "event-chuncheon_teachers_art_exhibition_50th",
@@ -5577,7 +5754,7 @@
     "name_kr": "[🔥 LIVE] 제50회 사제동행 교원미술교육연구발표전",
     "name_en": "50th Teacher-Student Companion Art Education Research Exhibition",
     "category": "cultural_event",
-    "category_label": "📅 회화·조소·공예 교육 기획전",
+    "category_label": "🖼️ 전시·행사",
     "lat": 37.915,
     "lng": 127.7215,
     "district": "춘천시 서부대성로 71 춘천미술관 전관",
@@ -5604,6 +5781,8 @@
     ],
     "schedule_note": "2026.10.02 - 10.07 / Chuncheon Art Museum, Seobudaeseong-ro 71, Chuncheon",
     "is_cultural_event": true,
-    "website": "https://www.chuncheonart.or.kr"
+    "website": "https://www.chuncheonart.or.kr",
+    "category_detail": "회화·조소·공예 교육 기획전",
+    "status": "live"
   }
 ]

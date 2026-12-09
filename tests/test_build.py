@@ -58,10 +58,12 @@ def test_db_comes_only_from_json(html):
     built = _db_from_html(html)
     spots = json.loads((ROOT / "data" / "spots.json").read_text(encoding="utf-8"))
     airports = json.loads((ROOT / "data" / "airports.json").read_text(encoding="utf-8"))
+    categories = json.loads((ROOT / "data" / "categories.json").read_text(encoding="utf-8"))
     meta = json.loads((ROOT / "data" / "meta.json").read_text(encoding="utf-8"))
 
     assert built["spots"] == spots
     assert built["airports"] == airports
+    assert built["categories"] == categories
     assert built["version"] == meta["version"]
     assert built["updated_at"] == meta["updated_at"]
     assert built["total_curated_spots"] == meta["total_curated_spots"]
@@ -105,6 +107,8 @@ def test_relative_manifest_and_start_url(html, dist):
 def test_service_worker_is_built_and_registered(html, dist):
     sw = (dist / "sw.js").read_text(encoding="utf-8")
     assert re.search(r"const CACHE_NAME = 'opendesign-map-v\d+';", sw), sw[:200]
+    # Phase 4: templates 를 고쳤으므로 캐시를 v2 로 올린다 (안 올리면 기존 방문자가 옛 화면을 본다).
+    assert "const CACHE_NAME = 'opendesign-map-v2';" in sw
     assert "navigator.serviceWorker.register('sw.js')" in html
 
 
@@ -154,3 +158,48 @@ def test_missing_template_token_fails(tmp_path):
 
     with pytest.raises(SystemExit):
         build.render(tmp_path)
+
+
+def test_three_city_copy(html, dist):
+    """Phase 4: 제목·설명·manifest 를 치앙마이·방콕·춘천 3도시 기준으로 정리한다."""
+    title = re.search(r"<title>(.*?)</title>", html).group(1)
+    for city in ("치앙마이", "방콕", "춘천"):
+        assert city in title, title
+    desc = re.search(r'<meta name="description" content="([^"]+)"', html).group(1)
+    for city in ("치앙마이", "방콕", "춘천"):
+        assert city in desc, desc
+    manifest = json.loads((dist / "manifest.json").read_text(encoding="utf-8"))
+    for city in ("Chiang Mai", "Bangkok", "Chuncheon"):
+        assert city in manifest["description"], manifest["description"]
+
+
+def test_no_internal_memos_in_built_html(html):
+    """Phase 4: schedule_note 내부 메모가 화면(주입 DB 포함)에 새지 않는다."""
+    assert "the source row" not in html
+    assert "Korean:" not in html
+
+
+def test_phase4_ui_elements_present(html):
+    """Phase 4: 검색 지우기·결과 수·즐겨찾기 pill·공유 버튼·토스트 요소가 있다."""
+    for element_id in (
+        "search-clear",
+        "search-meta",
+        "pill-favorites",
+        "category-pills-generated",
+        "modal-share-btn",
+        "modal-fav-btn",
+        "share-url-input",
+        "modal-district-row",
+        "modal-seoul",
+        "modal-status",
+        "modal-detail",
+        "toast",
+    ):
+        assert f'id="{element_id}"' in html, element_id
+    # 고정 pill 은 그대로 두고, 나머지 그룹 pill 은 JS 가 데이터에서 만든다.
+    assert 'id="pill-all"' in html
+    assert 'id="pill-calendar"' in html
+    assert 'id="pill-bridge"' in html
+    # 하드코딩 10개 pill 은 사라졌다 (talat_makers pill 포함).
+    assert "filterCategory('talat_makers'" not in html
+    assert "filterCategory('product'" not in html
