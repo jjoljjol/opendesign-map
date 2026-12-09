@@ -1,0 +1,98 @@
+{
+  "chiangmai": {
+    "code": "CNX",
+    "name_en": "Chiang Mai International Airport",
+    "name_kr": "치앙마이 국제공항 (CNX)",
+    "desc": "치앙마이 공방 & 슬로우리빙 앵커 허브",
+    "icon": "✈️",
+    "type": "airport",
+    "lat": 18.7677,
+    "lng": 98.964,
+    "zoom": 13,
+    "color": "#10B981",
+    "hubs": [
+      {
+        "name_kr": "치앙마이 국제공항 (CNX)",
+        "name_en": "Chiang Mai International Airport",
+        "type": "airport",
+        "icon": "✈️",
+        "lat": 18.7677,
+        "lng": 98.964,
+        "desc": "치앙마이 공방 & 슬로우리빙 앵커 허브"
+      }
+    ]
+  },
+  "bangkok": {
+    "code": "BKK",
+    "name_en": "Suvarnabhumi International Airport",
+    "name_kr": "수완나품 국제공항 (BKK)",
+    "desc": "방콕 크리에이티브 디스트릭트 앵커 허브",
+    "icon": "✈️",
+    "type": "airport",
+    "lat": 13.7367,
+    "lng": 100.5231,
+    "zoom": 12,
+    "color": "#38BDF8",
+    "hubs": [
+      {
+        "name_kr": "수완나품 국제공항 (BKK)",
+        "name_en": "Suvarnabhumi International Airport",
+        "type": "airport",
+        "icon": "✈️",
+        "lat": 13.69,
+        "lng": 100.7501,
+        "desc": "방콕 동남부 메인 국제공항 관문"
+      },
+      {
+        "name_kr": "돈므앙 국제공항 (DMK)",
+        "name_en": "Don Mueang International Airport",
+        "type": "airport",
+        "icon": "✈️",
+        "lat": 13.9126,
+        "lng": 100.6067,
+        "desc": "방콕 북부 로컬·국제선 공항 관문"
+      }
+    ]
+  },
+  "chuncheon": {
+    "code": "CCN",
+    "name_en": "Chuncheon Transit Hub (Namchuncheon / Chuncheon Station & Bus Terminal)",
+    "name_kr": "남춘천역 · 춘천역 · 시외버스터미널",
+    "desc": "ITX-청춘·경춘선 철도 및 시외·고속버스 복합 교통 앵커 허브",
+    "icon": "🚆",
+    "type": "transit_hub",
+    "lat": 37.874,
+    "lng": 127.722,
+    "zoom": 13,
+    "color": "#E07A5F",
+    "hubs": [
+      {
+        "name_kr": "남춘천역 (경춘선/ITX-청춘)",
+        "name_en": "Namchuncheon Station (Gyeongchun Line / ITX)",
+        "type": "train",
+        "icon": "🚆",
+        "lat": 37.8638,
+        "lng": 127.7265,
+        "desc": "효자동 낭만골목·강원대·시내 중심 상권 관문 (ITX-청춘 주요 정차역)"
+      },
+      {
+        "name_kr": "춘천역 (경춘선/ITX-청춘 종착역)",
+        "name_en": "Chuncheon Station (Terminus)",
+        "type": "train",
+        "icon": "🚆",
+        "lat": 37.8848,
+        "lng": 127.7169,
+        "desc": "소양강 스카이워크·레고랜드·북부 문화공간 관문"
+      },
+      {
+        "name_kr": "춘천시외·고속버스터미널",
+        "name_en": "Chuncheon Intercity & Express Bus Terminal",
+        "type": "bus",
+        "icon": "🚌",
+        "lat": 37.8635,
+        "lng": 127.7183,
+        "desc": "수도권(동서울/잠실/강남) 및 전국 광역 버스 연결 관문"
+      }
+    ]
+  }
+}
