@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>🌿 Thailand Design & Craft Discovery Map | 치앙마이 & 방콕 모바일 최적화 디자인 지도</title>
+  <title>🌿 OpenDesign Map | 치앙마이 · 방콕 · 춘천 인디 디자인 지도</title>
+  <meta name="description" content="치앙마이·방콕·춘천의 인디 디자인 샵·공방과 소규모 전시·행사를 한 장에 모은 지도. 검색·즐겨찾기·공유 지원. (@jjol_jjoli)">
   
   <!-- Security, Referrer & Cache-Busting (Zero Watermark Guarantee) -->
   <meta name="referrer" content="no-referrer">
@@ -87,20 +88,18 @@
       <div class="filter-section">
         <div class="search-input-box">
           <span class="search-icon">🔍</span>
-          <input type="text" id="search-input" placeholder="공방명, 님만해민, 짜뚜짝, 효자동 검색..." oninput="handleSearch()">
+          <input type="text" id="search-input" placeholder="이름·지역·카테고리 검색 — 예: 도예, 춘천, 주말 마켓" oninput="handleSearch()">
+          <button type="button" class="search-clear hidden" id="search-clear" aria-label="검색어 지우기" onclick="clearSearch()">✕</button>
         </div>
+        <div class="search-meta hidden" id="search-meta" aria-live="polite"></div>
 
         <div class="category-pills" id="category-pills">
-          <div class="cat-pill active" onclick="filterCategory('all', this)">전체보기</div>
-          <div class="cat-pill" onclick="filterCategory('cultural_event', this)" style="border-color: #10B981; color: #10B981; font-weight: 700;">📅 주말 문화 캘린더 (LIVE)</div>
-          <div class="cat-pill" onclick="filterCategory('talat_makers', this)" style="border-color: #E07A5F; color: #E07A5F; font-weight: 700;">🎪 인디 소품 & 마켓</div>
-          <div class="cat-pill" onclick="filterCategory('chuncheon_bridge', this)" style="border-color: #38BDF8; color: #38BDF8; font-weight: 700;">🇰🇷 춘천 브릿지</div>
-          <div class="cat-pill" onclick="filterCategory('ceramic', this)">🏺 도예·세라믹</div>
-          <div class="cat-pill" onclick="filterCategory('coffee', this)">☕ 감성 카페</div>
-          <div class="cat-pill" onclick="filterCategory('textile', this)">🧵 위빙·염색</div>
-          <div class="cat-pill" onclick="filterCategory('fashion', this)">🎒 패션·업사이클</div>
-          <div class="cat-pill" onclick="filterCategory('artspace', this)">🏛️ 복합문화·미술관</div>
-          <div class="cat-pill" onclick="filterCategory('product', this)">♻️ 친환경 디자인</div>
+          <div class="cat-pill active" id="pill-all" onclick="filterCategory('all', this)">전체보기</div>
+          <div class="cat-pill" id="pill-calendar" onclick="filterCategory('cultural_event', this)" style="border-color: #10B981; color: #10B981; font-weight: 700;">📅 주말 문화 캘린더 (LIVE)</div>
+          <div class="cat-pill" id="pill-bridge" onclick="filterCategory('chuncheon_bridge', this)" style="border-color: #38BDF8; color: #38BDF8; font-weight: 700;">🇰🇷 춘천 브릿지</div>
+          <div class="cat-pill hidden" id="pill-favorites" onclick="filterCategory('favorites', this)" style="border-color: #F59E0B; color: #F59E0B; font-weight: 700;">⭐ 즐겨찾기<span class="fav-count"></span></div>
+          <!-- 나머지 그룹 pill 은 data/categories.json 에서 JS 로 생성 (미커버 0건) -->
+          <span id="category-pills-generated" style="display: contents;"></span>
         </div>
       </div>
 
@@ -128,10 +127,17 @@
       <!-- Detail Modal Drawer -->
       <div id="detail-modal">
         <button class="modal-close-btn" onclick="closeModal()">✕</button>
-        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px; flex-wrap: wrap;">
           <span class="spot-cat-badge" id="modal-cat">도예</span>
+          <span class="seoul-badge hidden" id="modal-seoul"></span>
+          <span class="status-badge hidden" id="modal-status"></span>
           <span style="font-size: 12px; color: var(--theme-accent); font-weight: 800;" id="modal-distance">공항에서 4.2 km</span>
         </div>
+        <div class="modal-district-row hidden" id="modal-district-row">
+          <span>📍</span>
+          <span id="modal-district"></span>
+        </div>
+        <div class="modal-detail hidden" id="modal-detail"></div>
         <h3 style="font-size: 21px; font-weight: 800; color: var(--text-main);" id="modal-title-kr">인클레이 스튜디오</h3>
         <h4 style="font-size: 14px; font-weight: 600; color: var(--text-muted); margin-bottom: 12px;" id="modal-title-en">InClay Studio Pottery</h4>
         
@@ -147,9 +153,17 @@
           <a href="#" target="_blank" class="action-btn btn-secondary" id="modal-insta-link">📸 인스타그램 보기</a>
           <a href="#" target="_blank" class="action-btn btn-primary" id="modal-map-link">📍 구글 지도 길찾기</a>
         </div>
+        <div class="modal-actions" style="margin-top: 8px;">
+          <button type="button" class="action-btn btn-secondary" id="modal-share-btn">🔗 링크 공유</button>
+          <button type="button" class="action-btn btn-secondary fav-btn-modal" id="modal-fav-btn" data-fav-id="" aria-pressed="false">☆ 즐겨찾기</button>
+        </div>
+        <input type="text" readonly class="share-url-input hidden" id="share-url-input" aria-label="공유 링크">
       </div>
     </main>
   </div>
+
+  <!-- Toast (공유 복사·딥링크 안내) -->
+  <div id="toast" role="status" aria-live="polite"></div>
 
   <!-- Backdrop for Modals -->
   <div class="modal-backdrop" id="modal-backdrop" onclick="closeSubmissionModal()"></div>
@@ -187,12 +201,16 @@
       <div class="form-group">
         <label>3. 분야 (Category) *</label>
         <select id="sub-category">
-          <option value="Ceramic / Pottery">🏺 도예·세라믹</option>
-          <option value="Textile / Weaving">🧵 위빙·패브릭</option>
-          <option value="Eco & Upcycle">♻️ 업사이클·친환경</option>
-          <option value="Wood & Craft">🪵 우드·목공</option>
-          <option value="Indie Prop & Market">🎪 인디 소품·아트숍</option>
-          <option value="Cafe & Lifestyle">☕ 감성 카페·복합문화</option>
+          <option value="Ceramic">🏺 도예·세라믹</option>
+          <option value="Textile">🧵 텍스타일·염색</option>
+          <option value="Woodwork">🪵 목공·우드</option>
+          <option value="Art Space">🏛️ 미술관·복합문화</option>
+          <option value="Indie Market">🎪 인디 마켓·소품</option>
+          <option value="Living">🌿 리빙·업사이클</option>
+          <option value="Cafe">☕ 카페·아티잔</option>
+          <option value="Fashion">🎒 패션·주얼리</option>
+          <option value="Chuncheon Bridge">🇰🇷 춘천 브릿지</option>
+          <option value="Cultural Event">🖼️ 전시·행사</option>
         </select>
       </div>
     </div>

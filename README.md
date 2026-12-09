@@ -23,6 +23,7 @@
 - 마지막 데이터 갱신(큐레이션)은 `2026-10-06T10:50:18`.
 - **Phase 1 완료**: 라이브 HTML 을 `baseline/` 에 그대로 보관하고, 데이터를 JSON 으로 분리하고, 같은 바이트를 다시 만드는 빌더를 붙였다.
 - **Phase 2 완료**: 데이터 결함 4종 정리(id 유일화·도시 라벨·비URL 링크·개인 메일), Leaflet 로컬화, 서비스 워커 캐시, 하위 경로 상대경로, 테스트를 스키마·유일성 검증으로 전환. 정리 내역은 [`docs/phase2-data.md`](docs/phase2-data.md).
+- **Phase 4 진행 중**: 카테고리 정리(`category_label` 105종 → 10종 그룹, pill 미커버 0건), 도시 횡단 검색(`?q=`), 즐겨찾기(`localStorage`), 공유 딥링크(`?spot=`), 서울 2건 `서울` 배지, `schedule_note` 내부 메모 제거, 서비스 워커 캐시 v2. 정리 내역은 [`docs/phase4-categories.md`](docs/phase4-categories.md). 주말 문화 캘린더는 다음 턴 후보.
 
 ## 구조
 
@@ -30,6 +31,7 @@
 baseline/index.html    # Phase 1 스냅샷 (2026-12-09 라이브 원본). 손대지 않는다 — 고정 기록
 data/spots.json        # 스팟 226건
 data/airports.json     # 도시 앵커(공항·교통 허브) 3건
+data/categories.json   # 카테고리 그룹 10종 (category 키 21종 → 그룹)
 data/meta.json         # DB 버전·큐레이션 시각·큐레이션 수·캘린더 분포
 templates/index.html   # 페이지 셸 ({{STYLES}} · {{APP_JS}} 토큰)
 templates/styles.css   # 스타일
@@ -49,7 +51,7 @@ tests/                       # pytest — 데이터 규칙·빌드 자립성·�
 
 ```bash
 python3 scripts/build.py           # → dist/index.html, manifest.json, sw.js, vendor/
-python3 -m pytest -q               # 34 tests
+python3 -m pytest -q               # 44 tests
 ```
 
 빌드는 HTML 을 합치고(index.html), 정적 자산(`manifest.json` · `sw.js` · `vendor/`)을 `dist/` 로 복사한다.
@@ -76,19 +78,25 @@ id, city, name_kr, name_en, category, category_label, lat, lng, district,
 instagram, instagram_url, distance_str, tags[], highlight_kr, google_maps_query
 ```
 
-선택 필드: `highlight_en, published_at, website, google_maps_url, is_talat_maker, signature_item, verification_status, time_slot, days, schedule_note, is_cultural_event, organizer`
+선택 필드: `highlight_en, published_at, website, google_maps_url, is_talat_maker, signature_item, verification_status, time_slot, days, schedule_note, is_cultural_event, organizer, status, area, category_detail`
 
 규칙 (테스트가 고정한다):
 
 - `id` — 226건 모두 고유, `^[a-z0-9_-]+$`. `app.js` 가 `card-${id}` · `marker-${id}` DOM id 로 쓴다.
 - `city` — 지도 탭 키 3개 중 하나: `chiangmai` · `bangkok` · `chuncheon`.
   한국 스팟(위도 30 이상)은 모두 `chuncheon`(한국 탭)이며 실제 동네는 `district` 에 있다.
+  서울 탭은 없다 (종봉님 확정 2026-12-09 — 방콕·치앙마이·춘천 3탭 고정). 서울 2건(kr-cc-27·28)은 `area: "서울"`로만 표기한다.
 - `instagram_url` · `website` — `null` 또는 `https?://…`. 기관 이름 같은 비URL 값은 `organizer` 로.
 - `category` — `cultural_event` 는 문화행사 43건. 나머지 183건이 `total_curated_spots`.
+- `category_label` — 10종 그룹 라벨 중 하나 (`data/categories.json` 참조). 세부 설명은 `category_detail`에.
+- `status` — 문화행사 43건에만 있다. `verification_status` 승격: `live`/`upcoming`/`unverified`/`expired`.
+- `schedule_note` — 내부 메모 문구(`the source row`·`Korean:`)를 두지 않는다. 날짜·장소 정보가 있는 3건만 남겼다.
+
+`data/categories.json` — 그룹 10종. 각 항목은 `group, label, keys[]` (묶은 `category` 키). 모든 `category` 키가 어떤 그룹에든 속한다 (pill 미커버 0건).
 
 `data/meta.json`:
 
-- `version` — 스키마·데이터 정리 버전 (Phase 2 = `1.1.0`).
+- `version` — 스키마·데이터 정리 버전 (Phase 2 = `1.1.0` · Phase 4 = `1.2.0`).
 - `updated_at` — **마지막 콘텐츠 큐레이션 시각**. 결함 수정만으로는 올리지 않는다.
 - `total_curated_spots` — `226 − 문화행사`. `calendar_breakdown` — 문화행사 43건의 `verification_status` 분포.
 
@@ -113,8 +121,11 @@ instagram, instagram_url, distance_str, tags[], highlight_kr, google_maps_query
 
 - **오프라인**: Leaflet 엔진·앱 셸은 로컬 캐시로 뜨지만, 지도 배경 타일(Esri/CARTO)·구글 폰트는 네트워크가 필요하다.
 - **개인 메일이 남은 곳**: `baseline/index.html` 은 Phase 1 스냅샷이라 옛 푸터의 개인 메일 주소가 그대로 들어 있고, git 히스토리에도 남아 있다. 지금 배포되는 `dist/` 에는 없다. 완전히 지우려면 저장소 히스토리 정리가 필요하다(별도 결정).
-- **서울 2건**: 지도 탭이 3개라 `chuncheon`(한국 탭)에 묶여 있다. 서울 탭 분리는 Phase 4 도시 확장 결정 사항.
-- **문화행사 `schedule_note`**: 43건에 `"seasonal pattern stated in the source row"` 같은 영어 내부 메모가 남아 있다. 화면에서 쓰지 않지만 주말 캘린더(Phase 4) 전에 한국어 일정으로 정리해야 한다. (`distance_str` 은 Phase 2 에서 관문 기준 거리로 재계산 완료)
+- **서울 2건**: 지도 탭이 3개라 `chuncheon`(한국 탭)에 묶여 있다. 서울 탭 분리는 하지 않기로 확정됐다
+  (종봉님 2026-12-09: 방콕·치앙마이·춘천만 타겟). 서울 2건(kr-cc-27 창신·kr-cc-28 성수)은 `area: "서울"` +
+  카드·모달 `서울` 배지 + 모달 `district` 행으로 표기하고, 춘천 지도 범위를 넓히지 않는다.
+- **문화행사 `schedule_note`**: 43건에 있던 영어 내부 메모 40건은 Phase 4 에서 제거했다.
+  날짜·장소 정보가 실제로 들어 있는 3건만 남겼다. 주말 캘린더(Phase 4 범위 밖) 전에 `days`(10건) 데이터 보강이 필요하다.
 
 ## CI · 배포
 

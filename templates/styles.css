@@ -840,3 +840,165 @@
       }
     }
   
+/* ---- Phase 4: 검색·즐겨찾기·공유 딥링크·배지 ---- */
+.hidden { display: none !important; }
+
+/* 검색어 지우기 버튼 (입력창 안 오른쪽) */
+.search-input-box input { padding-right: 36px; }
+.search-clear {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 6px;
+  line-height: 1;
+}
+.search-clear:hover { color: var(--text-main); }
+
+/* 검색 결과 수 */
+.search-meta {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--theme-accent);
+  margin: 2px 2px 10px;
+}
+
+/* 0건 빈 목록 안의 검색어 지우기 버튼 */
+.search-clear-inline {
+  margin-top: 14px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: var(--card-bg);
+  border: 1px solid var(--theme-accent);
+  color: var(--theme-accent);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* 카드 헤더 배지 묶음 */
+.spot-badges {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+/* 검색 결과 도시 배지 / 서울 배지 / 상태 배지 */
+.city-badge, .seoul-badge, .status-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+.city-badge {
+  background: var(--badge-bg);
+  color: var(--badge-color);
+  border: var(--badge-border);
+}
+.seoul-badge {
+  background: rgba(56, 189, 248, 0.15);
+  color: #38BDF8;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+}
+.status-badge.st-live {
+  background: rgba(16, 185, 129, 0.15);
+  color: #10B981;
+  border: 1px solid rgba(16, 185, 129, 0.4);
+}
+.status-badge.st-upcoming {
+  background: rgba(245, 158, 11, 0.15);
+  color: #F59E0B;
+  border: 1px solid rgba(245, 158, 11, 0.4);
+}
+.status-badge.st-unverified {
+  background: var(--badge-bg);
+  color: var(--badge-color);
+  border: var(--badge-border);
+}
+.status-badge.st-expired {
+  background: rgba(148, 163, 184, 0.15);
+  color: var(--text-muted);
+  border: 1px solid var(--glass-border);
+}
+
+/* 즐겨찾기 토글 (카드 우측) */
+.fav-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--text-muted);
+  padding: 2px 4px;
+  flex-shrink: 0;
+}
+.fav-btn.fav-on { color: #F59E0B; }
+.fav-btn-modal {
+  font-size: 13px;
+  color: var(--text-main);
+}
+.fav-btn-modal.fav-on { color: #F59E0B; border-color: #F59E0B; }
+
+/* 모달 지역·세부 라벨 */
+.modal-district-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--theme-accent);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.modal-detail {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+/* 공유 링크 입력 (클립보드 실패 시 노출) */
+.share-url-input {
+  width: 100%;
+  margin-top: 10px;
+  padding: 9px 12px;
+  background: var(--card-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 10px;
+  color: var(--text-main);
+  font-size: 12px;
+  font-family: var(--font-body);
+}
+
+/* 토스트 */
+#toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translate(-50%, 16px);
+  background: var(--card-bg);
+  color: var(--text-main);
+  border: 1px solid var(--theme-accent);
+  border-radius: 20px;
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s, transform 0.2s;
+  z-index: 2000;
+  max-width: 90vw;
+  text-align: center;
+}
+#toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
