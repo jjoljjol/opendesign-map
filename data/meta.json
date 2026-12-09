@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "updated_at": "2026-10-06T10:50:18.955464",
   "total_curated_spots": 183,
   "calendar_breakdown": {
-    "UNVERIFIED": 88,
-    "UPCOMING_PREVIEW": 10,
-    "LIVE_ACTIVE": 13,
+    "UNVERIFIED": 22,
+    "UPCOMING_PREVIEW": 8,
+    "LIVE_ACTIVE": 12,
     "EXPIRED": 1
   }
 }
