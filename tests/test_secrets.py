@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-SKIP_DIRS = {".git", "dist", "__pycache__", ".pytest_cache", ".venv", "node_modules"}
+SKIP_DIRS = {".git", "dist", "baseline", "__pycache__", ".pytest_cache", ".venv", "node_modules"}
 # 이 파일은 검사 패턴 자체를 담고 있으므로 스캔에서 뺀다.
 SKIP_FILES = {Path(__file__).resolve()}
 SKIP_SUFFIXES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico", ".pdf", ".woff", ".woff2", ".zip"}
@@ -67,6 +67,21 @@ def test_no_env_or_key_files_committed():
         or path.name.startswith(".env")
     ]
     assert bad == []
+
+
+def test_no_personal_contact_outside_baseline():
+    """Phase 1 스냅샷(baseline/)을 뺀 모든 파일에 개인 메일·전화가 없어야 한다.
+
+    baseline/index.html 은 라이브 원본 고정 기록이라 옛 개인 메일이 남아 있다.
+    그 파일은 빌드·배포에 쓰이지 않는다(readme "알려진 한계").
+    """
+    needles = ("jbpark1121", "1121@gmail.com")
+    hits = [
+        f"{path.relative_to(ROOT)}"
+        for path in _iter_files()
+        if any(needle in path.read_text(encoding="utf-8", errors="ignore") for needle in needles)
+    ]
+    assert hits == []
 
 
 def test_gitignore_covers_secrets():
