@@ -2473,7 +2473,7 @@
     "google_maps_query": "Mengrai Kilns+Chiangmai"
   },
   {
-    "id": "bk-105",
+    "id": "bk-176",
     "city": "bangkok",
     "name_kr": "콘 넘버구",
     "name_en": "Cone No.9",
@@ -2494,7 +2494,7 @@
     "google_maps_query": "Cone No.9+Bangkok"
   },
   {
-    "id": "bk-106",
+    "id": "bk-177",
     "city": "bangkok",
     "name_kr": "웨어하우스 30",
     "name_en": "Warehouse 30",
@@ -2515,7 +2515,7 @@
     "google_maps_query": "Warehouse 30+Bangkok"
   },
   {
-    "id": "bk-107",
+    "id": "bk-178",
     "city": "bangkok",
     "name_kr": "아운 포터리",
     "name_en": "Aoon Pottery",
@@ -2536,7 +2536,7 @@
     "google_maps_query": "Aoon Pottery+Bangkok"
   },
   {
-    "id": "bk-108",
+    "id": "bk-179",
     "city": "bangkok",
     "name_kr": "이즈 스튜디오",
     "name_en": "Ease Studio",
@@ -2557,7 +2557,7 @@
     "google_maps_query": "Ease Studio+Bangkok"
   },
   {
-    "id": "bk-109",
+    "id": "bk-180",
     "city": "bangkok",
     "name_kr": "아타 갤러리",
     "name_en": "Atta Gallery",
@@ -2578,7 +2578,7 @@
     "google_maps_query": "Atta Gallery+Bangkok"
   },
   {
-    "id": "bk-110",
+    "id": "bk-181",
     "city": "bangkok",
     "name_kr": "반밧 놋그릇 마을",
     "name_en": "Baan Bat Bronze Village",
@@ -2599,7 +2599,7 @@
     "google_maps_query": "Baan Bat Bronze Village+Bangkok"
   },
   {
-    "id": "bk-111",
+    "id": "bk-182",
     "city": "bangkok",
     "name_kr": "사응우안 직물 공방",
     "name_en": "Sa-nguan Silk Weaving",
@@ -2767,7 +2767,7 @@
     "google_maps_query": "The Doi Suthep Craft Collective+Chiangmai"
   },
   {
-    "id": "bk-119",
+    "id": "bk-183",
     "city": "bangkok",
     "name_kr": "송왓 뉴웨이브 숍하우스",
     "name_en": "Song Wat Heritage Shophouse Studio",
@@ -2788,7 +2788,7 @@
     "google_maps_query": "Song Wat Heritage Shophouse Studio+Bangkok"
   },
   {
-    "id": "bk-120",
+    "id": "bk-184",
     "city": "bangkok",
     "name_kr": "아리 디자인 서클",
     "name_en": "Ari Creative Design Circle",
@@ -2809,7 +2809,7 @@
     "google_maps_query": "Ari Creative Design Circle+Bangkok"
   },
   {
-    "id": "bk-121",
+    "id": "bk-185",
     "city": "bangkok",
     "name_kr": "톤부리 운하 유리공예 스튜디오",
     "name_en": "Thonburi Canal Glasswork Studio",
@@ -2830,7 +2830,7 @@
     "google_maps_query": "Thonburi Canal Glasswork Studio+Bangkok"
   },
   {
-    "id": "bk-122",
+    "id": "bk-186",
     "city": "bangkok",
     "name_kr": "방람푸 은세공 장인 랩",
     "name_en": "Banglamphu Silversmith Atelier",
@@ -2851,7 +2851,7 @@
     "google_maps_query": "Banglamphu Silversmith Atelier+Bangkok"
   },
   {
-    "id": "bk-123",
+    "id": "bk-187",
     "city": "bangkok",
     "name_kr": "삼센 페이퍼 크래프트 아틀리에",
     "name_en": "Samsen Handmade Paper Atelier",
@@ -2872,8 +2872,8 @@
     "google_maps_query": "Samsen Handmade Paper Atelier+Bangkok"
   },
   {
-    "id": "bk-124",
-    "city": "bangkok",
+    "id": "kr-cc-26",
+    "city": "chuncheon",
     "name_kr": "춘천 약사천 수공예 아틀리에",
     "name_en": "Chuncheon Yaksacheon Craft Studio",
     "category": "craft_atelier",
@@ -2883,18 +2883,18 @@
     "district": "Yaksacheon",
     "instagram": "@yaksacheon_craft",
     "instagram_url": "https://instagram.com/yaksacheon_craft",
-    "distance_str": "BKK 공항에서 3783.4 km (차량 약 7566분)",
+    "distance_str": "춘천 약사천 인근 (춘천역 차량 5분)",
     "tags": [
       "Chuncheon",
       "Yaksacheon",
       "KoreanCraft"
     ],
     "highlight_kr": "춘천 약사천 길 따라 퍼진 한국 전통 도예 및 분청사기 조형 공방",
-    "google_maps_query": "Chuncheon Yaksacheon Craft Studio+Bangkok"
+    "google_maps_query": "Chuncheon Yaksacheon Craft Studio"
   },
   {
-    "id": "bk-125",
-    "city": "bangkok",
+    "id": "kr-cc-27",
+    "city": "chuncheon",
     "name_kr": "서울 창신 텍스타일 랩",
     "name_en": "Seoul Changsin Textile Atelier",
     "category": "craft_atelier",
@@ -2904,18 +2904,18 @@
     "district": "Changsin-dong",
     "instagram": "@changsin_textile",
     "instagram_url": "https://instagram.com/changsin_textile",
-    "distance_str": "BKK 공항에서 3713.6 km (차량 약 7427분)",
+    "distance_str": "서울 창신동 봉제거리",
     "tags": [
       "Seoul",
       "Changsin",
       "Textile"
     ],
     "highlight_kr": "서울 봉제 역사 거리 창신동 아틀리에의 현대 조형 자수 및 천연 염색 랩",
-    "google_maps_query": "Seoul Changsin Textile Atelier+Bangkok"
+    "google_maps_query": "Seoul Changsin Textile Atelier"
   },
   {
-    "id": "bk-126",
-    "city": "bangkok",
+    "id": "kr-cc-28",
+    "city": "chuncheon",
     "name_kr": "성수 세라믹 & 오브제 아틀리에",
     "name_en": "Seongsu Ceramic & Objet Studio",
     "category": "ceramic_studio",
@@ -2925,17 +2925,17 @@
     "district": "Seongsu",
     "instagram": "@seongsu_objet",
     "instagram_url": "https://instagram.com/seongsu_objet",
-    "distance_str": "BKK 공항에서 3714.5 km (차량 약 7429분)",
+    "distance_str": "서울 성수동 주택가",
     "tags": [
       "Seongsu",
       "Objet",
       "Porcelain"
     ],
     "highlight_kr": "성수동 붉은 벽돌 주택을 개조한 미니멀 백자 및 오브제 도예 공방",
-    "google_maps_query": "Seongsu Ceramic & Objet Studio+Bangkok"
+    "google_maps_query": "Seongsu Ceramic & Objet Studio"
   },
   {
-    "id": "bk-127",
+    "id": "bk-188",
     "city": "bangkok",
     "name_kr": "길디드 가든 포터리",
     "name_en": "Gilded Garden Pottery",
@@ -2956,7 +2956,7 @@
     "google_maps_query": "Gilded Garden Pottery+Bangkok"
   },
   {
-    "id": "bk-128",
+    "id": "bk-189",
     "city": "bangkok",
     "name_kr": "에브리데이 보태니컬 랩",
     "name_en": "Everyday Botanical Lab",
@@ -2977,7 +2977,7 @@
     "google_maps_query": "Everyday Botanical Lab+Bangkok"
   },
   {
-    "id": "bk-129",
+    "id": "bk-190",
     "city": "bangkok",
     "name_kr": "솜땀 & 크래프트 하우스",
     "name_en": "Somtum & Craft House",
@@ -3623,7 +3623,7 @@
     "highlight_en": "A vibrant pastel-toned creative community hub in Ari, uniting independent designers, graphic pop-ups, and indie lifestyle ateliers.",
     "google_maps_query": "GUMP's+Ari+Community+Space+Bangkok",
     "website": "https://www.facebook.com/GUMPari/",
-    "id": "bk-121",
+    "id": "bk-191",
     "published_at": null
   },
   {
@@ -3753,7 +3753,7 @@
     "highlight_en": "An internationally acclaimed Thai design studio modernizing Southern Thai Krajood sedge and pandanus weaving into geometric luxury living objects.",
     "google_maps_query": "SARNSARD+Bangkok",
     "website": "https://www.sarnsard.com",
-    "id": "bk-122",
+    "id": "bk-192",
     "published_at": null
   },
   {
@@ -3805,7 +3805,7 @@
     "highlight_en": "A globally revered Bangkok porcelain atelier by artist Karin Phisolyabut, crafting nostalgic tableware and sculptural vases inspired by local clay and botanical forms.",
     "google_maps_query": "Yarnnakarn+Art+and+Craft+Studio+Bangkok",
     "website": "https://www.yarnnakarn.com",
-    "id": "bk-123",
+    "id": "bk-193",
     "published_at": null
   },
   {
@@ -4369,7 +4369,7 @@
     "lng": 100.5231,
     "district": "방콕 전역 (짜른끄룽, 딸랏너이, 아리 등)",
     "instagram": "",
-    "instagram_url": "CEA 주관",
+    "instagram_url": null,
     "distance_str": "[🔥 LIVE] the source row marks it as a permanent or year-round exhibition (Korean: seol/permanent, yeonjung/year-round)",
     "tags": [
       "CulturalEvent",
@@ -4384,7 +4384,8 @@
     "days": [],
     "schedule_note": "the source row marks it as a permanent or year-round exhibition (Korean: seol/permanent, yeonjung/year-round)",
     "is_cultural_event": true,
-    "website": "CEA 주관"
+    "website": null,
+    "organizer": "CEA 주관"
   },
   {
     "id": "event-chiang_mai_chiang_mai_design_week",
@@ -4397,7 +4398,7 @@
     "lng": 98.9855,
     "district": "치앙마이 올드시티, 창모이, TCDC 치앙마이",
     "instagram": "",
-    "instagram_url": "TCDC Chiang Mai",
+    "instagram_url": null,
     "distance_str": "[⏳ UPCOMING] seasonal pattern stated in the source row",
     "tags": [
       "CulturalEvent",
@@ -4412,7 +4413,8 @@
     "days": [],
     "schedule_note": "seasonal pattern stated in the source row",
     "is_cultural_event": true,
-    "website": "TCDC Chiang Mai"
+    "website": null,
+    "organizer": "TCDC Chiang Mai"
   },
   {
     "id": "event-bangkok_crafts_bangkok_sacit_craft_fair",
@@ -4440,7 +4442,8 @@
     "days": [],
     "schedule_note": "seasonal pattern stated in the source row",
     "is_cultural_event": true,
-    "website": "SACIT"
+    "website": null,
+    "organizer": "SACIT"
   },
   {
     "id": "event-chuncheon_chuncheon_cultural_city_local_festival_public_art_project",
@@ -4468,7 +4471,8 @@
     "days": [],
     "schedule_note": "seasonal pattern stated in the source row",
     "is_cultural_event": true,
-    "website": "춘천문화재단"
+    "website": null,
+    "organizer": "춘천문화재단"
   },
   {
     "id": "event-chuncheon_kim_yujung_literature_festival_sillem_village_craft_market",
@@ -4481,7 +4485,7 @@
     "lng": 127.7142,
     "district": "춘천 신동면 김유정문학촌 일대",
     "instagram": "",
-    "instagram_url": "김유정문학촌",
+    "instagram_url": null,
     "distance_str": "[⏳ UPCOMING] seasonal pattern stated in the source row",
     "tags": [
       "CulturalEvent",
@@ -4496,7 +4500,8 @@
     "days": [],
     "schedule_note": "seasonal pattern stated in the source row",
     "is_cultural_event": true,
-    "website": "김유정문학촌"
+    "website": null,
+    "organizer": "김유정문학촌"
   },
   {
     "id": "event-bangkok_living_in_an_elastic_time",
@@ -4509,7 +4514,7 @@
     "lng": 100.5231,
     "district": "태국 방콕",
     "instagram": "",
-    "instagram_url": "",
+    "instagram_url": null,
     "distance_str": "[ℹ️ 일정확인] the source row states a topic but no schedule",
     "tags": [
       "CulturalEvent",
@@ -4524,7 +4529,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_uwally_handicraft_weekend_street",
@@ -4537,7 +4542,7 @@
     "lng": 98.9845,
     "district": "태국 치앙마이",
     "instagram": "",
-    "instagram_url": "",
+    "instagram_url": null,
     "distance_str": "[ℹ️ 일정확인] the source row states a topic but no schedule",
     "tags": [
       "CulturalEvent",
@@ -4552,7 +4557,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chuncheon_chuncheon_market_396_handmade_fair",
@@ -4582,7 +4587,7 @@
     ],
     "schedule_note": "weekday stated in the source row",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_chamcha_weekend_craft_market",
@@ -4595,7 +4600,7 @@
     "lng": 99.0825,
     "district": "태국 치앙마이",
     "instagram": "",
-    "instagram_url": "",
+    "instagram_url": null,
     "distance_str": "[🔥 LIVE] 09:00 - 14:00",
     "tags": [
       "CulturalEvent",
@@ -4613,7 +4618,7 @@
     ],
     "schedule_note": "weekday stated in the source row",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chuncheon_2026_korea_national_reading_festival_chuncheon",
@@ -4641,7 +4646,7 @@
     "days": [],
     "schedule_note": "explicit date range in the source row",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-bangkok_eight_thonglor",
@@ -4654,7 +4659,7 @@
     "lng": 100.5815,
     "district": "통로 Eight Thonglor",
     "instagram": "",
-    "instagram_url": "",
+    "instagram_url": null,
     "distance_str": "[🔥 LIVE] weekday stated in the source row",
     "tags": [
       "CulturalEvent",
@@ -4671,7 +4676,7 @@
     ],
     "schedule_note": "weekday stated in the source row",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-bangkok_att_19_contemporary_craft_showcase",
@@ -4699,7 +4704,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_vila_cini_lanna_heritage_textile_tour",
@@ -4712,7 +4717,7 @@
     "lng": 98.964,
     "district": "핑강변 Vila Cini 본점",
     "instagram": "",
-    "instagram_url": "",
+    "instagram_url": null,
     "distance_str": "[🔥 LIVE] the source row marks it as a permanent or year-round exhibition (Korean: seol/permanent, yeonjung/year-round)",
     "tags": [
       "CulturalEvent",
@@ -4727,7 +4732,7 @@
     "days": [],
     "schedule_note": "the source row marks it as a permanent or year-round exhibition (Korean: seol/permanent, yeonjung/year-round)",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-bangkok_open_house_art_design_zine_showcase",
@@ -4740,7 +4745,7 @@
     "lng": 100.5468,
     "district": "태국 방콕, 센트럴 엠버시 오픈하우스",
     "instagram": "",
-    "instagram_url": "",
+    "instagram_url": null,
     "distance_str": "[ℹ️ 일정확인] the source row states a topic but no schedule",
     "tags": [
       "CulturalEvent",
@@ -4755,7 +4760,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_gallery_seescape_autumn_artist_project",
@@ -4768,7 +4773,7 @@
     "lng": 98.9682,
     "district": "태국 치앙마이, 님만해민 갤러리 시스케이프",
     "instagram": "",
-    "instagram_url": "",
+    "instagram_url": null,
     "distance_str": "[ℹ️ 일정확인] the source row states a topic but no schedule",
     "tags": [
       "CulturalEvent",
@@ -4783,7 +4788,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-bangkok_slowcombo_the_neighbour_s_palette_workshop",
@@ -4811,7 +4816,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_enough_for_life_lanna_craft_collection",
@@ -4824,7 +4829,7 @@
     "lng": 98.9505,
     "district": "태국 치앙마이 수텝 Enough for Life 빌리지",
     "instagram": "",
-    "instagram_url": "",
+    "instagram_url": null,
     "distance_str": "[ℹ️ 일정확인] the source row states a topic but no schedule",
     "tags": [
       "CulturalEvent",
@@ -4839,7 +4844,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-bangkok_baan_rim_naam_riverside_craft_salon",
@@ -4867,7 +4872,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_woo_gallery_northern_thai_modern_art_showcase",
@@ -4880,7 +4885,7 @@
     "lng": 98.964,
     "district": "핑강변 Woo Gallery",
     "instagram": "",
-    "instagram_url": "",
+    "instagram_url": null,
     "distance_str": "[ℹ️ 일정확인] the source row states a topic but no schedule",
     "tags": [
       "CulturalEvent",
@@ -4895,7 +4900,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_alchemia_at_thapae_east_creative_arts",
@@ -4908,7 +4913,7 @@
     "lng": 98.9958,
     "district": "타패 로드 Thapae East",
     "instagram": "",
-    "instagram_url": "",
+    "instagram_url": null,
     "distance_str": "[ℹ️ 일정확인] the source row states a topic but no schedule",
     "tags": [
       "CulturalEvent",
@@ -4923,7 +4928,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chuncheon_chuncheon_art_center_autumn_craft_exhibition",
@@ -4951,7 +4956,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-bangkok_dermond_x_sarnsard_celebrate_thai_craft",
@@ -4979,7 +4984,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chuncheon_nami_island_autumn_forest_acoustic_craft_market",
@@ -5007,7 +5012,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_nana_jungle_saturday_craft_gathering",
@@ -5020,7 +5025,7 @@
     "lng": 98.9485,
     "district": "수텝 Ban Phai Lom 대나무 숲",
     "instagram": "",
-    "instagram_url": "",
+    "instagram_url": null,
     "distance_str": "[🔥 LIVE] weekday stated in the source row",
     "tags": [
       "CulturalEvent",
@@ -5037,7 +5042,7 @@
     ],
     "schedule_note": "weekday stated in the source row",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chuncheon_chuncheon_puppet_festival_autumn_wooden_puppet_archive_exhibition",
@@ -5065,7 +5070,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_chiang_mai_sunday_walking_street_artisan_fair",
@@ -5078,7 +5083,7 @@
     "lng": 98.9958,
     "district": "올드시티 타패 문 ~ 왓 프라싱 (Ratchadamnoen Rd)",
     "instagram": "",
-    "instagram_url": "",
+    "instagram_url": null,
     "distance_str": "[🔥 LIVE] 17:00 - 24:00",
     "tags": [
       "CulturalEvent",
@@ -5095,7 +5100,7 @@
     ],
     "schedule_note": "weekday stated in the source row",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_baan_kang_wat_sunday_morning_artisan_market",
@@ -5125,7 +5130,7 @@
     ],
     "schedule_note": "weekday stated in the source row",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-bangkok_gump_s_ari_autumn_designer_showcase",
@@ -5153,7 +5158,7 @@
     "days": [],
     "schedule_note": "seasonal pattern stated in the source row",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_bookoo_studio_organic_clay_workshop",
@@ -5181,7 +5186,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-bangkok_mmadness_is_calling_soft_world_urban_craft_special_exhibition",
@@ -5209,7 +5214,8 @@
     "days": [],
     "schedule_note": "a single date was stated",
     "is_cultural_event": true,
-    "website": "MMAD Gallery Bangkok"
+    "website": null,
+    "organizer": "MMAD Gallery Bangkok"
   },
   {
     "id": "event-bangkok_the_secret_gems_next_gen_thai_jewellery_craft_showcase",
@@ -5237,7 +5243,8 @@
     "days": [],
     "schedule_note": "seasonal pattern stated in the source row",
     "is_cultural_event": true,
-    "website": "DITP & Bangkok Gems"
+    "website": null,
+    "organizer": "DITP & Bangkok Gems"
   },
   {
     "id": "event-chiang_mai_chiang_mai_sunday_morning_mystery_forest_market",
@@ -5250,7 +5257,7 @@
     "lng": 98.9485,
     "district": "",
     "instagram": "",
-    "instagram_url": "",
+    "instagram_url": null,
     "distance_str": "[🔥 LIVE] 07:00 - 11:00",
     "tags": [
       "CulturalEvent",
@@ -5267,7 +5274,7 @@
     ],
     "schedule_note": "weekday stated in the source row",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_minimalist_zakka_lanna_craft_lifestyle_shop",
@@ -5295,7 +5302,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-bangkok_heritage_compound_cultural_space",
@@ -5308,7 +5315,7 @@
     "lng": 100.5231,
     "district": "",
     "instagram": "",
-    "instagram_url": "",
+    "instagram_url": null,
     "distance_str": "[ℹ️ 일정확인] the source row states a topic but no schedule",
     "tags": [
       "CulturalEvent",
@@ -5323,7 +5330,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chuncheon_chuncheon_puppet_festival_hall",
@@ -5351,7 +5358,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_luang_prabang_terracotta_museum",
@@ -5379,7 +5386,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_analog_forest_bookstore",
@@ -5407,7 +5414,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chiang_mai_chiang_mai_slow_hand_embroidery_workshop",
@@ -5435,7 +5442,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-bangkok_ari_earth_design_community",
@@ -5463,7 +5470,7 @@
     "days": [],
     "schedule_note": "the source row states a topic but no schedule",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-chuncheon_chuncheon_railway_museum",
@@ -5491,7 +5498,7 @@
     "days": [],
     "schedule_note": "seasonal pattern stated in the source row",
     "is_cultural_event": true,
-    "website": ""
+    "website": null
   },
   {
     "id": "event-bangkok_bmci_2026_cultural_creative_showcase",
