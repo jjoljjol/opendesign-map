@@ -46,14 +46,14 @@
 > 개인 메일 제거) + Muse P0(BKK 앵커 좌표·meta 재계산) + 문화행사 `distance_str` 43건 재계산, Leaflet 1.9.4 `vendor/leaflet/` 로컬화,
 > `templates/sw.js`(`opendesign-map-v1`)·상대경로/`start_url` 수정, 테스트를 스키마·유일성·자립성
 > 검증으로 전환(pytest 34 passed). 정리 내역 [`phase2-data.md`](phase2-data.md).
-> `docs/workflows-ready/` 에 gitleaks·deploy-pages 초안 첨부 (App 토큰으로 `.github/workflows` push 불가).
+> 워크플로 초안은 `docs/workflows-ready/` 로 넘겼고, Buffy 가 `.github/workflows/` 에 설치했다(`8785c73`).
 > 스팟 상세의 출처·업데이트 날짜 표시는 Phase 4 화면 작업으로 넘겼다(데이터에 `published_at`·`verification_status` 는 있음).
 
 ## Phase 3 — 갱신 파이프라인 (담당: 파티글 + 버피)
 
 - 스팟을 늘리거나 고칠 때 JSON만 고치면 배포까지 가게 한다.
 - 배포: `main` 에 머지되면 GitHub Actions → GitHub Pages. (workflow_dispatch 도 둔다.)
-- 워크플로 파일은 `docs/workflows-ready/` 초안을 `.github/workflows/` 로 옮겨 설치한다(Phase 2 산출물).
+- 워크플로는 `.github/workflows/` 에 설치되어 있다(`8785c73` · gitleaks · deploy-pages).
   Pages 소스는 "GitHub Actions" 로 바꾸고, 그 전까지 기존 `opendesign-map.pages.dev` 는 유지한다.
 
 ## Phase 4 — 고도화 (담당: Muse)

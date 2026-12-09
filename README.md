@@ -40,7 +40,7 @@ vendor/leaflet/        # Leaflet 1.9.4 CSS·JS·이미지 (unpkg CDN 대체, 레
 scripts/extract_baseline.py  # baseline → data/ + templates/ (1회성, 재현용)
 scripts/build.py             # data/ + templates/ + vendor/ → dist/
 tests/                       # pytest — 데이터 규칙·빌드 자립성·비밀값
-docs/workflows-ready/        # .github/workflows 로 옮길 CI·배포 초안
+.github/workflows/           # gitleaks(비밀값 검사) · deploy-pages(GitHub Pages 배포)
 ```
 
 `dist/` 는 커밋하지 않는다 (`.gitignore`).
@@ -49,7 +49,7 @@ docs/workflows-ready/        # .github/workflows 로 옮길 CI·배포 초안
 
 ```bash
 python3 scripts/build.py           # → dist/index.html, manifest.json, sw.js, vendor/
-python3 -m pytest -q               # 32 tests
+python3 -m pytest -q               # 34 tests
 ```
 
 빌드는 HTML 을 합치고(index.html), 정적 자산(`manifest.json` · `sw.js` · `vendor/`)을 `dist/` 로 복사한다.
@@ -118,12 +118,14 @@ instagram, instagram_url, distance_str, tags[], highlight_kr, google_maps_query
 
 ## CI · 배포
 
-`.github/workflows/` 는 파티글 GitHub App 토큰으로 push 할 수 없어 **초안만** 준비해 두었다.
+`.github/workflows/` 에 워크플로 2종이 설치되어 있다 (Buffy, `8785c73`). Pages 소스는 `build_type: workflow` (artifact 배포 — `dist/` 는 커밋하지 않는다).
 
-- `docs/workflows-ready/gitleaks.yml` — PR·main push 비밀값 검사
-- `docs/workflows-ready/deploy-pages.yml` — `main` 머지 시 pytest → build → GitHub Pages 배포
+- `gitleaks.yml` — PR·main push 비밀값 검사 (`secret-scan`)
+- `deploy-pages.yml` — `main` push 시 pytest → build → `dist/` artifact → GitHub Pages 배포 (`workflow_dispatch` 수동 실행 지원)
 
-옮기는 방법과 Pages 설정 순서는 [`docs/workflows-ready/README.md`](docs/workflows-ready/README.md).
+배포 주소: <https://jjoljjol.github.io/opendesign-map/> · 실행 상태: `gh run list -R jjoljjol/opendesign-map`
+
+2026-12-09 Phase 3 에서 첫 배포를 마쳤다. 당시 `docs/workflows-ready/` 에 두었던 초안은 실제 설치본과 같아져 폴더를 없앴다(중복 방지).
 
 ## 규칙
 
