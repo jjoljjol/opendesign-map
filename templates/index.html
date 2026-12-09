@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="linear_dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>🌿 Thailand Design & Craft Discovery Map | 치앙마이 & 방콕 모바일 최적화 디자인 지도</title>
+  
+  <!-- Security, Referrer & Cache-Busting (Zero Watermark Guarantee) -->
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+
+  <!-- PWA Mobile App Support -->
+  <link rel="manifest" href="/manifest.json">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="OpenDesign Map">
+  <meta name="theme-color" content="#080D11">
+  <link rel="apple-touch-icon" href="https://img.icons8.com/color/192/compass--v1.png">
+
+  <!-- Leaflet CSS & JS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <!-- Google Fonts: Editorial & Cultural Font Stack -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Gaegu:wght@400;700&family=MaruBuri:wght@400;600;700;800&family=Outfit:wght@400;600;800&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Pretendard:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>{{STYLES}}</style>
+</head>
+<body>
+  <div id="app-container">
+    <!-- Sidebar / Mobile Bottom Drawer -->
+    <aside id="sidebar">
+      <!-- Mobile Drag Handle -->
+      <div class="mobile-drag-handle" onclick="toggleMobileDrawer()"></div>
+
+      <div class="sidebar-header">
+        <div class="brand-row">
+          <div class="brand-title">
+            <span>🇹🇭 OpenDesign Map</span>
+            <span class="brand-badge" id="theme-badge">LINEAR DARK</span>
+          </div>
+          <button onclick="toggleMobileDrawer()" style="background: var(--card-bg); border: 1px solid var(--glass-border); color: var(--text-muted); padding: 4px 10px; border-radius: 12px; font-size: 11px; font-weight: 700; cursor: pointer;">
+            <span id="drawer-toggle-text">📋 목록 펼치기</span>
+          </button>
+        </div>
+
+        <!-- 4-Theme Aesthetic Switcher -->
+        <div class="theme-selector-bar">
+          <button class="theme-btn active" id="btn-theme-dark" onclick="setTheme('linear_dark')">
+            <span>💎</span><span>글래스</span>
+          </button>
+          <button class="theme-btn" id="btn-theme-doodle" onclick="setTheme('doodle_sketch')">
+            <span>✏️</span><span>두들스케치</span>
+          </button>
+          <button class="theme-btn" id="btn-theme-ink" onclick="setTheme('ink_brush')">
+            <span>🖌️</span><span>수묵붓터치</span>
+          </button>
+          <button class="theme-btn" id="btn-theme-earth" onclick="setTheme('kinfolk_earth')">
+            <span>☕</span><span>킨포크어스</span>
+          </button>
+        </div>
+
+        <!-- City Switcher -->
+        <div class="city-switch-container">
+          <button class="city-btn active" id="btn-cnx" onclick="switchCity('chiangmai')">
+            <span>🌿 치앙마이</span>
+          </button>
+          <button class="city-btn" id="btn-bkk" onclick="switchCity('bangkok')">
+            <span>🏙️ 방콕</span>
+          </button>
+          <button class="city-btn" id="btn-cc" onclick="switchCity('chuncheon')" style="border-color: rgba(224,122,95,0.5);">
+            <span>🇰🇷 춘천 (봄내)</span>
+          </button>
+        </div>
+        <button class="submit-craft-btn" onclick="openSubmissionModal()" style="margin-top: 10px; width: 100%; padding: 10px 14px; background: rgba(224,122,95,0.18); border: 1px solid #E07A5F; border-radius: 12px; color: #E07A5F; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 13px;">
+          <span>✨ 인디 작가 무료 입점 제보 (Open Call) ➔</span>
+        </button>
+      </div>
+
+      <!-- Filter Section -->
+      <div class="filter-section">
+        <div class="search-input-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="search-input" placeholder="공방명, 님만해민, 짜뚜짝, 효자동 검색..." oninput="handleSearch()">
+        </div>
+
+        <div class="category-pills" id="category-pills">
+          <div class="cat-pill active" onclick="filterCategory('all', this)">전체보기</div>
+          <div class="cat-pill" onclick="filterCategory('cultural_event', this)" style="border-color: #10B981; color: #10B981; font-weight: 700;">📅 주말 문화 캘린더 (LIVE)</div>
+          <div class="cat-pill" onclick="filterCategory('talat_makers', this)" style="border-color: #E07A5F; color: #E07A5F; font-weight: 700;">🎪 인디 소품 & 마켓</div>
+          <div class="cat-pill" onclick="filterCategory('chuncheon_bridge', this)" style="border-color: #38BDF8; color: #38BDF8; font-weight: 700;">🇰🇷 춘천 브릿지</div>
+          <div class="cat-pill" onclick="filterCategory('ceramic', this)">🏺 도예·세라믹</div>
+          <div class="cat-pill" onclick="filterCategory('coffee', this)">☕ 감성 카페</div>
+          <div class="cat-pill" onclick="filterCategory('textile', this)">🧵 위빙·염색</div>
+          <div class="cat-pill" onclick="filterCategory('fashion', this)">🎒 패션·업사이클</div>
+          <div class="cat-pill" onclick="filterCategory('artspace', this)">🏛️ 복합문화·미술관</div>
+          <div class="cat-pill" onclick="filterCategory('product', this)">♻️ 친환경 디자인</div>
+        </div>
+      </div>
+
+      <!-- Scrollable Spot List -->
+      <div class="spot-list" id="spot-list">
+        <!-- Rendered dynamically -->
+      </div>
+    </aside>
+
+    <!-- Map Canvas Area (100% Fullscreen on Mobile) -->
+    <main id="map-container">
+      <div id="map"></div>
+
+      <!-- Floating Transportation Anchor Hub Info -->
+      <div class="map-floating-overlay">
+        <div class="floating-hub-card" id="hub-card">
+          <div class="airport-pulse" id="hub-pulse"></div>
+          <div class="hub-info">
+            <h4 id="hub-title">✈️ 치앙마이 국제공항 (CNX)</h4>
+            <p id="hub-desc">치앙마이 공방 & 슬로우리빙 앵커 허브</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detail Modal Drawer -->
+      <div id="detail-modal">
+        <button class="modal-close-btn" onclick="closeModal()">✕</button>
+        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+          <span class="spot-cat-badge" id="modal-cat">도예</span>
+          <span style="font-size: 12px; color: var(--theme-accent); font-weight: 800;" id="modal-distance">공항에서 4.2 km</span>
+        </div>
+        <h3 style="font-size: 21px; font-weight: 800; color: var(--text-main);" id="modal-title-kr">인클레이 스튜디오</h3>
+        <h4 style="font-size: 14px; font-weight: 600; color: var(--text-muted); margin-bottom: 12px;" id="modal-title-en">InClay Studio Pottery</h4>
+        
+        <p style="font-size: 13px; color: var(--text-main); line-height: 1.55; margin-bottom: 12px;" id="modal-desc">
+          왓우몽 숲길 인근에 위치한 자연 친화적 슬로우 세라믹 아틀리에. 수제 물레 도예와 오가닉 식기 컬렉션.
+        </p>
+
+        <div style="font-size: 12px; color: var(--text-muted); display: flex; gap: 6px; flex-wrap: wrap;" id="modal-tags">
+          #세라믹 #도예공방
+        </div>
+
+        <div class="modal-actions">
+          <a href="#" target="_blank" class="action-btn btn-secondary" id="modal-insta-link">📸 인스타그램 보기</a>
+          <a href="#" target="_blank" class="action-btn btn-primary" id="modal-map-link">📍 구글 지도 길찾기</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Backdrop for Modals -->
+  <div class="modal-backdrop" id="modal-backdrop" onclick="closeSubmissionModal()"></div>
+
+  <!-- Open Call Submission Modal -->
+  <div id="submission-modal">
+    <button class="modal-close-btn" onclick="closeSubmissionModal()">✕</button>
+    <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+      <span class="spot-cat-badge" style="background: rgba(224, 122, 95, 0.2); color: #E07A5F; border: 1px solid rgba(224, 122, 95, 0.4);">🎪 PROJECT TALAT-BOMNAE</span>
+      <span style="font-size: 11px; color: var(--text-muted); font-weight: 700;">GLOBAL OPEN CALL</span>
+    </div>
+    
+    <h3 style="font-size: 20px; font-weight: 800; color: var(--text-main); margin-bottom: 4px;">
+      ✨ 인디 작가 & 공방 무료 입점 제보
+    </h3>
+    <p style="font-size: 12px; color: var(--text-muted); line-height: 1.5; margin-bottom: 18px;">
+      치앙마이, 방콕, 춘천의 아기자기한 인디 소품, 도예, 섬유, 업사이클 브랜드 및 작가님을 전 세계에 알립니다. (등록비용 100% 무료)
+    </p>
+
+    <div class="form-group">
+      <label>1. 공방 / 브랜드명 (Brand or Studio Name) *</label>
+      <input type="text" id="sub-name" placeholder="예: InClay Studio / 효자동 낭만공방">
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+      <div class="form-group">
+        <label>2. 도시 (City) *</label>
+        <select id="sub-city">
+          <option value="Chiang Mai">🌿 치앙마이 (Chiang Mai)</option>
+          <option value="Bangkok">🏙️ 방콕 (Bangkok)</option>
+          <option value="Chuncheon">🇰🇷 춘천 (Chuncheon)</option>
+          <option value="Other">기타 지역 (Other)</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>3. 분야 (Category) *</label>
+        <select id="sub-category">
+          <option value="Ceramic / Pottery">🏺 도예·세라믹</option>
+          <option value="Textile / Weaving">🧵 위빙·패브릭</option>
+          <option value="Eco & Upcycle">♻️ 업사이클·친환경</option>
+          <option value="Wood & Craft">🪵 우드·목공</option>
+          <option value="Indie Prop & Market">🎪 인디 소품·아트숍</option>
+          <option value="Cafe & Lifestyle">☕ 감성 카페·복합문화</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>4. 인스타그램 계정 (Instagram Handle) *</label>
+      <input type="text" id="sub-ig" placeholder="@your_studio_handle">
+    </div>
+
+    <div class="form-group">
+      <label>5. 대표 소품 / 특징 소개 (Signature Item & Bio)</label>
+      <textarea id="sub-bio" rows="2" placeholder="예: 수제 물레로 빚은 미니 화병 / 야외 플리마켓 주말 참여"></textarea>
+    </div>
+
+    <div style="margin-top: 18px; display: flex; flex-direction: column; gap: 8px;">
+      <button class="action-btn btn-primary" onclick="submitViaInstagram()" style="width: 100%; border: none; font-size: 13px; padding: 13px;">
+        <span>📸 인스타그램 DM으로 제보 전송 (클립보드 복사 & DM 열기)</span>
+      </button>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+        <button class="action-btn btn-secondary" onclick="submitViaEmail()" style="font-size: 12px; padding: 11px;">
+          <span>✉️ 이메일로 제보</span>
+        </button>
+        <button class="action-btn btn-secondary" onclick="copySubmissionText()" style="font-size: 12px; padding: 11px;">
+          <span id="copy-btn-text">📋 제보 내용만 복사</span>
+        </button>
+      </div>
+    </div>
+
+    <div style="margin-top: 14px; text-align: center; font-size: 11px; color: var(--text-muted);">
+      문의: <a href="mailto:jbpark1121@gmail.com" style="color: #E07A5F; text-decoration: none;">jbpark1121@gmail.com</a> | Project Talat-Bomnae
+    </div>
+  </div>
+
+  <script>{{APP_JS}}</script>
+</body>
+</html>
