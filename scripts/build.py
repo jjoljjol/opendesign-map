@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import shutil
 import sys
 from pathlib import Path
 
@@ -79,6 +80,31 @@ def render(root: Path = ROOT) -> str:
     return page
 
 
+def copy_static(root: Path, out_dir: Path) -> list[str]:
+    """index.html 이 상대경로로 참조하는 정적 파일을 dist/ 로 복사한다.
+
+    - templates/manifest.json → dist/manifest.json
+    - templates/sw.js        → dist/sw.js
+    - vendor/                → dist/vendor/ (Leaflet 1.9.4 로컬 자산)
+    """
+    copied: list[str] = []
+
+    for name in ("manifest.json", "sw.js"):
+        src = root / "templates" / name
+        if src.exists():
+            shutil.copyfile(src, out_dir / name)
+            copied.append(name)
+
+    vendor = root / "vendor"
+    if vendor.is_dir():
+        shutil.copytree(vendor, out_dir / "vendor", dirs_exist_ok=True)
+        copied.extend(
+            str(path.relative_to(root)) for path in sorted(vendor.rglob("*")) if path.is_file()
+        )
+
+    return copied
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="OpenDesign Map 빌더")
     parser.add_argument("--root", type=Path, default=ROOT, help="레포 루트")
@@ -92,16 +118,13 @@ def main(argv: list[str] | None = None) -> int:
     html = render(root)
     (out_dir / "index.html").write_text(html, encoding="utf-8", newline="")
 
-    manifest = root / "templates" / "manifest.json"
-    if manifest.exists():
-        (out_dir / "manifest.json").write_text(
-            manifest.read_text(encoding="utf-8"), encoding="utf-8", newline=""
-        )
+    static_files = copy_static(root, out_dir)
 
     db = build_db(root / "data")
     print(
         f"built {out_dir / 'index.html'} — {len(html.encode('utf-8'))} bytes, "
-        f"spots {len(db['spots'])}, airports {len(db['airports'])}"
+        f"spots {len(db['spots'])}, airports {len(db['airports'])}, "
+        f"static {len(static_files)}"
     )
     return 0
 

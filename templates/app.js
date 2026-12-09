@@ -347,11 +347,11 @@
       });
     }
 
-    function submitViaEmail() {
+    function submitViaIssue() {
       const text = getSubmissionText();
-      const subject = encodeURIComponent('[OpenDesign Living Map] New Maker Submission');
-      const body = encodeURIComponent(text);
-      window.open(`mailto:jbpark1121@gmail.com?subject=${subject}&body=${body}`, '_blank');
+      const title = encodeURIComponent('[Spot 제보] 인디 공방·작가 등록 요청');
+      const body = encodeURIComponent(text + '\n\n---\nProject Talat-Bomnae · OpenDesign Map');
+      window.open(`https://github.com/jjoljjol/opendesign-map/issues/new?title=${title}&body=${body}`, '_blank');
     }
 
     // Initialize when DOM ready

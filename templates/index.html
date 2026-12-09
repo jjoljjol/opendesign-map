@@ -12,7 +12,7 @@
   <meta http-equiv="Expires" content="0">
 
   <!-- PWA Mobile App Support -->
-  <link rel="manifest" href="/manifest.json">
+  <link rel="manifest" href="manifest.json">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -20,9 +20,10 @@
   <meta name="theme-color" content="#080D11">
   <link rel="apple-touch-icon" href="https://img.icons8.com/color/192/compass--v1.png">
 
-  <!-- Leaflet CSS & JS -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <!-- Leaflet 1.9.4 — 레포에 포함한 로컬 자산 (CDN 미사용, 오프라인에서도 지도 엔진 로드)
+       CSS 가 참조하는 마커 이미지도 vendor/leaflet/images/ 에 함께 들어 있다. -->
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css"/>
+  <script src="vendor/leaflet/leaflet.js"></script>
 
   <!-- Google Fonts: Editorial & Cultural Font Stack -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -211,8 +212,8 @@
         <span>📸 인스타그램 DM으로 제보 전송 (클립보드 복사 & DM 열기)</span>
       </button>
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
-        <button class="action-btn btn-secondary" onclick="submitViaEmail()" style="font-size: 12px; padding: 11px;">
-          <span>✉️ 이메일로 제보</span>
+        <button class="action-btn btn-secondary" onclick="submitViaIssue()" style="font-size: 12px; padding: 11px;">
+          <span>✉️ GitHub 이슈로 제보</span>
         </button>
         <button class="action-btn btn-secondary" onclick="copySubmissionText()" style="font-size: 12px; padding: 11px;">
           <span id="copy-btn-text">📋 제보 내용만 복사</span>
@@ -221,10 +222,18 @@
     </div>
 
     <div style="margin-top: 14px; text-align: center; font-size: 11px; color: var(--text-muted);">
-      문의: <a href="mailto:jbpark1121@gmail.com" style="color: #E07A5F; text-decoration: none;">jbpark1121@gmail.com</a> | Project Talat-Bomnae
+      문의: <a href="https://github.com/jjoljjol/opendesign-map/issues" target="_blank" rel="noopener" style="color: #E07A5F; text-decoration: none;">AIorSI · GitHub Issues</a> | Project Talat-Bomnae
     </div>
   </div>
 
   <script>{{APP_JS}}</script>
+  <script>
+    // 서비스 워커 등록 — 오프라인 앱 셸 캐시 (templates/sw.js → dist/sw.js)
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js').catch(() => { /* 등록 실패는 기능 저하만 */ });
+      });
+    }
+  </script>
 </body>
 </html>
