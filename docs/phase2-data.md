@@ -94,10 +94,28 @@
 `hubs[0]`(수완나품 국제공항)과 약 25km 차이. 최상위 좌표를 `hubs[0]` 값
 (13.69, 100.7501)으로 맞췄다. 허브 카드 제목(`수완나품 국제공항`)과 실제 좌표가 일치한다.
 
+## 6. 문화행사 `distance_str` 43건 재계산 (추가 발견)
+
+문화행사 43건의 `distance_str` 이 거리가 아니라 **내부 작업 메모**였다.
+
+```
+"[🔥 LIVE] the source row marks it as a permanent or year-round exhibition (Korean: seol/permanent, yeonjung/year-round)"
+"[⏳ UPCOMING] seasonal pattern stated in the source row"
+"[🔥 LIVE] 10:00 - 20:00"   ← 운영시간이 거리 자리에
+```
+
+상세 모달의 거리 자리에 그대로 노출되는 사용자 노출 결함이라(스크린샷으로 확인), 도시 관문에서
+**하버사인 직선거리**를 계산해 채웠다. 형식은 기존 샵 행과 같다.
+
+- 방콕 `BKK 공항에서 N km` · 치앙마이 `CNX 공항에서 N km` · 춘천 `남춘천역에서 N km`
+- 기준 좌표는 `airports[city].hubs[0]` (BKK 수완나품 · CNX 치앙마이 · CCN 남춘천역)
+- 10km 미만은 소수 1자리, 그 이상은 정수. 운행 시간은 추정하지 않았다(기존 샵 행의 `(차량 약 N분)` 은 그대로)
+- 운영시간은 `time_slot` 에 그대로 남아 있다(손실 없음). `schedule_note` 의 영어 메모는 Phase 4 일정 화면에서 정리 대상
+
 ## 남은 것 (Phase 3·4 후보)
 
-- 문화행사 43건의 `distance_str` 이 `"[⏳ UPCOMING] seasonal pattern stated in the source row"` 같은
-  **영어 내부 문구**다. 상세 모달의 거리 자리에 그대로 노출된다. 거리 계산 규칙(도시 앵커에서
-  직선거리)을 정한 뒤 일괄 재계산하는 것이 Phase 3 후보.
+- `schedule_note` 43건의 영어 내부 메모(`"seasonal pattern stated in the source row"` 등)는
+  아직 데이터에 남아 있다. 현재 화면에서 쓰지 않지만, Phase 4 주말 캘린더를 붙이기 전에 한국어 일정으로
+  정리해야 한다.
 - `category` 유사값(`ceramic` / `ceramic_studio`, `craft` / `craft_atelier`)과
   `category_label` 언어 혼용은 Muse P1 의 화면·카테고리 정리 과제.

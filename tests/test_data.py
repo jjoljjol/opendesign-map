@@ -178,6 +178,24 @@ def test_moved_link_text_kept_as_organizer(spots):
     assert len(with_organizer) == 7
 
 
+def test_distance_hints_are_readable(spots):
+    """거리 문구는 화면에 그대로 나간다. 내부 메모(영어)나 일정 태그가 섞이면 안 된다."""
+    forbidden = ("source row", "stated in", "일정확인]", "LIVE]", "UPCOMING]")
+    for spot in spots:
+        hint = spot["distance_str"]
+        assert hint.strip(), spot["id"]
+        for token in forbidden:
+            assert token not in hint, (spot["id"], hint)
+
+    # 문화행사 43건은 도시 관문에서 계산한 거리로 통일했다 (Phase 2 추가 정리).
+    events = [spot for spot in spots if spot.get("is_cultural_event")]
+    for spot in events:
+        assert re.search(r"(BKK|CNX) 공항에서 \d+(\.\d)? km|남춘천역에서 \d+(\.\d)? km", spot["distance_str"]), (
+            spot["id"],
+            spot["distance_str"],
+        )
+
+
 def test_tags_are_string_lists(spots):
     for spot in spots:
         assert isinstance(spot["tags"], list), spot["id"]

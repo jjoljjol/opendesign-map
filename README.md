@@ -105,6 +105,7 @@ instagram, instagram_url, distance_str, tags[], highlight_kr, google_maps_query
 | 푸터 `mailto:` 개인 메일 | 제거. 문의는 `AIorSI · GitHub Issues` 링크, 제보는 GitHub 이슈 작성으로 |
 | `calendar_breakdown` 112 ≠ 실제 43 | 데이터에서 재계산 |
 | BKK 앵커 좌표가 도심(공항과 25km) | `hubs[0]`(수완나품) 좌표로 수정 |
+| 문화행사 `distance_str` 이 내부 메모·운영시간 | 관문 좌표 기준 직선거리로 재계산 (43건) |
 
 자세한 표는 [`docs/phase2-data.md`](docs/phase2-data.md).
 
@@ -113,7 +114,7 @@ instagram, instagram_url, distance_str, tags[], highlight_kr, google_maps_query
 - **오프라인**: Leaflet 엔진·앱 셸은 로컬 캐시로 뜨지만, 지도 배경 타일(Esri/CARTO)·구글 폰트는 네트워크가 필요하다.
 - **개인 메일이 남은 곳**: `baseline/index.html` 은 Phase 1 스냅샷이라 옛 푸터의 개인 메일 주소가 그대로 들어 있고, git 히스토리에도 남아 있다. 지금 배포되는 `dist/` 에는 없다. 완전히 지우려면 저장소 히스토리 정리가 필요하다(별도 결정).
 - **서울 2건**: 지도 탭이 3개라 `chuncheon`(한국 탭)에 묶여 있다. 서울 탭 분리는 Phase 4 도시 확장 결정 사항.
-- **문화행사 `distance_str`**: 43건이 `"[⏳ UPCOMING] seasonal pattern stated in the source row"` 같은 내부 문구를 그대로 갖고 있어 상세 모달에 노출된다. 거리 계산 규칙을 정한 뒤 Phase 3 에서 일괄 재계산 대상.
+- **문화행사 `schedule_note`**: 43건에 `"seasonal pattern stated in the source row"` 같은 영어 내부 메모가 남아 있다. 화면에서 쓰지 않지만 주말 캘린더(Phase 4) 전에 한국어 일정으로 정리해야 한다. (`distance_str` 은 Phase 2 에서 관문 기준 거리로 재계산 완료)
 
 ## CI · 배포
 
