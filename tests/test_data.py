@@ -146,8 +146,9 @@ def test_korean_spots_are_not_labelled_thai(spots):
 
 
 def test_city_distribution(spots):
+    """Phase 5: 치앙마이 징자이마켓의 Slowstitch Studio(bk-08)를 방콕 탭에서 치앙마이 탭으로 옮겼다."""
     counts = collections.Counter(spot["city"] for spot in spots)
-    assert dict(counts) == {"bangkok": 137, "chiangmai": 51, "chuncheon": 38}
+    assert dict(counts) == {"bangkok": 136, "chiangmai": 52, "chuncheon": 38}
 
 
 def test_instagram_links_are_urls_or_empty(spots):
